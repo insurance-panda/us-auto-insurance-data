@@ -1,0 +1,526 @@
+{
+  "dataset": "US Auto Insurance Fault Systems & SR-22 / FR-44 Requirements (2026)",
+  "maintained_by": "Insurance Panda",
+  "website": "https://www.insurancepanda.com/",
+  "disclaimer": "Insurance Panda is an independent auto insurance comparison and driver education service\u2014not an insurance company, agency, or underwriter.",
+  "jurisdictions_count": 51,
+  "sources": [
+    "https://www.libertymutual.com/insurance-resources/auto/what-are-no-fault-insurance-states",
+    "https://www.iii.org/article/background-on-no-fault-auto-insurance",
+    "https://insurtool.com/guides/sr-22-fr-44-by-state/",
+    "https://www.dmv.virginia.gov/businesses/insurance/certifications",
+    "https://www.dps.texas.gov/section/driver-license/financial-responsibility-insurance-certificate-sr-22"
+  ],
+  "records": [
+    {
+      "state": "Alabama",
+      "abbreviation": "AL",
+      "fault_system": "At-Fault (Tort)",
+      "sr22_filing_type": "SR-22",
+      "uses_fr44": false,
+      "liability_shorthand_2026": "25/50/25",
+      "notes": "SR-22 certificate used for qualifying violations (typically 3 years; verify exact term with state DMV).",
+      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+    },
+    {
+      "state": "Alaska",
+      "abbreviation": "AK",
+      "fault_system": "At-Fault (Tort)",
+      "sr22_filing_type": "SR-22",
+      "uses_fr44": false,
+      "liability_shorthand_2026": "50/100/25",
+      "notes": "SR-22 certificate used for qualifying violations (typically 3 years; verify exact term with state DMV).",
+      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+    },
+    {
+      "state": "Arizona",
+      "abbreviation": "AZ",
+      "fault_system": "At-Fault (Tort)",
+      "sr22_filing_type": "SR-22",
+      "uses_fr44": false,
+      "liability_shorthand_2026": "25/50/15",
+      "notes": "SR-22 certificate used for qualifying violations (typically 3 years; verify exact term with state DMV).",
+      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+    },
+    {
+      "state": "Arkansas",
+      "abbreviation": "AR",
+      "fault_system": "At-Fault (Tort)",
+      "sr22_filing_type": "SR-22",
+      "uses_fr44": false,
+      "liability_shorthand_2026": "25/50/25",
+      "notes": "SR-22 certificate used for qualifying violations (typically 3 years; verify exact term with state DMV).",
+      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+    },
+    {
+      "state": "California",
+      "abbreviation": "CA",
+      "fault_system": "At-Fault (Tort)",
+      "sr22_filing_type": "SR-22",
+      "uses_fr44": false,
+      "liability_shorthand_2026": "30/60/15",
+      "notes": "SR-22 certificate used for qualifying violations (typically 3 years; verify exact term with state DMV).",
+      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+    },
+    {
+      "state": "Colorado",
+      "abbreviation": "CO",
+      "fault_system": "At-Fault (Tort)",
+      "sr22_filing_type": "SR-22",
+      "uses_fr44": false,
+      "liability_shorthand_2026": "25/50/15",
+      "notes": "SR-22 certificate used for qualifying violations (typically 3 years; verify exact term with state DMV).",
+      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+    },
+    {
+      "state": "Connecticut",
+      "abbreviation": "CT",
+      "fault_system": "At-Fault (Tort)",
+      "sr22_filing_type": "SR-22",
+      "uses_fr44": false,
+      "liability_shorthand_2026": "25/50/25",
+      "notes": "SR-22 certificate used for qualifying violations (typically 3 years; verify exact term with state DMV).",
+      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+    },
+    {
+      "state": "Delaware",
+      "abbreviation": "DE",
+      "fault_system": "At-Fault (Tort)",
+      "sr22_filing_type": "Not Used",
+      "uses_fr44": false,
+      "liability_shorthand_2026": "25/50/10",
+      "notes": "State does not use SR-22 certificates; uses alternative financial responsibility verification.",
+      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+    },
+    {
+      "state": "District of Columbia",
+      "abbreviation": "DC",
+      "fault_system": "At-Fault (Tort)",
+      "sr22_filing_type": "SR-22",
+      "uses_fr44": false,
+      "liability_shorthand_2026": "25/50/10",
+      "notes": "SR-22 certificate used for qualifying violations (typically 3 years; verify exact term with state DMV).",
+      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+    },
+    {
+      "state": "Florida",
+      "abbreviation": "FL",
+      "fault_system": "No-Fault (Pure)",
+      "sr22_filing_type": "SR-22 & FR-44",
+      "uses_fr44": true,
+      "liability_shorthand_2026": "10/20/10",
+      "notes": "FR-44 required for DUI/DWI (100/300/50 limits, typically 3 years); SR-22 used for non-DUI violations.",
+      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+    },
+    {
+      "state": "Georgia",
+      "abbreviation": "GA",
+      "fault_system": "At-Fault (Tort)",
+      "sr22_filing_type": "SR-22",
+      "uses_fr44": false,
+      "liability_shorthand_2026": "25/50/25",
+      "notes": "SR-22 certificate used for qualifying violations (typically 3 years; verify exact term with state DMV).",
+      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+    },
+    {
+      "state": "Hawaii",
+      "abbreviation": "HI",
+      "fault_system": "No-Fault (Pure)",
+      "sr22_filing_type": "SR-22",
+      "uses_fr44": false,
+      "liability_shorthand_2026": "20/40/10",
+      "notes": "SR-22 certificate used for qualifying violations (typically 3 years; verify exact term with state DMV).",
+      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+    },
+    {
+      "state": "Idaho",
+      "abbreviation": "ID",
+      "fault_system": "At-Fault (Tort)",
+      "sr22_filing_type": "SR-22",
+      "uses_fr44": false,
+      "liability_shorthand_2026": "25/50/15",
+      "notes": "SR-22 certificate used for qualifying violations (typically 3 years; verify exact term with state DMV).",
+      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+    },
+    {
+      "state": "Illinois",
+      "abbreviation": "IL",
+      "fault_system": "At-Fault (Tort)",
+      "sr22_filing_type": "SR-22",
+      "uses_fr44": false,
+      "liability_shorthand_2026": "25/50/20",
+      "notes": "SR-22 certificate used for qualifying violations (typically 3 years; verify exact term with state DMV).",
+      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+    },
+    {
+      "state": "Indiana",
+      "abbreviation": "IN",
+      "fault_system": "At-Fault (Tort)",
+      "sr22_filing_type": "SR-22",
+      "uses_fr44": false,
+      "liability_shorthand_2026": "25/50/25",
+      "notes": "SR-22 certificate used for qualifying violations (typically 3 years; verify exact term with state DMV).",
+      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+    },
+    {
+      "state": "Iowa",
+      "abbreviation": "IA",
+      "fault_system": "At-Fault (Tort)",
+      "sr22_filing_type": "SR-22",
+      "uses_fr44": false,
+      "liability_shorthand_2026": "20/40/15",
+      "notes": "SR-22 certificate used for qualifying violations (typically 3 years; verify exact term with state DMV).",
+      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+    },
+    {
+      "state": "Kansas",
+      "abbreviation": "KS",
+      "fault_system": "No-Fault (Pure)",
+      "sr22_filing_type": "SR-22",
+      "uses_fr44": false,
+      "liability_shorthand_2026": "25/50/25",
+      "notes": "SR-22 certificate used for qualifying violations (typically 3 years; verify exact term with state DMV).",
+      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+    },
+    {
+      "state": "Kentucky",
+      "abbreviation": "KY",
+      "fault_system": "Choice No-Fault",
+      "sr22_filing_type": "Not Used",
+      "uses_fr44": false,
+      "liability_shorthand_2026": "25/50/25",
+      "notes": "State does not use SR-22 certificates; uses alternative financial responsibility verification.",
+      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+    },
+    {
+      "state": "Louisiana",
+      "abbreviation": "LA",
+      "fault_system": "At-Fault (Tort)",
+      "sr22_filing_type": "SR-22",
+      "uses_fr44": false,
+      "liability_shorthand_2026": "15/30/25",
+      "notes": "SR-22 certificate used for qualifying violations (typically 3 years; verify exact term with state DMV).",
+      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+    },
+    {
+      "state": "Maine",
+      "abbreviation": "ME",
+      "fault_system": "At-Fault (Tort)",
+      "sr22_filing_type": "SR-22",
+      "uses_fr44": false,
+      "liability_shorthand_2026": "50/100/25",
+      "notes": "SR-22 certificate used for qualifying violations (typically 3 years; verify exact term with state DMV).",
+      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+    },
+    {
+      "state": "Maryland",
+      "abbreviation": "MD",
+      "fault_system": "At-Fault (Tort)",
+      "sr22_filing_type": "SR-22",
+      "uses_fr44": false,
+      "liability_shorthand_2026": "30/60/15",
+      "notes": "SR-22 certificate used for qualifying violations (typically 3 years; verify exact term with state DMV).",
+      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+    },
+    {
+      "state": "Massachusetts",
+      "abbreviation": "MA",
+      "fault_system": "No-Fault (Pure)",
+      "sr22_filing_type": "SR-22",
+      "uses_fr44": false,
+      "liability_shorthand_2026": "25/50/30",
+      "notes": "SR-22 certificate used for qualifying violations (typically 3 years; verify exact term with state DMV).",
+      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+    },
+    {
+      "state": "Michigan",
+      "abbreviation": "MI",
+      "fault_system": "No-Fault (Pure)",
+      "sr22_filing_type": "SR-22",
+      "uses_fr44": false,
+      "liability_shorthand_2026": "50/100/10",
+      "notes": "SR-22 certificate used for qualifying violations (typically 3 years; verify exact term with state DMV).",
+      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+    },
+    {
+      "state": "Minnesota",
+      "abbreviation": "MN",
+      "fault_system": "No-Fault (Pure)",
+      "sr22_filing_type": "Not Used",
+      "uses_fr44": false,
+      "liability_shorthand_2026": "30/60/10",
+      "notes": "State does not use SR-22 certificates; uses alternative financial responsibility verification.",
+      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+    },
+    {
+      "state": "Mississippi",
+      "abbreviation": "MS",
+      "fault_system": "At-Fault (Tort)",
+      "sr22_filing_type": "SR-22",
+      "uses_fr44": false,
+      "liability_shorthand_2026": "25/50/25",
+      "notes": "SR-22 certificate used for qualifying violations (typically 3 years; verify exact term with state DMV).",
+      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+    },
+    {
+      "state": "Missouri",
+      "abbreviation": "MO",
+      "fault_system": "At-Fault (Tort)",
+      "sr22_filing_type": "SR-22",
+      "uses_fr44": false,
+      "liability_shorthand_2026": "25/50/25",
+      "notes": "SR-22 certificate used for qualifying violations (typically 3 years; verify exact term with state DMV).",
+      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+    },
+    {
+      "state": "Montana",
+      "abbreviation": "MT",
+      "fault_system": "At-Fault (Tort)",
+      "sr22_filing_type": "SR-22",
+      "uses_fr44": false,
+      "liability_shorthand_2026": "25/50/20",
+      "notes": "SR-22 certificate used for qualifying violations (typically 3 years; verify exact term with state DMV).",
+      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+    },
+    {
+      "state": "Nebraska",
+      "abbreviation": "NE",
+      "fault_system": "At-Fault (Tort)",
+      "sr22_filing_type": "SR-22",
+      "uses_fr44": false,
+      "liability_shorthand_2026": "25/50/25",
+      "notes": "SR-22 certificate used for qualifying violations (typically 3 years; verify exact term with state DMV).",
+      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+    },
+    {
+      "state": "Nevada",
+      "abbreviation": "NV",
+      "fault_system": "At-Fault (Tort)",
+      "sr22_filing_type": "SR-22",
+      "uses_fr44": false,
+      "liability_shorthand_2026": "25/50/20",
+      "notes": "SR-22 certificate used for qualifying violations (typically 3 years; verify exact term with state DMV).",
+      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+    },
+    {
+      "state": "New Hampshire",
+      "abbreviation": "NH",
+      "fault_system": "At-Fault (Tort)",
+      "sr22_filing_type": "SR-22",
+      "uses_fr44": false,
+      "liability_shorthand_2026": "25/50/25",
+      "notes": "SR-22 certificate used for qualifying violations (typically 3 years; verify exact term with state DMV).",
+      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+    },
+    {
+      "state": "New Jersey",
+      "abbreviation": "NJ",
+      "fault_system": "Choice No-Fault",
+      "sr22_filing_type": "SR-22",
+      "uses_fr44": false,
+      "liability_shorthand_2026": "35/70/25",
+      "notes": "SR-22 certificate used for qualifying violations (typically 3 years; verify exact term with state DMV).",
+      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+    },
+    {
+      "state": "New Mexico",
+      "abbreviation": "NM",
+      "fault_system": "At-Fault (Tort)",
+      "sr22_filing_type": "Not Used",
+      "uses_fr44": false,
+      "liability_shorthand_2026": "25/50/10",
+      "notes": "State does not use SR-22 certificates; uses alternative financial responsibility verification.",
+      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+    },
+    {
+      "state": "New York",
+      "abbreviation": "NY",
+      "fault_system": "No-Fault (Pure)",
+      "sr22_filing_type": "Not Used",
+      "uses_fr44": false,
+      "liability_shorthand_2026": "25/50/10",
+      "notes": "State does not use SR-22 certificates; uses alternative financial responsibility verification.",
+      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+    },
+    {
+      "state": "North Carolina",
+      "abbreviation": "NC",
+      "fault_system": "At-Fault (Tort)",
+      "sr22_filing_type": "Not Used",
+      "uses_fr44": false,
+      "liability_shorthand_2026": "50/100/50",
+      "notes": "State does not use SR-22 certificates; uses alternative financial responsibility verification.",
+      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+    },
+    {
+      "state": "North Dakota",
+      "abbreviation": "ND",
+      "fault_system": "No-Fault (Pure)",
+      "sr22_filing_type": "SR-22",
+      "uses_fr44": false,
+      "liability_shorthand_2026": "25/50/25",
+      "notes": "SR-22 certificate used for qualifying violations (typically 3 years; verify exact term with state DMV).",
+      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+    },
+    {
+      "state": "Ohio",
+      "abbreviation": "OH",
+      "fault_system": "At-Fault (Tort)",
+      "sr22_filing_type": "SR-22",
+      "uses_fr44": false,
+      "liability_shorthand_2026": "25/50/25",
+      "notes": "SR-22 certificate used for qualifying violations (typically 3 years; verify exact term with state DMV).",
+      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+    },
+    {
+      "state": "Oklahoma",
+      "abbreviation": "OK",
+      "fault_system": "At-Fault (Tort)",
+      "sr22_filing_type": "Not Used",
+      "uses_fr44": false,
+      "liability_shorthand_2026": "25/50/25",
+      "notes": "State does not use SR-22 certificates; uses alternative financial responsibility verification.",
+      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+    },
+    {
+      "state": "Oregon",
+      "abbreviation": "OR",
+      "fault_system": "At-Fault (Tort)",
+      "sr22_filing_type": "SR-22",
+      "uses_fr44": false,
+      "liability_shorthand_2026": "25/50/20",
+      "notes": "SR-22 certificate used for qualifying violations (typically 3 years; verify exact term with state DMV).",
+      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+    },
+    {
+      "state": "Pennsylvania",
+      "abbreviation": "PA",
+      "fault_system": "Choice No-Fault",
+      "sr22_filing_type": "Not Used",
+      "uses_fr44": false,
+      "liability_shorthand_2026": "15/30/5",
+      "notes": "State does not use SR-22 certificates; uses alternative financial responsibility verification.",
+      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+    },
+    {
+      "state": "Rhode Island",
+      "abbreviation": "RI",
+      "fault_system": "At-Fault (Tort)",
+      "sr22_filing_type": "SR-22",
+      "uses_fr44": false,
+      "liability_shorthand_2026": "25/50/25",
+      "notes": "SR-22 certificate used for qualifying violations (typically 3 years; verify exact term with state DMV).",
+      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+    },
+    {
+      "state": "South Carolina",
+      "abbreviation": "SC",
+      "fault_system": "At-Fault (Tort)",
+      "sr22_filing_type": "SR-22",
+      "uses_fr44": false,
+      "liability_shorthand_2026": "25/50/25",
+      "notes": "SR-22 certificate used for qualifying violations (typically 3 years; verify exact term with state DMV).",
+      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+    },
+    {
+      "state": "South Dakota",
+      "abbreviation": "SD",
+      "fault_system": "At-Fault (Tort)",
+      "sr22_filing_type": "SR-22",
+      "uses_fr44": false,
+      "liability_shorthand_2026": "25/50/25",
+      "notes": "SR-22 certificate used for qualifying violations (typically 3 years; verify exact term with state DMV).",
+      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+    },
+    {
+      "state": "Tennessee",
+      "abbreviation": "TN",
+      "fault_system": "At-Fault (Tort)",
+      "sr22_filing_type": "SR-22",
+      "uses_fr44": false,
+      "liability_shorthand_2026": "25/50/25",
+      "notes": "SR-22 certificate used for qualifying violations (typically 3 years; verify exact term with state DMV).",
+      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+    },
+    {
+      "state": "Texas",
+      "abbreviation": "TX",
+      "fault_system": "At-Fault (Tort)",
+      "sr22_filing_type": "SR-22",
+      "uses_fr44": false,
+      "liability_shorthand_2026": "30/60/25",
+      "notes": "Typically required for 2 years from conviction or judgment date.",
+      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+    },
+    {
+      "state": "Utah",
+      "abbreviation": "UT",
+      "fault_system": "No-Fault (Pure)",
+      "sr22_filing_type": "SR-22",
+      "uses_fr44": false,
+      "liability_shorthand_2026": "30/65/25",
+      "notes": "SR-22 certificate used for qualifying violations (typically 3 years; verify exact term with state DMV).",
+      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+    },
+    {
+      "state": "Vermont",
+      "abbreviation": "VT",
+      "fault_system": "At-Fault (Tort)",
+      "sr22_filing_type": "SR-22",
+      "uses_fr44": false,
+      "liability_shorthand_2026": "25/50/10",
+      "notes": "SR-22 certificate used for qualifying violations (typically 3 years; verify exact term with state DMV).",
+      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+    },
+    {
+      "state": "Virginia",
+      "abbreviation": "VA",
+      "fault_system": "At-Fault (Tort)",
+      "sr22_filing_type": "SR-22 & FR-44",
+      "uses_fr44": true,
+      "liability_shorthand_2026": "50/100/25",
+      "notes": "FR-44 required for DUI and major convictions (double standard SR-22 liability limits); SR-22 used for other violations.",
+      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+    },
+    {
+      "state": "Washington",
+      "abbreviation": "WA",
+      "fault_system": "At-Fault (Tort)",
+      "sr22_filing_type": "SR-22",
+      "uses_fr44": false,
+      "liability_shorthand_2026": "25/50/10",
+      "notes": "SR-22 certificate used for qualifying violations (typically 3 years; verify exact term with state DMV).",
+      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+    },
+    {
+      "state": "West Virginia",
+      "abbreviation": "WV",
+      "fault_system": "At-Fault (Tort)",
+      "sr22_filing_type": "SR-22",
+      "uses_fr44": false,
+      "liability_shorthand_2026": "25/50/25",
+      "notes": "SR-22 certificate used for qualifying violations (typically 3 years; verify exact term with state DMV).",
+      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+    },
+    {
+      "state": "Wisconsin",
+      "abbreviation": "WI",
+      "fault_system": "At-Fault (Tort)",
+      "sr22_filing_type": "SR-22",
+      "uses_fr44": false,
+      "liability_shorthand_2026": "25/50/10",
+      "notes": "SR-22 certificate used for qualifying violations (typically 3 years; verify exact term with state DMV).",
+      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+    },
+    {
+      "state": "Wyoming",
+      "abbreviation": "WY",
+      "fault_system": "At-Fault (Tort)",
+      "sr22_filing_type": "SR-22",
+      "uses_fr44": false,
+      "liability_shorthand_2026": "25/50/20",
+      "notes": "SR-22 certificate used for qualifying violations (typically 3 years; verify exact term with state DMV).",
+      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+    }
+  ]
+}
