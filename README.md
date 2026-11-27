@@ -22,7 +22,7 @@ Open, machine-readable datasets of **2026 statutory minimum auto insurance liabi
 - **51 jurisdictions covered:** All 50 US states plus Washington, D.C.
 - **No-fault vs. at-fault:** 12 no-fault states (9 pure no-fault + 3 choice no-fault: KY, NJ, PA) and 39 at-fault/tort jurisdictions.
 - **SR-22 & FR-44 rules:** 8 states do not use SR-22 certificates (DE, KY, MN, NM, NY, NC, OK, PA); only Florida and Virginia use FR-44 filings for DUI/major convictions.
-- **Notable 2025–2026 statutory limit increases:** California (`30/60/15`), Massachusetts (`25/50/30`), New Jersey (`35/70/25`), North Carolina (`50/100/50`), Utah (`30/65/25`), and Virginia (`50/100/25`).
+- **Notable 2025–2026 statutory limit increases:** California (`30/60/15`), Hawaii (`40/80/20`), Massachusetts (`25/50/30`), New Jersey (`35/70/25`), North Carolina (`50/100/50`), Utah (`30/65/25`), and Virginia (`50/100/25`).
 
 ## Sources & Companion Repositories
 
