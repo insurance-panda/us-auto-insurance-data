@@ -16,8 +16,7 @@
       "bodily_injury_per_accident_usd": 50000,
       "property_damage_per_accident_usd": 25000,
       "additional_requirements": "Not required",
-      "notes": "",
-      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+      "notes": ""
     },
     {
       "state": "Alaska",
@@ -28,8 +27,7 @@
       "bodily_injury_per_accident_usd": 100000,
       "property_damage_per_accident_usd": 25000,
       "additional_requirements": "Not required",
-      "notes": "",
-      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+      "notes": ""
     },
     {
       "state": "Arizona",
@@ -40,8 +38,7 @@
       "bodily_injury_per_accident_usd": 50000,
       "property_damage_per_accident_usd": 15000,
       "additional_requirements": "Not required",
-      "notes": "",
-      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+      "notes": ""
     },
     {
       "state": "Arkansas",
@@ -52,8 +49,7 @@
       "bodily_injury_per_accident_usd": 50000,
       "property_damage_per_accident_usd": 25000,
       "additional_requirements": "Not required",
-      "notes": "",
-      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+      "notes": ""
     },
     {
       "state": "California",
@@ -64,8 +60,7 @@
       "bodily_injury_per_accident_usd": 60000,
       "property_damage_per_accident_usd": 15000,
       "additional_requirements": "Not required",
-      "notes": "Updated Jan 1, 2025 from 15/30/5 to 30/60/15.",
-      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+      "notes": "Updated Jan 1, 2025 from 15/30/5 to 30/60/15."
     },
     {
       "state": "Colorado",
@@ -76,8 +71,7 @@
       "bodily_injury_per_accident_usd": 50000,
       "property_damage_per_accident_usd": 15000,
       "additional_requirements": "Not required",
-      "notes": "",
-      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+      "notes": ""
     },
     {
       "state": "Connecticut",
@@ -88,8 +82,7 @@
       "bodily_injury_per_accident_usd": 50000,
       "property_damage_per_accident_usd": 25000,
       "additional_requirements": "UM/UIM BI: $25,000/$50,000",
-      "notes": "",
-      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+      "notes": ""
     },
     {
       "state": "Delaware",
@@ -100,8 +93,7 @@
       "bodily_injury_per_accident_usd": 50000,
       "property_damage_per_accident_usd": 10000,
       "additional_requirements": "PIP: $15,000 per person / $30,000 per accident",
-      "notes": "",
-      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+      "notes": ""
     },
     {
       "state": "District of Columbia",
@@ -112,8 +104,7 @@
       "bodily_injury_per_accident_usd": 50000,
       "property_damage_per_accident_usd": 10000,
       "additional_requirements": "UM BI: $25,000/$50,000; UMPD: $5,000",
-      "notes": "",
-      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+      "notes": ""
     },
     {
       "state": "Florida",
@@ -124,8 +115,7 @@
       "bodily_injury_per_accident_usd": 0,
       "property_damage_per_accident_usd": 10000,
       "additional_requirements": "PIP: $10,000",
-      "notes": "Bodily injury liability isn't required to register most private passenger vehicles. After certain crashes or violations, drivers must show 10/20/10 under the Financial Responsibility Law, or 100/300/50 (FR-44) after a DUI.",
-      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+      "notes": "Bodily injury liability isn't required to register most private passenger vehicles. After certain crashes or violations, drivers must show 10/20/10 under the Financial Responsibility Law, or 100/300/50 (FR-44) after a DUI."
     },
     {
       "state": "Georgia",
@@ -136,8 +126,7 @@
       "bodily_injury_per_accident_usd": 50000,
       "property_damage_per_accident_usd": 25000,
       "additional_requirements": "Not required",
-      "notes": "",
-      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+      "notes": ""
     },
     {
       "state": "Hawaii",
@@ -148,8 +137,7 @@
       "bodily_injury_per_accident_usd": 80000,
       "property_damage_per_accident_usd": 20000,
       "additional_requirements": "PIP: $10,000",
-      "notes": "Limits increased from 20/40/10 to 40/80/20 for policies effective on or after January 1, 2026.",
-      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+      "notes": "Limits increased from 20/40/10 to 40/80/20 for policies effective on or after January 1, 2026."
     },
     {
       "state": "Idaho",
@@ -160,8 +148,7 @@
       "bodily_injury_per_accident_usd": 50000,
       "property_damage_per_accident_usd": 15000,
       "additional_requirements": "Not required",
-      "notes": "",
-      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+      "notes": ""
     },
     {
       "state": "Illinois",
@@ -172,8 +159,7 @@
       "bodily_injury_per_accident_usd": 50000,
       "property_damage_per_accident_usd": 20000,
       "additional_requirements": "UM BI: $25,000/$50,000; UMPD: $5,000",
-      "notes": "",
-      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+      "notes": ""
     },
     {
       "state": "Indiana",
@@ -184,8 +170,7 @@
       "bodily_injury_per_accident_usd": 50000,
       "property_damage_per_accident_usd": 25000,
       "additional_requirements": "Not required",
-      "notes": "",
-      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+      "notes": ""
     },
     {
       "state": "Iowa",
@@ -196,8 +181,7 @@
       "bodily_injury_per_accident_usd": 40000,
       "property_damage_per_accident_usd": 15000,
       "additional_requirements": "Not required",
-      "notes": "",
-      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+      "notes": ""
     },
     {
       "state": "Kansas",
@@ -208,8 +192,7 @@
       "bodily_injury_per_accident_usd": 50000,
       "property_damage_per_accident_usd": 25000,
       "additional_requirements": "UM BI: $25,000/$50,000; PIP: $4,500",
-      "notes": "",
-      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+      "notes": ""
     },
     {
       "state": "Kentucky",
@@ -220,8 +203,7 @@
       "bodily_injury_per_accident_usd": 50000,
       "property_damage_per_accident_usd": 25000,
       "additional_requirements": "Not required (PIP optional opt-out)",
-      "notes": "",
-      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+      "notes": ""
     },
     {
       "state": "Louisiana",
@@ -232,8 +214,7 @@
       "bodily_injury_per_accident_usd": 30000,
       "property_damage_per_accident_usd": 25000,
       "additional_requirements": "Not required",
-      "notes": "",
-      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+      "notes": ""
     },
     {
       "state": "Maine",
@@ -244,8 +225,7 @@
       "bodily_injury_per_accident_usd": 100000,
       "property_damage_per_accident_usd": 25000,
       "additional_requirements": "MedPay: $2,000; UM BI: $50,000/$100,000",
-      "notes": "",
-      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+      "notes": ""
     },
     {
       "state": "Maryland",
@@ -256,8 +236,7 @@
       "bodily_injury_per_accident_usd": 60000,
       "property_damage_per_accident_usd": 15000,
       "additional_requirements": "UM BI: $30,000/$60,000; UMPD: $15,000",
-      "notes": "",
-      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+      "notes": ""
     },
     {
       "state": "Massachusetts",
@@ -268,8 +247,7 @@
       "bodily_injury_per_accident_usd": 50000,
       "property_damage_per_accident_usd": 30000,
       "additional_requirements": "UM BI: $25,000/$50,000; PIP: $8,000",
-      "notes": "Limits increased July 1, 2025 to 25/50/30; uninsured auto bodily injury rose from 20/40 to 25/50.",
-      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+      "notes": "Limits increased July 1, 2025 to 25/50/30; uninsured auto bodily injury rose from 20/40 to 25/50."
     },
     {
       "state": "Michigan",
@@ -280,8 +258,7 @@
       "bodily_injury_per_accident_usd": 100000,
       "property_damage_per_accident_usd": 10000,
       "additional_requirements": "Property Protection: $1,000,000; PIP: $250,000 (standard tier)",
-      "notes": "",
-      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+      "notes": ""
     },
     {
       "state": "Minnesota",
@@ -292,8 +269,7 @@
       "bodily_injury_per_accident_usd": 60000,
       "property_damage_per_accident_usd": 10000,
       "additional_requirements": "UM/UIM BI: $25,000/$50,000; PIP: $40,000",
-      "notes": "",
-      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+      "notes": ""
     },
     {
       "state": "Mississippi",
@@ -304,8 +280,7 @@
       "bodily_injury_per_accident_usd": 50000,
       "property_damage_per_accident_usd": 25000,
       "additional_requirements": "Not required",
-      "notes": "",
-      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+      "notes": ""
     },
     {
       "state": "Missouri",
@@ -316,8 +291,7 @@
       "bodily_injury_per_accident_usd": 50000,
       "property_damage_per_accident_usd": 25000,
       "additional_requirements": "UM/UIM BI: $25,000/$50,000",
-      "notes": "",
-      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+      "notes": ""
     },
     {
       "state": "Montana",
@@ -328,8 +302,7 @@
       "bodily_injury_per_accident_usd": 50000,
       "property_damage_per_accident_usd": 20000,
       "additional_requirements": "Not required",
-      "notes": "",
-      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+      "notes": ""
     },
     {
       "state": "Nebraska",
@@ -340,8 +313,7 @@
       "bodily_injury_per_accident_usd": 50000,
       "property_damage_per_accident_usd": 25000,
       "additional_requirements": "UM/UIM BI: $25,000/$50,000",
-      "notes": "",
-      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+      "notes": ""
     },
     {
       "state": "Nevada",
@@ -352,8 +324,7 @@
       "bodily_injury_per_accident_usd": 50000,
       "property_damage_per_accident_usd": 20000,
       "additional_requirements": "Not required",
-      "notes": "",
-      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+      "notes": ""
     },
     {
       "state": "New Hampshire",
@@ -364,8 +335,7 @@
       "bodily_injury_per_accident_usd": 50000,
       "property_damage_per_accident_usd": 25000,
       "additional_requirements": "If insured: MedPay $1,000; UM/UIM BI $25,000/$50,000",
-      "notes": "Only US state not requiring auto insurance if financial responsibility is met; limits apply if purchasing a policy.",
-      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+      "notes": "Only US state not requiring auto insurance if financial responsibility is met; limits apply if purchasing a policy."
     },
     {
       "state": "New Jersey",
@@ -376,8 +346,7 @@
       "bodily_injury_per_accident_usd": 70000,
       "property_damage_per_accident_usd": 25000,
       "additional_requirements": "UM BI: $25,000/$50,000; UMPD: $25,000; UIMPD: $25,000; PIP: $15,000",
-      "notes": "Standard policy minimums increased in 2026.",
-      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+      "notes": "Standard policy minimums increased in 2026."
     },
     {
       "state": "New Mexico",
@@ -388,8 +357,7 @@
       "bodily_injury_per_accident_usd": 50000,
       "property_damage_per_accident_usd": 10000,
       "additional_requirements": "Not required",
-      "notes": "",
-      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+      "notes": ""
     },
     {
       "state": "New York",
@@ -400,8 +368,7 @@
       "bodily_injury_per_accident_usd": 50000,
       "property_damage_per_accident_usd": 10000,
       "additional_requirements": "UM/UIM BI: $25,000/$50,000; PIP: $50,000",
-      "notes": "",
-      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+      "notes": ""
     },
     {
       "state": "North Carolina",
@@ -412,8 +379,7 @@
       "bodily_injury_per_accident_usd": 100000,
       "property_damage_per_accident_usd": 50000,
       "additional_requirements": "UM BI: $50,000/$100,000; UMPD: $50,000",
-      "notes": "Updated July 1, 2025 from 30/60/25 to 50/100/50.",
-      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+      "notes": "Updated July 1, 2025 from 30/60/25 to 50/100/50."
     },
     {
       "state": "North Dakota",
@@ -424,8 +390,7 @@
       "bodily_injury_per_accident_usd": 50000,
       "property_damage_per_accident_usd": 25000,
       "additional_requirements": "UM/UIM BI: $25,000/$50,000; PIP: $30,000",
-      "notes": "",
-      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+      "notes": ""
     },
     {
       "state": "Ohio",
@@ -436,8 +401,7 @@
       "bodily_injury_per_accident_usd": 50000,
       "property_damage_per_accident_usd": 25000,
       "additional_requirements": "Not required",
-      "notes": "",
-      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+      "notes": ""
     },
     {
       "state": "Oklahoma",
@@ -448,8 +412,7 @@
       "bodily_injury_per_accident_usd": 50000,
       "property_damage_per_accident_usd": 25000,
       "additional_requirements": "Not required",
-      "notes": "",
-      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+      "notes": ""
     },
     {
       "state": "Oregon",
@@ -460,8 +423,7 @@
       "bodily_injury_per_accident_usd": 50000,
       "property_damage_per_accident_usd": 20000,
       "additional_requirements": "UM BI: $25,000/$50,000; PIP: $15,000",
-      "notes": "",
-      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+      "notes": ""
     },
     {
       "state": "Pennsylvania",
@@ -472,8 +434,7 @@
       "bodily_injury_per_accident_usd": 30000,
       "property_damage_per_accident_usd": 5000,
       "additional_requirements": "PIP (Medical Benefits): $5,000",
-      "notes": "",
-      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+      "notes": ""
     },
     {
       "state": "Rhode Island",
@@ -484,8 +445,7 @@
       "bodily_injury_per_accident_usd": 50000,
       "property_damage_per_accident_usd": 25000,
       "additional_requirements": "Not required",
-      "notes": "",
-      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+      "notes": ""
     },
     {
       "state": "South Carolina",
@@ -496,8 +456,7 @@
       "bodily_injury_per_accident_usd": 50000,
       "property_damage_per_accident_usd": 25000,
       "additional_requirements": "UM BI: $25,000/$50,000; UMPD: $25,000",
-      "notes": "",
-      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+      "notes": ""
     },
     {
       "state": "South Dakota",
@@ -508,8 +467,7 @@
       "bodily_injury_per_accident_usd": 50000,
       "property_damage_per_accident_usd": 25000,
       "additional_requirements": "UM/UIM BI: $25,000/$50,000",
-      "notes": "",
-      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+      "notes": ""
     },
     {
       "state": "Tennessee",
@@ -520,8 +478,7 @@
       "bodily_injury_per_accident_usd": 50000,
       "property_damage_per_accident_usd": 25000,
       "additional_requirements": "Not required",
-      "notes": "",
-      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+      "notes": ""
     },
     {
       "state": "Texas",
@@ -532,8 +489,7 @@
       "bodily_injury_per_accident_usd": 60000,
       "property_damage_per_accident_usd": 25000,
       "additional_requirements": "Not required",
-      "notes": "",
-      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+      "notes": ""
     },
     {
       "state": "Utah",
@@ -544,8 +500,7 @@
       "bodily_injury_per_accident_usd": 65000,
       "property_damage_per_accident_usd": 25000,
       "additional_requirements": "PIP: $3,000",
-      "notes": "Updated Jan 1, 2025 from 25/65/15 to 30/65/25.",
-      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+      "notes": "Updated Jan 1, 2025 from 25/65/15 to 30/65/25."
     },
     {
       "state": "Vermont",
@@ -556,8 +511,7 @@
       "bodily_injury_per_accident_usd": 50000,
       "property_damage_per_accident_usd": 10000,
       "additional_requirements": "UM/UIM BI: $50,000/$100,000; UMPD: $10,000",
-      "notes": "",
-      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+      "notes": ""
     },
     {
       "state": "Virginia",
@@ -568,8 +522,7 @@
       "bodily_injury_per_accident_usd": 100000,
       "property_damage_per_accident_usd": 25000,
       "additional_requirements": "UM BI: $50,000/$100,000; UMPD: $25,000",
-      "notes": "Uninsured motorist fee option eliminated July 2024; limits rose to 50/100/25 Jan 1, 2025.",
-      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+      "notes": "Uninsured motorist fee option eliminated July 2024; limits rose to 50/100/25 Jan 1, 2025."
     },
     {
       "state": "Washington",
@@ -580,8 +533,7 @@
       "bodily_injury_per_accident_usd": 50000,
       "property_damage_per_accident_usd": 10000,
       "additional_requirements": "Not required",
-      "notes": "",
-      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+      "notes": ""
     },
     {
       "state": "West Virginia",
@@ -592,8 +544,7 @@
       "bodily_injury_per_accident_usd": 50000,
       "property_damage_per_accident_usd": 25000,
       "additional_requirements": "UM BI: $25,000/$50,000; UMPD: $25,000",
-      "notes": "",
-      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+      "notes": ""
     },
     {
       "state": "Wisconsin",
@@ -604,8 +555,7 @@
       "bodily_injury_per_accident_usd": 50000,
       "property_damage_per_accident_usd": 10000,
       "additional_requirements": "UM BI: $25,000/$50,000",
-      "notes": "",
-      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+      "notes": ""
     },
     {
       "state": "Wyoming",
@@ -616,8 +566,7 @@
       "bodily_injury_per_accident_usd": 50000,
       "property_damage_per_accident_usd": 20000,
       "additional_requirements": "Not required",
-      "notes": "",
-      "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
+      "notes": ""
     }
   ]
 }
