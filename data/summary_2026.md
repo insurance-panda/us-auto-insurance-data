@@ -2,12 +2,13 @@
 
 Analytical highlights derived from [`state_minimums_2026.csv`](state_minimums_2026.csv) covering all 50 US states and Washington, D.C. (51 jurisdictions). Primary reference: [Insure.com — Minimum Car Insurance Coverage Levels by State](https://www.insure.com/car-insurance/minimum-coverage-levels.html).
 
-## 1. Notable 2025–2026 Statutory Limit Increases (6 States)
+## 1. Notable 2025–2026 Statutory Limit Increases (7 States)
 
 | State | 2026 Minimum | Notes |
 | --- | --- | --- |
 | California (CA) | `30/60/15` | Updated Jan 1, 2025 from `15/30/5`. |
-| Massachusetts (MA) | `25/50/30` | Limits updated in 2025 to `25/50/30`. |
+| Hawaii (HI) | `40/80/20` | Updated Jan 1, 2026 from `20/40/10`. |
+| Massachusetts (MA) | `25/50/30` | Updated July 1, 2025 from `20/40/5`; uninsured auto bodily injury rose to `25/50`. |
 | New Jersey (NJ) | `35/70/25` | Standard policy minimums increased in 2026. |
 | North Carolina (NC) | `50/100/50` | Updated July 1, 2025 from `30/60/25`. |
 | Utah (UT) | `30/65/25` | Updated Jan 1, 2025 from `25/65/15`. |
@@ -24,7 +25,7 @@ Analytical highlights derived from [`state_minimums_2026.csv`](state_minimums_20
 ## 3. Lowest Minimum Property Damage Limits
 
 - **$5,000 (1 state):** Pennsylvania (`15/30/5`)
-- **$10,000 (11 jurisdictions):** Delaware, District of Columbia, Florida, Hawaii, Michigan, Minnesota, New Mexico, New York, Vermont, Washington, Wisconsin
+- **$10,000 (10 jurisdictions):** Delaware, District of Columbia, Florida, Michigan, Minnesota, New Mexico, New York, Vermont, Washington, Wisconsin
 
 ## 4. States Requiring Personal Injury Protection (PIP) (13 States)
 

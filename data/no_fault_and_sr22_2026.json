@@ -108,7 +108,7 @@
       "fault_system": "No-Fault (Pure)",
       "sr22_filing_type": "SR-22 & FR-44",
       "uses_fr44": true,
-      "liability_shorthand_2026": "10/20/10",
+      "liability_shorthand_2026": "0/0/10",
       "notes": "FR-44 required for DUI/DWI (100/300/50 limits, typically 3 years); SR-22 used for non-DUI violations.",
       "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
     },
@@ -128,7 +128,7 @@
       "fault_system": "No-Fault (Pure)",
       "sr22_filing_type": "SR-22",
       "uses_fr44": false,
-      "liability_shorthand_2026": "20/40/10",
+      "liability_shorthand_2026": "40/80/20",
       "notes": "SR-22 certificate used for qualifying violations (typically 3 years; verify exact term with state DMV).",
       "compare_url": "https://www.insurancepanda.com/car-insurance-comparison/"
     },

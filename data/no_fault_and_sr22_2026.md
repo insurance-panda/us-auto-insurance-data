@@ -13,9 +13,9 @@ Reference table across all 50 US states and Washington, D.C., maintained by [Ins
 | Connecticut | CT | At-Fault (Tort) | SR-22 | `25/50/25` | SR-22 certificate used for qualifying violations (typically 3 years; verify exact term with state DMV). |
 | Delaware | DE | At-Fault (Tort) | Not Used | `25/50/10` | State does not use SR-22 certificates; uses alternative financial responsibility verification. |
 | District of Columbia | DC | At-Fault (Tort) | SR-22 | `25/50/10` | SR-22 certificate used for qualifying violations (typically 3 years; verify exact term with state DMV). |
-| Florida | FL | No-Fault (Pure) | SR-22 & FR-44 | `10/20/10` | FR-44 required for DUI/DWI (100/300/50 limits, typically 3 years); SR-22 used for non-DUI violations. |
+| Florida | FL | No-Fault (Pure) | SR-22 & FR-44 | `0/0/10` | FR-44 required for DUI/DWI (100/300/50 limits, typically 3 years); SR-22 used for non-DUI violations. |
 | Georgia | GA | At-Fault (Tort) | SR-22 | `25/50/25` | SR-22 certificate used for qualifying violations (typically 3 years; verify exact term with state DMV). |
-| Hawaii | HI | No-Fault (Pure) | SR-22 | `20/40/10` | SR-22 certificate used for qualifying violations (typically 3 years; verify exact term with state DMV). |
+| Hawaii | HI | No-Fault (Pure) | SR-22 | `40/80/20` | SR-22 certificate used for qualifying violations (typically 3 years; verify exact term with state DMV). |
 | Idaho | ID | At-Fault (Tort) | SR-22 | `25/50/15` | SR-22 certificate used for qualifying violations (typically 3 years; verify exact term with state DMV). |
 | Illinois | IL | At-Fault (Tort) | SR-22 | `25/50/20` | SR-22 certificate used for qualifying violations (typically 3 years; verify exact term with state DMV). |
 | Indiana | IN | At-Fault (Tort) | SR-22 | `25/50/25` | SR-22 certificate used for qualifying violations (typically 3 years; verify exact term with state DMV). |
