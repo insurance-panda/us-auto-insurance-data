@@ -24,6 +24,8 @@ Open, machine-readable datasets of **2026 statutory minimum auto insurance liabi
 - **SR-22 & FR-44 rules:** 8 states do not use SR-22 certificates (DE, KY, MN, NM, NY, NC, OK, PA); only Florida and Virginia use FR-44 filings for DUI/major convictions.
 - **Notable 2025–2026 statutory limit increases:** California (`30/60/15`), Hawaii (`40/80/20`), Massachusetts (`25/50/30`), New Jersey (`35/70/25`), North Carolina (`50/100/50`), Utah (`30/65/25`), and Virginia (`50/100/25`).
 
+Compiled by [Insurance Panda](https://www.insurancepanda.com/). To compare car insurance quotes, visit [insurancepanda.com/car-insurance-comparison](https://www.insurancepanda.com/car-insurance-comparison/).
+
 ## Sources & Companion Repositories
 
 - **State Minimums Reference:** [Insure.com — Minimum Car Insurance Coverage Levels by State (Updated Oct 2026)](https://www.insure.com/car-insurance/minimum-coverage-levels.html)

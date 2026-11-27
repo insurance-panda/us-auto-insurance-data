@@ -8,7 +8,7 @@ authors:
     website: "https://www.insurancepanda.com/"
   - family-names: "Shaffer"
     given-names: "James"
-version: "2026.3.0"
+version: "2026.4.0"
 date-released: "2026-11-26"
 doi: "10.5281/zenodo.24434169"
 license: MIT
