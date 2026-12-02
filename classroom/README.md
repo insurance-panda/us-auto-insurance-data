@@ -16,6 +16,14 @@ Students match six car insurance coverages to eight everyday situations, do the 
 
 Download: [which-coverage-pays-car-insurance-worksheet.pdf](which-coverage-pays-car-insurance-worksheet.pdf)
 
+## Who Pays After a Crash?
+
+Students learn the difference between at-fault and no-fault states, work out who pays first for each bill after one crash in Ohio and in New York, and compare how far minimum PIP goes in four no-fault states.
+
+Download: [who-pays-after-a-crash-worksheet.pdf](who-pays-after-a-crash-worksheet.pdf)
+
+The numbers come from [no_fault_and_sr22_2026.csv](../data/no_fault_and_sr22_2026.csv) and [state_minimums_2026.csv](../data/state_minimums_2026.csv).
+
 ## License
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Free to copy and adapt with credit to Insurance Panda (https://www.insurancepanda.com).
