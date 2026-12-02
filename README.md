@@ -16,6 +16,7 @@ Open, machine-readable datasets of **2026 statutory minimum auto insurance liabi
 | [`data/no_fault_and_sr22_2026.md`](data/no_fault_and_sr22_2026.md) | Markdown | Human-readable fault-system and SR-22/FR-44 reference table. |
 | [`data/summary_2026.md`](data/summary_2026.md) | Markdown | Summary breakdowns (2025–2026 limit increases, highest/lowest minimums, PIP & UM/UIM states). |
 | [`datapackage.json`](datapackage.json) | JSON | Frictionless Data Package schema descriptor. |
+| [`classroom/state-minimum-car-insurance-worksheet.pdf`](classroom/state-minimum-car-insurance-worksheet.pdf) | PDF | One-page classroom worksheet with answer key, built on this dataset (CC BY 4.0). |
 
 ## 2026 Highlights
 
