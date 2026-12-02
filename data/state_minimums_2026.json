@@ -2,7 +2,7 @@
   "dataset": "US State Minimum Auto Insurance Requirements (2026)",
   "publisher": "Insurance Panda",
   "website": "https://www.insurancepanda.com/",
-  "last_verified": "2026-11-26",
+  "last_verified": "2026-12-02",
   "reference_source": "https://www.insure.com/car-insurance/minimum-coverage-levels.html",
   "disclaimer": "Educational reference only. Statutory limits and coverage rules change; verify current requirements with your state DMV or Department of Insurance. Insurance Panda is an independent comparison and education service, not an insurance company or underwriter.",
   "jurisdiction_count": 51,
@@ -16,7 +16,9 @@
       "bodily_injury_per_accident_usd": 50000,
       "property_damage_per_accident_usd": 25000,
       "additional_requirements": "Not required",
-      "notes": ""
+      "notes": "",
+      "official_source": "Alabama Department of Revenue",
+      "official_source_url": "https://www.revenue.alabama.gov/tax-types/mandatory-liability-insurance/"
     },
     {
       "state": "Alaska",
@@ -27,7 +29,9 @@
       "bodily_injury_per_accident_usd": 100000,
       "property_damage_per_accident_usd": 25000,
       "additional_requirements": "Not required",
-      "notes": ""
+      "notes": "",
+      "official_source": "Alaska Division of Motor Vehicles",
+      "official_source_url": "https://dmv.alaska.gov/vehicle-services/mandatory-insurance"
     },
     {
       "state": "Arizona",
@@ -38,7 +42,9 @@
       "bodily_injury_per_accident_usd": 50000,
       "property_damage_per_accident_usd": 15000,
       "additional_requirements": "Not required",
-      "notes": ""
+      "notes": "",
+      "official_source": "Arizona Department of Transportation",
+      "official_source_url": "https://azdot.gov/mvd/services/vehicle-services/vehicle-insurance-information"
     },
     {
       "state": "Arkansas",
@@ -49,7 +55,9 @@
       "bodily_injury_per_accident_usd": 50000,
       "property_damage_per_accident_usd": 25000,
       "additional_requirements": "Not required",
-      "notes": ""
+      "notes": "",
+      "official_source": "Arkansas Insurance Department",
+      "official_source_url": "https://insurance.arkansas.gov/documents/automobile-insurance-brochure/"
     },
     {
       "state": "California",
@@ -60,7 +68,9 @@
       "bodily_injury_per_accident_usd": 60000,
       "property_damage_per_accident_usd": 15000,
       "additional_requirements": "Not required",
-      "notes": "Updated Jan 1, 2025 from 15/30/5 to 30/60/15."
+      "notes": "Updated Jan 1, 2025 from 15/30/5 to 30/60/15.",
+      "official_source": "California Department of Motor Vehicles",
+      "official_source_url": "https://www.dmv.ca.gov/portal/vehicle-registration/insurance-requirements/"
     },
     {
       "state": "Colorado",
@@ -71,7 +81,9 @@
       "bodily_injury_per_accident_usd": 50000,
       "property_damage_per_accident_usd": 15000,
       "additional_requirements": "Not required",
-      "notes": ""
+      "notes": "",
+      "official_source": "Colorado Division of Insurance",
+      "official_source_url": "https://doi.colorado.gov/insurance-products/auto-insurance"
     },
     {
       "state": "Connecticut",
@@ -82,7 +94,9 @@
       "bodily_injury_per_accident_usd": 50000,
       "property_damage_per_accident_usd": 25000,
       "additional_requirements": "UM/UIM BI: $25,000/$50,000",
-      "notes": ""
+      "notes": "",
+      "official_source": "Connecticut Insurance Department",
+      "official_source_url": "https://portal.ct.gov/cid/knowledge-base/articles/what-is-auto-insurance"
     },
     {
       "state": "Delaware",
@@ -93,7 +107,9 @@
       "bodily_injury_per_accident_usd": 50000,
       "property_damage_per_accident_usd": 10000,
       "additional_requirements": "PIP: $15,000 per person / $30,000 per accident",
-      "notes": ""
+      "notes": "",
+      "official_source": "Delaware Division of Motor Vehicles",
+      "official_source_url": "https://dmv.de.gov/VehicleServices/registration/index.shtml?dc=ve_reg_insurance"
     },
     {
       "state": "District of Columbia",
@@ -104,7 +120,9 @@
       "bodily_injury_per_accident_usd": 50000,
       "property_damage_per_accident_usd": 10000,
       "additional_requirements": "UM BI: $25,000/$50,000; UMPD: $5,000",
-      "notes": ""
+      "notes": "",
+      "official_source": "DC Department of Motor Vehicles",
+      "official_source_url": "https://dmv.dc.gov/service/vehicle-insurance"
     },
     {
       "state": "Florida",
@@ -115,7 +133,9 @@
       "bodily_injury_per_accident_usd": 0,
       "property_damage_per_accident_usd": 10000,
       "additional_requirements": "PIP: $10,000",
-      "notes": "Bodily injury liability isn't required to register most private passenger vehicles. After certain crashes or violations, drivers must show 10/20/10 under the Financial Responsibility Law, or 100/300/50 (FR-44) after a DUI."
+      "notes": "Bodily injury liability isn't required to register most private passenger vehicles. After certain crashes or violations, drivers must show 10/20/10 under the Financial Responsibility Law, or 100/300/50 (FR-44) after a DUI.",
+      "official_source": "Florida Highway Safety and Motor Vehicles",
+      "official_source_url": "https://www.flhsmv.gov/insurance/"
     },
     {
       "state": "Georgia",
@@ -126,7 +146,9 @@
       "bodily_injury_per_accident_usd": 50000,
       "property_damage_per_accident_usd": 25000,
       "additional_requirements": "Not required",
-      "notes": ""
+      "notes": "",
+      "official_source": "Georgia Office of Commissioner of Insurance",
+      "official_source_url": "https://oci.georgia.gov/insurance-resources/auto"
     },
     {
       "state": "Hawaii",
@@ -137,7 +159,9 @@
       "bodily_injury_per_accident_usd": 80000,
       "property_damage_per_accident_usd": 20000,
       "additional_requirements": "PIP: $10,000",
-      "notes": "Limits increased from 20/40/10 to 40/80/20 for policies effective on or after January 1, 2026."
+      "notes": "Limits increased from 20/40/10 to 40/80/20 for policies effective on or after January 1, 2026.",
+      "official_source": "Hawaii Insurance Division",
+      "official_source_url": "https://cca.hawaii.gov/ins/files/2023/05/Auto-Minimum-Limits-FAQs.pdf"
     },
     {
       "state": "Idaho",
@@ -148,7 +172,9 @@
       "bodily_injury_per_accident_usd": 50000,
       "property_damage_per_accident_usd": 15000,
       "additional_requirements": "Not required",
-      "notes": ""
+      "notes": "",
+      "official_source": "Idaho Department of Insurance",
+      "official_source_url": "https://doi.idaho.gov/consumers/auto-insurance/required-auto-coverage/"
     },
     {
       "state": "Illinois",
@@ -159,7 +185,9 @@
       "bodily_injury_per_accident_usd": 50000,
       "property_damage_per_accident_usd": 20000,
       "additional_requirements": "UM BI: $25,000/$50,000; UMPD: $5,000",
-      "notes": ""
+      "notes": "",
+      "official_source": "Illinois Department of Insurance",
+      "official_source_url": "https://idoi.illinois.gov/consumers/consumerinsurance/auto-insurance-shopping-guide.html"
     },
     {
       "state": "Indiana",
@@ -170,7 +198,9 @@
       "bodily_injury_per_accident_usd": 50000,
       "property_damage_per_accident_usd": 25000,
       "additional_requirements": "Not required",
-      "notes": ""
+      "notes": "",
+      "official_source": "Indiana Bureau of Motor Vehicles",
+      "official_source_url": "https://www.in.gov/bmv/licenses-permits-ids/suspension-and-reinstatement/proof-of-financial-responsibility"
     },
     {
       "state": "Iowa",
@@ -181,7 +211,9 @@
       "bodily_injury_per_accident_usd": 40000,
       "property_damage_per_accident_usd": 15000,
       "additional_requirements": "Not required",
-      "notes": ""
+      "notes": "",
+      "official_source": "Iowa Insurance Division",
+      "official_source_url": "https://iid.iowa.gov/consumers/insurance/auto"
     },
     {
       "state": "Kansas",
@@ -192,7 +224,9 @@
       "bodily_injury_per_accident_usd": 50000,
       "property_damage_per_accident_usd": 25000,
       "additional_requirements": "UM BI: $25,000/$50,000; PIP: $4,500",
-      "notes": ""
+      "notes": "",
+      "official_source": "Kansas Department of Insurance",
+      "official_source_url": "https://insurance.ks.gov/documents/department/publications/auto-shoppers-guide.pdf"
     },
     {
       "state": "Kentucky",
@@ -203,7 +237,9 @@
       "bodily_injury_per_accident_usd": 50000,
       "property_damage_per_accident_usd": 25000,
       "additional_requirements": "Not required (PIP optional opt-out)",
-      "notes": ""
+      "notes": "",
+      "official_source": "Kentucky Transportation Cabinet",
+      "official_source_url": "https://drive.ky.gov/Vehicles/Pages/Mandatory-Insurance.aspx"
     },
     {
       "state": "Louisiana",
@@ -214,7 +250,9 @@
       "bodily_injury_per_accident_usd": 30000,
       "property_damage_per_accident_usd": 25000,
       "additional_requirements": "Not required",
-      "notes": ""
+      "notes": "",
+      "official_source": "Louisiana Department of Insurance",
+      "official_source_url": "https://www.ldi.la.gov/docs/default-source/documents/publicaffairs/consumerpublications/consumer's-guide-to-auto-insurance.pdf"
     },
     {
       "state": "Maine",
@@ -225,7 +263,9 @@
       "bodily_injury_per_accident_usd": 100000,
       "property_damage_per_accident_usd": 25000,
       "additional_requirements": "MedPay: $2,000; UM BI: $50,000/$100,000",
-      "notes": ""
+      "notes": "",
+      "official_source": "Maine Bureau of Insurance",
+      "official_source_url": "https://www.maine.gov/pfr/insurance/consumers/auto-insurance/insurance-required-by-law"
     },
     {
       "state": "Maryland",
@@ -236,7 +276,9 @@
       "bodily_injury_per_accident_usd": 60000,
       "property_damage_per_accident_usd": 15000,
       "additional_requirements": "UM BI: $30,000/$60,000; UMPD: $15,000",
-      "notes": ""
+      "notes": "",
+      "official_source": "Maryland Motor Vehicle Administration",
+      "official_source_url": "https://mva.maryland.gov/title-registration/auto-insurance-requirements"
     },
     {
       "state": "Massachusetts",
@@ -247,7 +289,9 @@
       "bodily_injury_per_accident_usd": 50000,
       "property_damage_per_accident_usd": 30000,
       "additional_requirements": "UM BI: $25,000/$50,000; PIP: $8,000",
-      "notes": "Limits increased July 1, 2025 to 25/50/30; uninsured auto bodily injury rose from 20/40 to 25/50."
+      "notes": "Limits increased July 1, 2025 to 25/50/30; uninsured auto bodily injury rose from 20/40 to 25/50.",
+      "official_source": "Massachusetts Division of Insurance",
+      "official_source_url": "https://www.mass.gov/info-details/basics-of-auto-insurance"
     },
     {
       "state": "Michigan",
@@ -258,7 +302,9 @@
       "bodily_injury_per_accident_usd": 100000,
       "property_damage_per_accident_usd": 10000,
       "additional_requirements": "Property Protection: $1,000,000; PIP: $250,000 (standard tier)",
-      "notes": ""
+      "notes": "",
+      "official_source": "Michigan Department of Insurance and Financial Services",
+      "official_source_url": "https://www.michigan.gov/autoinsurance/frequently-asked-questions"
     },
     {
       "state": "Minnesota",
@@ -269,7 +315,9 @@
       "bodily_injury_per_accident_usd": 60000,
       "property_damage_per_accident_usd": 10000,
       "additional_requirements": "UM/UIM BI: $25,000/$50,000; PIP: $40,000",
-      "notes": ""
+      "notes": "",
+      "official_source": "Minnesota Department of Commerce",
+      "official_source_url": "https://mn.gov/commerce-stat/pdfs/auto-insurance-guide.pdf"
     },
     {
       "state": "Mississippi",
@@ -280,7 +328,9 @@
       "bodily_injury_per_accident_usd": 50000,
       "property_damage_per_accident_usd": 25000,
       "additional_requirements": "Not required",
-      "notes": ""
+      "notes": "",
+      "official_source": "Mississippi Insurance Department",
+      "official_source_url": "https://www.mid.ms.gov/mississippi-insurance-department/consumers/auto-insurance/"
     },
     {
       "state": "Missouri",
@@ -291,7 +341,9 @@
       "bodily_injury_per_accident_usd": 50000,
       "property_damage_per_accident_usd": 25000,
       "additional_requirements": "UM/UIM BI: $25,000/$50,000",
-      "notes": ""
+      "notes": "",
+      "official_source": "Missouri Department of Revenue",
+      "official_source_url": "https://dor.mo.gov/driver-license/insurance/"
     },
     {
       "state": "Montana",
@@ -302,7 +354,9 @@
       "bodily_injury_per_accident_usd": 50000,
       "property_damage_per_accident_usd": 20000,
       "additional_requirements": "Not required",
-      "notes": ""
+      "notes": "",
+      "official_source": "Montana Code Annotated 61-6-103",
+      "official_source_url": "https://mca.legmt.gov/bills/mca/title_0610/chapter_0060/part_0010/section_0030/0610-0060-0010-0030.html"
     },
     {
       "state": "Nebraska",
@@ -313,7 +367,9 @@
       "bodily_injury_per_accident_usd": 50000,
       "property_damage_per_accident_usd": 25000,
       "additional_requirements": "UM/UIM BI: $25,000/$50,000",
-      "notes": ""
+      "notes": "",
+      "official_source": "Nebraska Department of Insurance",
+      "official_source_url": "https://doi.nebraska.gov/important-auto-insurance-and-types-coverage"
     },
     {
       "state": "Nevada",
@@ -324,7 +380,9 @@
       "bodily_injury_per_accident_usd": 50000,
       "property_damage_per_accident_usd": 20000,
       "additional_requirements": "Not required",
-      "notes": ""
+      "notes": "",
+      "official_source": "Nevada Division of Insurance",
+      "official_source_url": "https://doi.nv.gov/Consumers/Automobile-Insurance/"
     },
     {
       "state": "New Hampshire",
@@ -335,7 +393,9 @@
       "bodily_injury_per_accident_usd": 50000,
       "property_damage_per_accident_usd": 25000,
       "additional_requirements": "If insured: MedPay $1,000; UM/UIM BI $25,000/$50,000",
-      "notes": "Only US state not requiring auto insurance if financial responsibility is met; limits apply if purchasing a policy."
+      "notes": "Only US state not requiring auto insurance if financial responsibility is met; limits apply if purchasing a policy.",
+      "official_source": "New Hampshire Insurance Department",
+      "official_source_url": "https://mm.nh.gov/files/uploads/nhid/documents/nh-auto-guide.pdf"
     },
     {
       "state": "New Jersey",
@@ -346,7 +406,9 @@
       "bodily_injury_per_accident_usd": 70000,
       "property_damage_per_accident_usd": 25000,
       "additional_requirements": "UM BI: $25,000/$50,000; UMPD: $25,000; UIMPD: $25,000; PIP: $15,000",
-      "notes": "Standard policy minimums increased in 2026."
+      "notes": "Standard policy minimums increased in 2026.",
+      "official_source": "New Jersey Department of Banking and Insurance",
+      "official_source_url": "https://www.nj.gov/dobi/division_consumers/pdf/autoguide2026.pdf"
     },
     {
       "state": "New Mexico",
@@ -357,7 +419,9 @@
       "bodily_injury_per_accident_usd": 50000,
       "property_damage_per_accident_usd": 10000,
       "additional_requirements": "Not required",
-      "notes": ""
+      "notes": "",
+      "official_source": "New Mexico Motor Vehicle Division",
+      "official_source_url": "https://www.mvd.newmexico.gov/vehicles/insurance/"
     },
     {
       "state": "New York",
@@ -368,7 +432,9 @@
       "bodily_injury_per_accident_usd": 50000,
       "property_damage_per_accident_usd": 10000,
       "additional_requirements": "UM/UIM BI: $25,000/$50,000; PIP: $50,000",
-      "notes": ""
+      "notes": "",
+      "official_source": "New York Department of Motor Vehicles",
+      "official_source_url": "https://dmv.ny.gov/insurance/insurance-requirements"
     },
     {
       "state": "North Carolina",
@@ -379,7 +445,9 @@
       "bodily_injury_per_accident_usd": 100000,
       "property_damage_per_accident_usd": 50000,
       "additional_requirements": "UM BI: $50,000/$100,000; UMPD: $50,000",
-      "notes": "Updated July 1, 2025 from 30/60/25 to 50/100/50."
+      "notes": "Updated July 1, 2025 from 30/60/25 to 50/100/50.",
+      "official_source": "North Carolina Division of Motor Vehicles",
+      "official_source_url": "https://www.ncdot.gov/dmv/title-registration/insurance-requirements/Pages/default.aspx"
     },
     {
       "state": "North Dakota",
@@ -390,7 +458,9 @@
       "bodily_injury_per_accident_usd": 50000,
       "property_damage_per_accident_usd": 25000,
       "additional_requirements": "UM/UIM BI: $25,000/$50,000; PIP: $30,000",
-      "notes": ""
+      "notes": "",
+      "official_source": "North Dakota Insurance Department",
+      "official_source_url": "https://www.insurance.nd.gov/consumers/insurance/auto"
     },
     {
       "state": "Ohio",
@@ -401,7 +471,9 @@
       "bodily_injury_per_accident_usd": 50000,
       "property_damage_per_accident_usd": 25000,
       "additional_requirements": "Not required",
-      "notes": ""
+      "notes": "",
+      "official_source": "Ohio Bureau of Motor Vehicles",
+      "official_source_url": "https://www.bmv.ohio.gov/dl-mandatory-insurance.aspx"
     },
     {
       "state": "Oklahoma",
@@ -412,7 +484,9 @@
       "bodily_injury_per_accident_usd": 50000,
       "property_damage_per_accident_usd": 25000,
       "additional_requirements": "Not required",
-      "notes": ""
+      "notes": "",
+      "official_source": "Oklahoma Insurance Department",
+      "official_source_url": "https://www.oid.ok.gov/faqs/"
     },
     {
       "state": "Oregon",
@@ -423,7 +497,9 @@
       "bodily_injury_per_accident_usd": 50000,
       "property_damage_per_accident_usd": 20000,
       "additional_requirements": "UM BI: $25,000/$50,000; PIP: $15,000",
-      "notes": ""
+      "notes": "",
+      "official_source": "Oregon Driver and Motor Vehicle Services",
+      "official_source_url": "https://www.oregon.gov/odot/dmv/pages/driverid/insurance.aspx"
     },
     {
       "state": "Pennsylvania",
@@ -434,7 +510,9 @@
       "bodily_injury_per_accident_usd": 30000,
       "property_damage_per_accident_usd": 5000,
       "additional_requirements": "PIP (Medical Benefits): $5,000",
-      "notes": ""
+      "notes": "",
+      "official_source": "Pennsylvania Insurance Department",
+      "official_source_url": "https://www.pa.gov/agencies/insurance/consumer-help-center/learn-about-insurance/auto-insurance"
     },
     {
       "state": "Rhode Island",
@@ -445,7 +523,9 @@
       "bodily_injury_per_accident_usd": 50000,
       "property_damage_per_accident_usd": 25000,
       "additional_requirements": "Not required",
-      "notes": ""
+      "notes": "",
+      "official_source": "Rhode Island General Laws 31-47-2",
+      "official_source_url": "https://webserver.rilegislature.gov/Statutes/TITLE31/31-47/31-47-2.htm"
     },
     {
       "state": "South Carolina",
@@ -456,7 +536,9 @@
       "bodily_injury_per_accident_usd": 50000,
       "property_damage_per_accident_usd": 25000,
       "additional_requirements": "UM BI: $25,000/$50,000; UMPD: $25,000",
-      "notes": ""
+      "notes": "",
+      "official_source": "South Carolina Department of Insurance",
+      "official_source_url": "https://www.doi.sc.gov/FAQ.aspx?QID=314"
     },
     {
       "state": "South Dakota",
@@ -467,7 +549,9 @@
       "bodily_injury_per_accident_usd": 50000,
       "property_damage_per_accident_usd": 25000,
       "additional_requirements": "UM/UIM BI: $25,000/$50,000",
-      "notes": ""
+      "notes": "",
+      "official_source": "South Dakota Codified Laws 32-35-70",
+      "official_source_url": "https://sdlegislature.gov/Statutes/32-35-70"
     },
     {
       "state": "Tennessee",
@@ -478,7 +562,9 @@
       "bodily_injury_per_accident_usd": 50000,
       "property_damage_per_accident_usd": 25000,
       "additional_requirements": "Not required",
-      "notes": ""
+      "notes": "",
+      "official_source": "Tennessee Department of Revenue",
+      "official_source_url": "https://www.tn.gov/revenue/title-and-registration/drive-insured-tennessee/why-you-should-have-insurance.html"
     },
     {
       "state": "Texas",
@@ -489,7 +575,9 @@
       "bodily_injury_per_accident_usd": 60000,
       "property_damage_per_accident_usd": 25000,
       "additional_requirements": "Not required",
-      "notes": ""
+      "notes": "",
+      "official_source": "Texas Department of Insurance",
+      "official_source_url": "https://www.tdi.texas.gov/pubs/consumer/cb020.html"
     },
     {
       "state": "Utah",
@@ -500,7 +588,9 @@
       "bodily_injury_per_accident_usd": 65000,
       "property_damage_per_accident_usd": 25000,
       "additional_requirements": "PIP: $3,000",
-      "notes": "Updated Jan 1, 2025 from 25/65/15 to 30/65/25."
+      "notes": "Updated Jan 1, 2025 from 25/65/15 to 30/65/25.",
+      "official_source": "Utah Code 31A-22-304",
+      "official_source_url": "https://le.utah.gov/xcode/Title31A/Chapter22/C31A-22-S304_2023050320230503.pdf"
     },
     {
       "state": "Vermont",
@@ -511,7 +601,9 @@
       "bodily_injury_per_accident_usd": 50000,
       "property_damage_per_accident_usd": 10000,
       "additional_requirements": "UM/UIM BI: $50,000/$100,000; UMPD: $10,000",
-      "notes": ""
+      "notes": "",
+      "official_source": "Vermont Department of Financial Regulation",
+      "official_source_url": "https://dfr.vermont.gov/consumers/explore-insurance/auto"
     },
     {
       "state": "Virginia",
@@ -522,7 +614,9 @@
       "bodily_injury_per_accident_usd": 100000,
       "property_damage_per_accident_usd": 25000,
       "additional_requirements": "UM BI: $50,000/$100,000; UMPD: $25,000",
-      "notes": "Uninsured motorist fee option eliminated July 2024; limits rose to 50/100/25 Jan 1, 2025."
+      "notes": "Uninsured motorist fee option eliminated July 2024; limits rose to 50/100/25 Jan 1, 2025.",
+      "official_source": "Virginia Department of Motor Vehicles",
+      "official_source_url": "https://www.dmv.virginia.gov/vehicles/insurance-requirements"
     },
     {
       "state": "Washington",
@@ -533,7 +627,9 @@
       "bodily_injury_per_accident_usd": 50000,
       "property_damage_per_accident_usd": 10000,
       "additional_requirements": "Not required",
-      "notes": ""
+      "notes": "",
+      "official_source": "Washington State Department of Licensing",
+      "official_source_url": "https://dol.wa.gov/driver-licenses-and-permits/mandatory-insurance"
     },
     {
       "state": "West Virginia",
@@ -544,7 +640,9 @@
       "bodily_injury_per_accident_usd": 50000,
       "property_damage_per_accident_usd": 25000,
       "additional_requirements": "UM BI: $25,000/$50,000; UMPD: $25,000",
-      "notes": ""
+      "notes": "",
+      "official_source": "West Virginia Division of Motor Vehicles",
+      "official_source_url": "https://dmv.wv.gov/consumer-insurance-information"
     },
     {
       "state": "Wisconsin",
@@ -555,7 +653,9 @@
       "bodily_injury_per_accident_usd": 50000,
       "property_damage_per_accident_usd": 10000,
       "additional_requirements": "UM BI: $25,000/$50,000",
-      "notes": ""
+      "notes": "",
+      "official_source": "Wisconsin Office of the Commissioner of Insurance",
+      "official_source_url": "https://oci.wi.gov/Pages/Consumers/PI-233.aspx"
     },
     {
       "state": "Wyoming",
@@ -566,7 +666,10 @@
       "bodily_injury_per_accident_usd": 50000,
       "property_damage_per_accident_usd": 20000,
       "additional_requirements": "Not required",
-      "notes": ""
+      "notes": "",
+      "official_source": "Wyoming Department of Transportation",
+      "official_source_url": "https://www.dot.state.wy.us/home/driver_license_records/suspensionsignition-interlock/Frequently%20Asked%20Questions.html"
     }
-  ]
+  ],
+  "official_sources_note": "Each state's official_source_url is a state government page or statute that states the liability minimum shown. Links checked December 2, 2026."
 }
