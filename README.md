@@ -8,7 +8,7 @@ Open, machine-readable datasets of **2026 statutory minimum auto insurance liabi
 
 | File | Format | Description |
 | --- | --- | --- |
-| [`data/state_minimums_2026.csv`](data/state_minimums_2026.csv) | CSV | 2026 statutory liability minimums, PIP, and UM/UIM across all 50 states + D.C. (51 rows). |
+| [`data/state_minimums_2026.csv`](data/state_minimums_2026.csv) | CSV | 2026 statutory liability minimums, PIP, and UM/UIM across all 50 states + D.C. (51 rows), with an official state source link per row. |
 | [`data/state_minimums_2026.json`](data/state_minimums_2026.json) | JSON | Structured JSON version of the 2026 state minimums dataset. |
 | [`data/state_minimums_2026.md`](data/state_minimums_2026.md) | Markdown | Human-readable 51-jurisdiction minimums table. |
 | [`data/no_fault_and_sr22_2026.csv`](data/no_fault_and_sr22_2026.csv) | CSV | At-fault vs. pure/choice no-fault classification and SR-22 / FR-44 filing status (51 rows). |
@@ -28,7 +28,8 @@ Compiled by [Insurance Panda](https://www.insurancepanda.com/). To compare car i
 
 ## Sources & Companion Repositories
 
-- **State Minimums Reference:** [Insure.com — Minimum Car Insurance Coverage Levels by State (Updated Oct 2026)](https://www.insure.com/car-insurance/minimum-coverage-levels.html)
+- **Official State Sources:** Every row in `state_minimums_2026` has an `official_source` and `official_source_url` column pointing to the state DMV, insurance department or statute that states that liability minimum. All 51 links were checked on December 2, 2026.
+- **Starting Reference:** [Insure.com — Minimum Car Insurance Coverage Levels by State (Updated Oct 2026)](https://www.insure.com/car-insurance/minimum-coverage-levels.html)
 - **No-Fault & SR-22 References:** [Liberty Mutual](https://www.libertymutual.com/insurance-resources/auto/what-are-no-fault-insurance-states), [Triple-I](https://www.iii.org/article/background-on-no-fault-auto-insurance), [InsurTool](https://insurtool.com/guides/sr-22-fr-44-by-state/), [Virginia DMV](https://www.dmv.virginia.gov/businesses/insurance/certifications), and [Texas DPS](https://www.dps.texas.gov/section/driver-license/financial-responsibility-insurance-certificate-sr-22)
 - **MCP Server:** [`insurance-panda/auto-insurance-mcp`](https://github.com/insurance-panda/auto-insurance-mcp)
 - **Agent Skills:** [`insurance-panda/skills`](https://github.com/insurance-panda/skills)

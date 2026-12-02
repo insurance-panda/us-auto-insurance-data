@@ -8,8 +8,8 @@ authors:
     website: "https://www.insurancepanda.com/"
   - family-names: "Shaffer"
     given-names: "James"
-version: "2026.4.0"
-date-released: "2026-11-26"
+version: "2026.5.0"
+date-released: "2026-12-02"
 doi: "10.5281/zenodo.24434169"
 license: MIT
 repository-code: "https://github.com/insurance-panda/us-auto-insurance-data"
