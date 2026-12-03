@@ -16,7 +16,8 @@ Open, machine-readable datasets of **2026 statutory minimum auto insurance liabi
 | [`data/no_fault_and_sr22_2026.md`](data/no_fault_and_sr22_2026.md) | Markdown | Human-readable fault-system and SR-22/FR-44 reference table. |
 | [`data/summary_2026.md`](data/summary_2026.md) | Markdown | Summary breakdowns (2025–2026 limit increases, highest/lowest minimums, PIP & UM/UIM states). |
 | [`datapackage.json`](datapackage.json) | JSON | Frictionless Data Package schema descriptor. |
-| [`classroom/state-minimum-car-insurance-worksheet.pdf`](classroom/state-minimum-car-insurance-worksheet.pdf) | PDF | One-page classroom worksheet with answer key, built on this dataset (CC BY 4.0). |
+| [`classroom/`](classroom/) | PDF | Three classroom worksheets with answer keys, in English and Spanish, built on this dataset (CC BY 4.0). |
+| [`handouts/`](handouts/) | PDF | One-page handouts for all 50 states and D.C.: what car insurance each one requires, in plain English (CC BY 4.0). |
 
 ## 2026 Highlights
 
@@ -26,6 +27,11 @@ Open, machine-readable datasets of **2026 statutory minimum auto insurance liabi
 - **Notable 2025–2026 statutory limit increases:** California (`30/60/15`), Hawaii (`40/80/20`), Massachusetts (`25/50/30`), New Jersey (`35/70/25`), North Carolina (`50/100/50`), Utah (`30/65/25`), and Virginia (`50/100/25`).
 
 Compiled by [Insurance Panda](https://www.insurancepanda.com/). To compare car insurance quotes, visit [insurancepanda.com/car-insurance-comparison](https://www.insurancepanda.com/car-insurance-comparison/).
+
+## Changelog
+
+- **2026.5.1 (December 2, 2026):** Corrected the `additional_requirements` column for Illinois, Kansas, Kentucky, Maine, Maryland, Michigan, Missouri, New Jersey, New York, North Carolina and Virginia after checking each against official state sources. Added state handouts and Spanish worksheets.
+- **2026.5.0 (December 2, 2026):** Added `official_source` and `official_source_url` columns.
 
 ## Sources & Companion Repositories
 

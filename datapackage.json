@@ -2,7 +2,7 @@
   "name": "us-auto-insurance-data",
   "title": "US Auto Insurance Minimum Coverage Requirements (2026)",
   "description": "Open dataset of 2026 statutory minimum auto insurance liability, PIP, and UM/UIM requirements across all 50 US states and Washington, D.C., maintained by Insurance Panda.",
-  "version": "2026.5.0",
+  "version": "2026.5.1",
   "homepage": "https://www.insurancepanda.com/car-insurance-comparison/",
   "licenses": [
     {
