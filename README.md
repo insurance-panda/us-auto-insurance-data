@@ -19,6 +19,20 @@ Open, machine-readable datasets of **2026 statutory minimum auto insurance liabi
 | [`classroom/`](classroom/) | PDF | Three classroom worksheets with answer keys, in English and Spanish, built on this dataset (CC BY 4.0). |
 | [`handouts/`](handouts/) | PDF | One-page handouts for all 50 states and D.C.: what car insurance each one requires, in plain English (CC BY 4.0). |
 
+## Install as a Package
+
+The same data is published on npm and PyPI, so you can load it in code without downloading files:
+
+```
+npm install us-auto-insurance-data
+pip install us-auto-insurance-data
+```
+
+- **npm:** [us-auto-insurance-data](https://www.npmjs.com/package/us-auto-insurance-data)
+- **PyPI:** [us-auto-insurance-data](https://pypi.org/project/us-auto-insurance-data/)
+
+Both packages carry the same version number as the dataset. Their source is in [`packages/`](packages/).
+
 ## 2026 Highlights
 
 - **51 jurisdictions covered:** All 50 US states plus Washington, D.C.
@@ -30,6 +44,7 @@ Compiled by [Insurance Panda](https://www.insurancepanda.com/). To compare car i
 
 ## Changelog
 
+- **December 3, 2026:** Published the dataset as packages on npm and PyPI (`us-auto-insurance-data`, version 2026.5.1, same data).
 - **2026.5.1 (December 2, 2026):** Corrected the `additional_requirements` column for Illinois, Kansas, Kentucky, Maine, Maryland, Michigan, Missouri, New Jersey, New York, North Carolina and Virginia after checking each against official state sources. Added state handouts and Spanish worksheets.
 - **2026.5.0 (December 2, 2026):** Added `official_source` and `official_source_url` columns.
 
