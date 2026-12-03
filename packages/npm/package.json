@@ -1,0 +1,50 @@
+{
+  "name": "us-auto-insurance-data",
+  "version": "2026.5.1",
+  "description": "2026 minimum car insurance requirements for all 50 U.S. states and Washington, D.C., with an official source link for every state.",
+  "keywords": [
+    "car insurance",
+    "auto insurance",
+    "state minimums",
+    "liability limits",
+    "no-fault",
+    "sr-22",
+    "open data",
+    "united states"
+  ],
+  "homepage": "https://www.insurancepanda.com/4662/state-by-state-auto-insurance-requirements/",
+  "bugs": {
+    "url": "https://github.com/insurance-panda/us-auto-insurance-data/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/insurance-panda/us-auto-insurance-data.git",
+    "directory": "packages/npm"
+  },
+  "license": "MIT",
+  "author": "Insurance Panda (https://www.insurancepanda.com/)",
+  "contributors": [
+    "James Shaffer"
+  ],
+  "main": "index.js",
+  "types": "index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    },
+    "./data/*": "./data/*",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "data/"
+  ],
+  "scripts": {
+    "test": "node test.js"
+  },
+  "engines": {
+    "node": ">=14"
+  }
+}
