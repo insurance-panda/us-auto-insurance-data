@@ -1,0 +1,82 @@
+# us-auto-insurance-data
+
+2026 minimum car insurance requirements for all 50 U.S. states and Washington, D.C., ready to use from Python. Every state's liability minimum comes with a link to the official state source it was checked against.
+
+Published by [Insurance Panda](https://www.insurancepanda.com/). The plain-English version of this data is the [state-by-state car insurance requirements guide](https://www.insurancepanda.com/4662/state-by-state-auto-insurance-requirements/).
+
+## Install
+
+```
+pip install us-auto-insurance-data
+```
+
+No dependencies. Python 3.9 or newer.
+
+## Use
+
+```python
+import us_auto_insurance_data as insurance
+
+texas = insurance.get_state("TX")
+print(texas["liability_shorthand"])           # 30/60/25
+print(texas["bodily_injury_per_person_usd"])  # 30000
+print(texas["official_source_url"])           # the Texas page the limit was checked against
+
+# All 51 jurisdictions
+for row in insurance.load_minimums():
+    print(row["abbreviation"], row["liability_shorthand"])
+```
+
+With pandas:
+
+```python
+import pandas as pd
+import us_auto_insurance_data as insurance
+
+with insurance.data_path("state_minimums_2026.csv").open(encoding="utf-8") as f:
+    df = pd.read_csv(f)
+```
+
+## What you get
+
+| Function | What it returns |
+| --- | --- |
+| `load_minimums()` | 51 dicts of minimum requirements |
+| `load_fault_systems()` | 51 dicts: at-fault or no-fault, and the SR-22 or FR-44 filing type |
+| `get_state(query)` | One state with both sets of fields merged |
+| `get_minimums(query)` | One row of minimum requirements |
+| `get_fault_system(query)` | One row of fault system and filing type |
+| `metadata()` | Version, the date the limits were last checked, publisher, DOI and disclaimer |
+| `data_path(filename)` | A path to one of the bundled JSON or CSV files |
+
+`query` is a two-letter abbreviation or a full state name. It is not case sensitive. Lookups return `None` when nothing matches.
+
+Fields in each minimums row:
+
+| Field | Example |
+| --- | --- |
+| `state` | `"Texas"` |
+| `abbreviation` | `"TX"` |
+| `mandatory_insurance` | `True` |
+| `liability_shorthand` | `"30/60/25"` |
+| `bodily_injury_per_person_usd` | `30000` |
+| `bodily_injury_per_accident_usd` | `60000` |
+| `property_damage_per_accident_usd` | `25000` |
+| `additional_requirements` | Other required coverage, such as PIP or uninsured motorist |
+| `notes` | Anything unusual about the state |
+| `official_source`, `official_source_url` | The state agency or statute behind the liability limit |
+
+## Reading the numbers
+
+- `30/60/25` means $30,000 of bodily injury coverage per person, $60,000 per accident and $25,000 of property damage coverage.
+- Florida does not require bodily injury liability for most drivers, so its bodily injury fields are `0`.
+- New Hampshire does not make most drivers buy insurance. Its limits apply when a policy is bought, and `mandatory_insurance` is `False`.
+- The limits were last checked against official state sources on December 2, 2026. Laws change. Confirm with the state source before you rely on a number.
+
+## Source and citation
+
+The data lives at [github.com/insurance-panda/us-auto-insurance-data](https://github.com/insurance-panda/us-auto-insurance-data) and is archived on Zenodo: [doi.org/10.5281/zenodo.24434169](https://doi.org/10.5281/zenodo.24434169).
+
+## License
+
+MIT. Insurance Panda is a comparison and education site. It is not an insurance company. This package is general information and is not legal or insurance advice.
