@@ -24,6 +24,18 @@ Download: [who-pays-after-a-crash-worksheet.pdf](who-pays-after-a-crash-workshee
 
 The numbers come from [no_fault_and_sr22_2026.csv](../data/no_fault_and_sr22_2026.csv) and [state_minimums_2026.csv](../data/state_minimums_2026.csv).
 
+## En español
+
+The same three worksheets in Spanish, each with its answer key on page 2.
+
+- ¿Cuánto cubre el mínimo estatal? [cuanto-cubre-el-minimo-estatal-hoja-de-trabajo.pdf](cuanto-cubre-el-minimo-estatal-hoja-de-trabajo.pdf)
+- ¿Qué cobertura paga? [que-cobertura-paga-hoja-de-trabajo.pdf](que-cobertura-paga-hoja-de-trabajo.pdf)
+- ¿Quién paga después de un choque? [quien-paga-despues-de-un-choque-hoja-de-trabajo.pdf](quien-paga-despues-de-un-choque-hoja-de-trabajo.pdf)
+
+## State handouts
+
+One-page handouts on what each state requires are in the [handouts](../handouts/) folder.
+
 ## License
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Free to copy and adapt with credit to Insurance Panda (https://www.insurancepanda.com).
