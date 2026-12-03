@@ -1,0 +1,54 @@
+name: Publish npm package
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "stage = send to npm's staging area for approval; publish = publish directly (needs trusted publishing set up)"
+        type: choice
+        options:
+          - stage
+          - publish
+        default: stage
+
+permissions:
+  id-token: write
+  contents: read
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          registry-url: "https://registry.npmjs.org"
+
+      - name: Use a current npm
+        run: npm install -g npm@latest && npm --version
+
+      - name: Copy the data files and license into the package
+        run: |
+          mkdir -p packages/npm/data
+          cp data/state_minimums_2026.json data/state_minimums_2026.csv \
+             data/no_fault_and_sr22_2026.json data/no_fault_and_sr22_2026.csv \
+             packages/npm/data/
+          cp LICENSE packages/npm/LICENSE
+
+      - name: Test
+        working-directory: packages/npm
+        run: node test.js
+
+      - name: Stage on npm (waits for approval on npmjs.com)
+        if: inputs.mode == 'stage'
+        working-directory: packages/npm
+        run: npm stage publish --access public
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+
+      - name: Publish on npm (trusted publishing, no token)
+        if: inputs.mode == 'publish'
+        working-directory: packages/npm
+        run: npm publish --access public
