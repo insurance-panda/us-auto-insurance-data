@@ -32,6 +32,16 @@ The same three worksheets in Spanish, each with its answer key on page 2.
 - ¿Qué cobertura paga? [que-cobertura-paga-hoja-de-trabajo.pdf](que-cobertura-paga-hoja-de-trabajo.pdf)
 - ¿Quién paga después de un choque? [quien-paga-despues-de-un-choque-hoja-de-trabajo.pdf](quien-paga-despues-de-un-choque-hoja-de-trabajo.pdf)
 
+## Kahoot quizzes
+
+Five free Kahoot quizzes go with the worksheets. Each one takes about 10 minutes and works as a warm-up or a review.
+
+- [Car Insurance Basics: What Does It Cover?](https://create.kahoot.it/details/35efae11-85f9-4dea-b42c-3eeb3af4ada1) (18 questions). Pairs with the first two worksheets.
+- [Car Insurance Math: Deductibles and Limits](https://create.kahoot.it/details/e9fa81d2-5087-4698-b841-7a60b4d6e720) (16 word problems). Pairs with How Much Does the State Minimum Cover?
+- [Car Insurance Vocabulary: Words on a Policy](https://create.kahoot.it/details/244f8a4d-751f-498c-b97e-e008db6140fc) (17 questions). Pairs with Which Coverage Pays?
+- [Who Pays After a Crash? At-Fault vs No-Fault](https://create.kahoot.it/details/e8646597-4a6b-4972-993d-b5d7954f3bae) (15 questions). Pairs with the worksheet of the same name.
+- [Car Insurance by State: Who Requires What?](https://create.kahoot.it/details/80e6ce2c-7a0d-48cc-ac1c-accb009b84ef) (18 questions). Pairs with the state handouts.
+
 ## State handouts
 
 One-page handouts on what each state requires are in the [handouts](../handouts/) folder.
