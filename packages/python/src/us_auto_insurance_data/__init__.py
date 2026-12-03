@@ -1,0 +1,106 @@
+"""2026 minimum car insurance requirements for every U.S. state and Washington, D.C.
+
+Data published by Insurance Panda (https://www.insurancepanda.com/).
+Each state's liability minimum links to the official state source it was checked against.
+"""
+
+from __future__ import annotations
+
+import json
+from functools import lru_cache
+from importlib import resources
+from typing import Any, Dict, List, Optional
+
+__version__ = "2026.5.1"
+__all__ = [
+    "DOI",
+    "HOMEPAGE",
+    "data_path",
+    "get_fault_system",
+    "get_minimums",
+    "get_state",
+    "load_fault_systems",
+    "load_minimums",
+    "metadata",
+]
+
+DOI = "10.5281/zenodo.24434169"
+HOMEPAGE = "https://www.insurancepanda.com/4662/state-by-state-auto-insurance-requirements/"
+
+_MINIMUMS = "state_minimums_2026.json"
+_FAULT = "no_fault_and_sr22_2026.json"
+
+
+def data_path(filename: str):
+    """Return a path-like object for one of the bundled data files.
+
+    Bundled files: state_minimums_2026.json, state_minimums_2026.csv,
+    no_fault_and_sr22_2026.json, no_fault_and_sr22_2026.csv.
+    """
+    return resources.files(__name__).joinpath("data", filename)
+
+
+@lru_cache(maxsize=None)
+def _read(filename: str) -> Dict[str, Any]:
+    return json.loads(data_path(filename).read_text(encoding="utf-8"))
+
+
+def _key(value: Any) -> str:
+    return str("" if value is None else value).strip().lower()
+
+
+def _find(rows: List[Dict[str, Any]], query: str) -> Optional[Dict[str, Any]]:
+    k = _key(query)
+    if not k:
+        return None
+    for row in rows:
+        if _key(row.get("abbreviation")) == k or _key(row.get("state")) == k:
+            return dict(row)
+    return None
+
+
+def load_minimums() -> List[Dict[str, Any]]:
+    """Minimum requirements for all 50 states and Washington, D.C. (51 rows)."""
+    return [dict(row) for row in _read(_MINIMUMS)["states"]]
+
+
+def load_fault_systems() -> List[Dict[str, Any]]:
+    """Fault system and SR-22 / FR-44 filing type for the same 51 jurisdictions."""
+    return [dict(row) for row in _read(_FAULT)["records"]]
+
+
+def get_minimums(query: str) -> Optional[Dict[str, Any]]:
+    """Look up one state by two-letter abbreviation or full name. Not case sensitive."""
+    return _find(_read(_MINIMUMS)["states"], query)
+
+
+def get_fault_system(query: str) -> Optional[Dict[str, Any]]:
+    """Fault system and filing type for one state."""
+    return _find(_read(_FAULT)["records"], query)
+
+
+def get_state(query: str) -> Optional[Dict[str, Any]]:
+    """Everything the dataset has on one state, merged into a single dict."""
+    row = get_minimums(query)
+    if row is None:
+        return None
+    fault = get_fault_system(query)
+    if fault:
+        row["fault_system"] = fault["fault_system"]
+        row["sr22_filing_type"] = fault["sr22_filing_type"]
+        row["uses_fr44"] = fault["uses_fr44"]
+        row["filing_notes"] = fault["notes"]
+    return row
+
+
+def metadata() -> Dict[str, Any]:
+    """Version, date last checked, publisher, DOI and disclaimer."""
+    raw = _read(_MINIMUMS)
+    return {
+        "version": __version__,
+        "last_verified": raw["last_verified"],
+        "publisher": raw["publisher"],
+        "homepage": HOMEPAGE,
+        "doi": DOI,
+        "disclaimer": raw["disclaimer"],
+    }
