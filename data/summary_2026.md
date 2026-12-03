@@ -27,13 +27,13 @@ Analytical highlights derived from [`state_minimums_2026.csv`](state_minimums_20
 - **$5,000 (1 state):** Pennsylvania (`15/30/5`)
 - **$10,000 (10 jurisdictions):** Delaware, District of Columbia, Florida, Michigan, Minnesota, New Mexico, New York, Vermont, Washington, Wisconsin
 
-## 4. States Requiring Personal Injury Protection (PIP) (13 States)
+## 4. States Requiring Personal Injury Protection (PIP) (15 States)
 
-Delaware, Florida, Hawaii, Kansas, Massachusetts, Michigan, Minnesota, New Jersey, New York, North Dakota, Oregon, Pennsylvania (Medical Benefits), and Utah. *(Kentucky offers PIP on an optional opt-out basis.)*
+Delaware, Florida, Hawaii, Kansas, Kentucky, Maryland, Massachusetts, Michigan, Minnesota, New Jersey, New York, North Dakota, Oregon, Pennsylvania (Medical Benefits), and Utah. *(Kentucky drivers can reject no-fault, and with it basic PIP, in writing. Maryland drivers can waive PIP in writing.)*
 
-## 5. Jurisdictions Requiring Uninsured/Underinsured Motorist (UM/UIM) Coverage (21 Jurisdictions)
+## 5. Jurisdictions Requiring Uninsured Motorist Coverage (21 Jurisdictions)
 
-Connecticut, District of Columbia, Illinois, Kansas, Maine, Maryland, Massachusetts, Minnesota, Missouri, Nebraska, New Jersey, New York, North Carolina, North Dakota, Oregon, South Carolina, South Dakota, Vermont, Virginia, West Virginia, and Wisconsin. *(New Hampshire also requires UM/UIM if a driver chooses to purchase a policy.)*
+Connecticut, District of Columbia, Illinois, Kansas, Maine, Maryland, Massachusetts, Minnesota, Missouri, Nebraska, New Jersey, New York, North Carolina, North Dakota, Oregon, South Carolina, South Dakota, Vermont, Virginia, West Virginia, and Wisconsin. *(New Hampshire also requires UM/UIM if a driver chooses to purchase a policy.)* In the District of Columbia, Illinois, Massachusetts, Missouri, New York, Oregon, South Carolina, West Virginia and Wisconsin the requirement in the dataset covers uninsured motorists only; the other twelve also require underinsured motorist coverage.
 
 ---
 
