@@ -11,15 +11,17 @@ from functools import lru_cache
 from importlib import resources
 from typing import Any, Dict, List, Optional
 
-__version__ = "2026.5.1"
+__version__ = "2026.6.0"
 __all__ = [
     "DOI",
     "HOMEPAGE",
     "data_path",
     "get_fault_system",
+    "get_last_changed",
     "get_minimums",
     "get_state",
     "load_fault_systems",
+    "load_last_changed",
     "load_minimums",
     "metadata",
 ]
@@ -29,13 +31,15 @@ HOMEPAGE = "https://www.insurancepanda.com/4662/state-by-state-auto-insurance-re
 
 _MINIMUMS = "state_minimums_2026.json"
 _FAULT = "no_fault_and_sr22_2026.json"
+_CHANGED = "minimum_limits_last_changed_2026.json"
 
 
 def data_path(filename: str):
     """Return a path-like object for one of the bundled data files.
 
     Bundled files: state_minimums_2026.json, state_minimums_2026.csv,
-    no_fault_and_sr22_2026.json, no_fault_and_sr22_2026.csv.
+    no_fault_and_sr22_2026.json, no_fault_and_sr22_2026.csv,
+    minimum_limits_last_changed_2026.json, minimum_limits_last_changed_2026.csv.
     """
     return resources.files(__name__).joinpath("data", filename)
 
@@ -69,6 +73,11 @@ def load_fault_systems() -> List[Dict[str, Any]]:
     return [dict(row) for row in _read(_FAULT)["records"]]
 
 
+def load_last_changed() -> List[Dict[str, Any]]:
+    """When each state last changed its minimum liability limits (51 rows)."""
+    return [dict(row) for row in _read(_CHANGED)["states"]]
+
+
 def get_minimums(query: str) -> Optional[Dict[str, Any]]:
     """Look up one state by two-letter abbreviation or full name. Not case sensitive."""
     return _find(_read(_MINIMUMS)["states"], query)
@@ -77,6 +86,11 @@ def get_minimums(query: str) -> Optional[Dict[str, Any]]:
 def get_fault_system(query: str) -> Optional[Dict[str, Any]]:
     """Fault system and filing type for one state."""
     return _find(_read(_FAULT)["records"], query)
+
+
+def get_last_changed(query: str) -> Optional[Dict[str, Any]]:
+    """When one state last changed its minimum liability limits, with the law and source."""
+    return _find(_read(_CHANGED)["states"], query)
 
 
 def get_state(query: str) -> Optional[Dict[str, Any]]:
