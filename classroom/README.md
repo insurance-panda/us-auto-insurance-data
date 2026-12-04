@@ -42,6 +42,10 @@ Five free Kahoot quizzes go with the worksheets. Each one takes about 10 minutes
 - [Who Pays After a Crash? At-Fault vs No-Fault](https://create.kahoot.it/details/e8646597-4a6b-4972-993d-b5d7954f3bae) (15 questions). Pairs with the worksheet of the same name.
 - [Car Insurance by State: Who Requires What?](https://create.kahoot.it/details/80e6ce2c-7a0d-48cc-ac1c-accb009b84ef) (18 questions). Pairs with the state handouts.
 
+## Jeopardy game
+
+[Car Insurance Jeopardy](https://jeopardylabs.com/play/car-insurance-jeopardy-3) is a free review game on JeopardyLabs with 25 clues in five categories: The Three Numbers, Which Coverage Pays?, Who Pays After a Crash?, State Rules (2026) and Money Words. It runs in a browser with no sign-up and works for one class period of team play.
+
 ## State handouts
 
 One-page handouts on what each state requires are in the [handouts](../handouts/) folder.
