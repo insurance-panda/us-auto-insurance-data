@@ -15,6 +15,10 @@ Open, machine-readable datasets of **2026 statutory minimum auto insurance liabi
 | [`data/no_fault_and_sr22_2026.json`](data/no_fault_and_sr22_2026.json) | JSON | Structured JSON version of the fault-system and SR-22/FR-44 dataset. |
 | [`data/no_fault_and_sr22_2026.md`](data/no_fault_and_sr22_2026.md) | Markdown | Human-readable fault-system and SR-22/FR-44 reference table. |
 | [`data/summary_2026.md`](data/summary_2026.md) | Markdown | Summary breakdowns (2025–2026 limit increases, highest/lowest minimums, PIP & UM/UIM states). |
+| [`data/minimum_limits_last_changed_2026.csv`](data/minimum_limits_last_changed_2026.csv) | CSV | When each state last changed its minimum liability limits: effective date, previous limits, the law that changed them, a source link per row, and what the limits would be if they had kept up with inflation (51 rows). |
+| [`data/minimum_limits_last_changed_2026.json`](data/minimum_limits_last_changed_2026.json) | JSON | Structured JSON version of the same table. |
+| [`data/minimum_limits_last_changed_2026.md`](data/minimum_limits_last_changed_2026.md) | Markdown | Findings, method and the full table with source links. |
+| [`data/us-minimum-car-insurance-limits-last-changed-2026.png`](data/us-minimum-car-insurance-limits-last-changed-2026.png) | PNG, [SVG](data/us-minimum-car-insurance-limits-last-changed-2026.svg) | Map of the year each state's current minimum took effect (CC BY 4.0). |
 | [`datapackage.json`](datapackage.json) | JSON | Frictionless Data Package schema descriptor. |
 | [`classroom/`](classroom/) | PDF | Three classroom worksheets with answer keys, in English and Spanish, built on this dataset (CC BY 4.0). |
 | [`handouts/`](handouts/) | PDF | One-page handouts for all 50 states and D.C.: what car insurance each one requires, in plain English (CC BY 4.0). |
@@ -40,10 +44,15 @@ Both packages carry the same version number as the dataset. Their source is in [
 - **SR-22 & FR-44 rules:** 8 states do not use SR-22 certificates (DE, KY, MN, NM, NY, NC, OK, PA); only Florida and Virginia use FR-44 filings for DUI/major convictions.
 - **Notable 2025–2026 statutory limit increases:** California (`30/60/15`), Hawaii (`40/80/20`), Massachusetts (`25/50/30`), New Jersey (`35/70/25`), North Carolina (`50/100/50`), Utah (`30/65/25`), and Virginia (`50/100/25`).
 
+- **How old the minimums are:** 11 states have not changed their minimum liability limits in 40 years or more. Washington's `25/50/10` dates to September 1980, and Pennsylvania's `15/30/5` to 1984 at the latest. See [`minimum_limits_last_changed_2026.md`](data/minimum_limits_last_changed_2026.md).
+
+![Map: the year each state last changed its minimum car insurance liability limits](data/us-minimum-car-insurance-limits-last-changed-2026.png)
+
 Compiled by [Insurance Panda](https://www.insurancepanda.com/). To compare car insurance quotes, visit [insurancepanda.com/car-insurance-comparison](https://www.insurancepanda.com/car-insurance-comparison/).
 
 ## Changelog
 
+- **December 3, 2026:** Added `minimum_limits_last_changed_2026` (CSV, JSON, Markdown and a map): when each state last changed its minimum liability limits, with the law and a source link for every row. It will be part of the next numbered release.
 - **December 3, 2026:** Published the dataset as packages on npm and PyPI (`us-auto-insurance-data`, version 2026.5.1, same data).
 - **2026.5.1 (December 2, 2026):** Corrected the `additional_requirements` column for Illinois, Kansas, Kentucky, Maine, Maryland, Michigan, Missouri, New Jersey, New York, North Carolina and Virginia after checking each against official state sources. Added state handouts and Spanish worksheets.
 - **2026.5.0 (December 2, 2026):** Added `official_source` and `official_source_url` columns.
