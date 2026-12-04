@@ -27,6 +27,17 @@ for row in insurance.load_minimums():
     print(row["abbreviation"], row["liability_shorthand"])
 ```
 
+When the limits last changed:
+
+```python
+wa = insurance.get_last_changed("WA")
+print(wa["in_force_since"])  # 1980-09-01
+print(wa["law"])             # Laws 1980, ch. 117
+print(wa["confidence"])      # official
+```
+
+`confidence` is `official`, `inferred`, `secondary` or `bracket`. A `bracket` row has a range in `year_earliest` and `year_latest` because the exact year is not confirmed.
+
 With pandas:
 
 ```python
@@ -43,9 +54,11 @@ with insurance.data_path("state_minimums_2026.csv").open(encoding="utf-8") as f:
 | --- | --- |
 | `load_minimums()` | 51 dicts of minimum requirements |
 | `load_fault_systems()` | 51 dicts: at-fault or no-fault, and the SR-22 or FR-44 filing type |
+| `load_last_changed()` | 51 dicts: when each state last changed its minimum liability limits, with the law and a source link |
 | `get_state(query)` | One state with both sets of fields merged |
 | `get_minimums(query)` | One row of minimum requirements |
 | `get_fault_system(query)` | One row of fault system and filing type |
+| `get_last_changed(query)` | One row of the last-changed table |
 | `metadata()` | Version, the date the limits were last checked, publisher, DOI and disclaimer |
 | `data_path(filename)` | A path to one of the bundled JSON or CSV files |
 
