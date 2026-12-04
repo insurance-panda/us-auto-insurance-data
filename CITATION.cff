@@ -2,14 +2,14 @@ cff-version: 1.2.0
 message: "If you use this dataset, please cite it as below."
 type: dataset
 title: "US Auto Insurance Minimum Coverage Requirements (2026)"
-abstract: "Open dataset of 2026 statutory minimum auto insurance liability limits, required PIP and uninsured motorist coverage, at-fault vs. no-fault rules, and SR-22/FR-44 filing requirements for all 50 US states and Washington, D.C."
+abstract: "Open dataset of 2026 statutory minimum auto insurance liability limits, required PIP and uninsured motorist coverage, at-fault vs. no-fault rules, and SR-22/FR-44 filing requirements for all 50 US states and Washington, D.C., plus the date each state last changed its minimum liability limits."
 authors:
   - name: "Insurance Panda"
     website: "https://www.insurancepanda.com/"
   - family-names: "Shaffer"
     given-names: "James"
-version: "2026.5.1"
-date-released: "2026-12-02"
+version: "2026.6.0"
+date-released: "2026-12-04"
 doi: "10.5281/zenodo.24434169"
 license: MIT
 repository-code: "https://github.com/insurance-panda/us-auto-insurance-data"

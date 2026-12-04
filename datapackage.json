@@ -1,8 +1,8 @@
 {
   "name": "us-auto-insurance-data",
   "title": "US Auto Insurance Minimum Coverage Requirements (2026)",
-  "description": "Open dataset of 2026 statutory minimum auto insurance liability, PIP, and UM/UIM requirements across all 50 US states and Washington, D.C., maintained by Insurance Panda.",
-  "version": "2026.5.1",
+  "description": "Open dataset of 2026 statutory minimum auto insurance liability, PIP, and UM/UIM requirements across all 50 US states and Washington, D.C., plus the date each state last changed its minimum liability limits, maintained by Insurance Panda.",
+  "version": "2026.6.0",
   "homepage": "https://www.insurancepanda.com/car-insurance-comparison/",
   "licenses": [
     {
@@ -18,6 +18,9 @@
     },
     {
       "title": "Official state sources (DMV, insurance department or statute), one per state, listed in the official_source_url column"
+    },
+    {
+      "title": "State session laws, statute history notes and state agency documents, one per state, listed in the source_url column of minimum_limits_last_changed_2026"
     }
   ],
   "resources": [
@@ -123,6 +126,102 @@
     {
       "name": "no_fault_and_sr22_2026_json",
       "path": "data/no_fault_and_sr22_2026.json",
+      "format": "json",
+      "mediatype": "application/json"
+    },
+    {
+      "name": "minimum_limits_last_changed_2026_csv",
+      "path": "data/minimum_limits_last_changed_2026.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "state",
+            "type": "string",
+            "description": "State or district name"
+          },
+          {
+            "name": "abbreviation",
+            "type": "string",
+            "description": "Two-letter postal abbreviation"
+          },
+          {
+            "name": "liability_shorthand_2026",
+            "type": "string",
+            "description": "Current minimum liability limits in thousands of dollars, for example 25/50/25"
+          },
+          {
+            "name": "in_force_since",
+            "type": "string",
+            "description": "Date or year the current limits took effect; a range or note where the date is not confirmed"
+          },
+          {
+            "name": "year_earliest",
+            "type": "integer",
+            "description": "Earliest possible year of the last change"
+          },
+          {
+            "name": "year_latest",
+            "type": "integer",
+            "description": "Latest possible year of the last change"
+          },
+          {
+            "name": "previous_limits",
+            "type": "string",
+            "description": "Limits before the last change, in thousands of dollars"
+          },
+          {
+            "name": "what_changed",
+            "type": "string",
+            "description": "Which limits moved at the last change: BI+PD, BI only, PD only, DECREASE, or none found"
+          },
+          {
+            "name": "law",
+            "type": "string",
+            "description": "Session law, act or statute behind the change"
+          },
+          {
+            "name": "source_url",
+            "type": "string",
+            "description": "Link to the source for the date"
+          },
+          {
+            "name": "confidence",
+            "type": "string",
+            "description": "official, inferred, secondary or bracket"
+          },
+          {
+            "name": "cpi_multiplier_low",
+            "type": "number",
+            "description": "CPI-U October 2026 divided by the annual average for year_latest"
+          },
+          {
+            "name": "cpi_multiplier_high",
+            "type": "number",
+            "description": "CPI-U October 2026 divided by the annual average for year_earliest"
+          },
+          {
+            "name": "limits_if_indexed_low",
+            "type": "string",
+            "description": "Current limits multiplied by cpi_multiplier_low, in thousands of dollars"
+          },
+          {
+            "name": "limits_if_indexed_high",
+            "type": "string",
+            "description": "Current limits multiplied by cpi_multiplier_high, in thousands of dollars"
+          },
+          {
+            "name": "notes",
+            "type": "string",
+            "description": "Caveats and extra detail"
+          }
+        ]
+      }
+    },
+    {
+      "name": "minimum_limits_last_changed_2026_json",
+      "path": "data/minimum_limits_last_changed_2026.json",
       "format": "json",
       "mediatype": "application/json"
     }
