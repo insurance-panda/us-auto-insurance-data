@@ -34,9 +34,11 @@ for (const row of insurance.states) {
 | --- | --- |
 | `states` | 51 rows of minimum requirements |
 | `faultSystems` | 51 rows: at-fault or no-fault, and the SR-22 or FR-44 filing type |
+| `lastChanged` | 51 rows: when each state last changed its minimum liability limits, with the law and a source link |
 | `getState(query)` | One state with both sets of fields merged |
 | `getMinimums(query)` | One row from `states` |
 | `getFaultSystem(query)` | One row from `faultSystems` |
+| `getLastChanged(query)` | One row from `lastChanged` |
 | `version`, `lastVerified`, `doi` | Dataset version, the date the limits were last checked, and the Zenodo DOI |
 
 `query` is a two-letter abbreviation or a full state name. It is not case sensitive. Lookups return `null` when nothing matches.
@@ -55,6 +57,17 @@ Fields in each `states` row:
 | `additional_requirements` | Other required coverage, such as PIP or uninsured motorist |
 | `notes` | Anything unusual about the state |
 | `official_source`, `official_source_url` | The state agency or statute behind the liability limit |
+
+When the limits last changed:
+
+```js
+const wa = insurance.getLastChanged('WA');
+console.log(wa.in_force_since); // "1980-09-01"
+console.log(wa.law);            // "Laws 1980, ch. 117"
+console.log(wa.confidence);     // "official"
+```
+
+`confidence` is `official`, `inferred`, `secondary` or `bracket`. A `bracket` row has a range in `year_earliest` and `year_latest` because the exact year is not confirmed.
 
 The raw files ship in the package as well:
 

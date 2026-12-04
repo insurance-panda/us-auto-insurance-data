@@ -24,4 +24,15 @@ for (const row of data.states) {
 const abbrs = new Set(data.states.map((r) => r.abbreviation));
 assert.strictEqual(abbrs.size, 51);
 
+assert.strictEqual(data.lastChanged.length, 51);
+const wa = data.getLastChanged('WA');
+assert.strictEqual(wa.in_force_since, '1980-09-01');
+assert.strictEqual(wa.year_latest, 1980);
+assert.ok(/^https:\/\//.test(wa.source_url));
+assert.strictEqual(data.getLastChanged('Narnia'), null);
+for (const row of data.lastChanged) {
+  assert.ok(row.year_earliest <= row.year_latest, row.state);
+  assert.ok(row.source_url, row.state);
+}
+
 console.log('ok: ' + data.states.length + ' jurisdictions, version ' + data.version);

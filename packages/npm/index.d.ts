@@ -24,6 +24,29 @@ export interface FaultSystem {
   notes: string;
 }
 
+export interface LastChanged {
+  state: string;
+  abbreviation: string;
+  /** Current minimum liability limits in thousands of dollars, for example "25/50/10". */
+  liability_shorthand_2026: string;
+  /** Date or year the current limits took effect. A range or note where the date is not confirmed. */
+  in_force_since: string;
+  year_earliest: number;
+  year_latest: number;
+  previous_limits: string;
+  /** "BI+PD", "BI only", "PD only", "DECREASE" or "none found". */
+  what_changed: string;
+  law: string;
+  source_url: string;
+  /** "official", "inferred", "secondary" or "bracket". */
+  confidence: string;
+  cpi_multiplier_low: number;
+  cpi_multiplier_high: number;
+  limits_if_indexed_low: string;
+  limits_if_indexed_high: string;
+  notes: string;
+}
+
 export interface StateRecord extends StateMinimums {
   fault_system?: string;
   sr22_filing_type?: string;
@@ -45,8 +68,11 @@ export const disclaimer: string;
 export const states: StateMinimums[];
 /** Fault system and SR-22 / FR-44 filing type for the same 51 jurisdictions. */
 export const faultSystems: FaultSystem[];
+/** When each state last changed its minimum liability limits (51 rows). */
+export const lastChanged: LastChanged[];
 
 /** Look up by two-letter abbreviation or full state name. Not case sensitive. */
 export function getMinimums(query: string): StateMinimums | null;
 export function getFaultSystem(query: string): FaultSystem | null;
 export function getState(query: string): StateRecord | null;
+export function getLastChanged(query: string): LastChanged | null;

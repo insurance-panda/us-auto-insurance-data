@@ -2,10 +2,12 @@
 
 const minimums = require('./data/state_minimums_2026.json');
 const fault = require('./data/no_fault_and_sr22_2026.json');
+const changed = require('./data/minimum_limits_last_changed_2026.json');
 const pkg = require('./package.json');
 
 const states = minimums.states;
 const faultSystems = fault.records;
+const lastChanged = changed.states;
 
 function key(value) {
   return String(value == null ? '' : value).trim().toLowerCase();
@@ -43,6 +45,12 @@ function getState(query) {
   return m;
 }
 
+/** When one state last changed its minimum liability limits, with the law and source. */
+function getLastChanged(query) {
+  const row = find(lastChanged, query);
+  return row ? Object.assign({}, row) : null;
+}
+
 exports.version = pkg.version;
 exports.lastVerified = minimums.last_verified;
 exports.doi = '10.5281/zenodo.24434169';
@@ -51,6 +59,8 @@ exports.homepage = pkg.homepage;
 exports.disclaimer = minimums.disclaimer;
 exports.states = states;
 exports.faultSystems = faultSystems;
+exports.lastChanged = lastChanged;
 exports.getMinimums = getMinimums;
 exports.getFaultSystem = getFaultSystem;
 exports.getState = getState;
+exports.getLastChanged = getLastChanged;
