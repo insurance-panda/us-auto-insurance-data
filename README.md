@@ -19,6 +19,10 @@ Open, machine-readable datasets of **2026 statutory minimum auto insurance liabi
 | [`data/minimum_limits_last_changed_2026.json`](data/minimum_limits_last_changed_2026.json) | JSON | Structured JSON version of the same table. |
 | [`data/minimum_limits_last_changed_2026.md`](data/minimum_limits_last_changed_2026.md) | Markdown | Findings, method and the full table with source links. |
 | [`data/us-minimum-car-insurance-limits-last-changed-2026.png`](data/us-minimum-car-insurance-limits-last-changed-2026.png) | PNG, [SVG](data/us-minimum-car-insurance-limits-last-changed-2026.svg) | Map of the year each state's current minimum took effect (CC BY 4.0). |
+| [`data/property_damage_minimum_vs_new_car_price_2026.csv`](data/property_damage_minimum_vs_new_car_price_2026.csv) | CSV | Each state's minimum property damage liability coverage next to the average new-vehicle price ($51,109, Kelley Blue Book, October 2026): the share it covers, the shortfall, and whether it covers the average used listing price (51 rows). |
+| [`data/property_damage_minimum_vs_new_car_price_2026.json`](data/property_damage_minimum_vs_new_car_price_2026.json) | JSON | Structured JSON version of the same table, with the reference prices and their sources. |
+| [`data/property_damage_minimum_vs_new_car_price_2026.md`](data/property_damage_minimum_vs_new_car_price_2026.md) | Markdown | Findings, notes, sources and the full table. |
+| [`data/us-minimum-property-damage-coverage-vs-new-car-price-2026.png`](data/us-minimum-property-damage-coverage-vs-new-car-price-2026.png) | PNG, [SVG](data/us-minimum-property-damage-coverage-vs-new-car-price-2026.svg) | Map of each state's minimum property damage coverage (CC BY 4.0). |
 | [`datapackage.json`](datapackage.json) | JSON | Frictionless Data Package schema descriptor. |
 | [`classroom/`](classroom/) | PDF | Three classroom worksheets with answer keys, in English and Spanish, built on this dataset (CC BY 4.0). |
 | [`handouts/`](handouts/) | PDF | One-page handouts for all 50 states and D.C.: what car insurance each one requires, in plain English (CC BY 4.0). |
@@ -45,13 +49,17 @@ Both packages carry the same version number as the dataset. Their source is in [
 - **Notable 2025–2026 statutory limit increases:** California (`30/60/15`), Hawaii (`40/80/20`), Massachusetts (`25/50/30`), New Jersey (`35/70/25`), North Carolina (`50/100/50`), Utah (`30/65/25`), and Virginia (`50/100/25`).
 
 - **How old the minimums are:** 11 states have not changed their minimum liability limits in 40 years or more. Washington's `25/50/10` dates to September 1980, and Pennsylvania's `15/30/5` to 1984 at the latest. See [`minimum_limits_last_changed_2026.md`](data/minimum_limits_last_changed_2026.md).
+- **What the minimum won't cover:** No state's minimum property damage coverage would pay for an average new vehicle ($51,109 in October 2026, per Kelley Blue Book). North Carolina's `$50,000` comes closest, and 49 of the 51 minimums are less than half that price. See [`property_damage_minimum_vs_new_car_price_2026.md`](data/property_damage_minimum_vs_new_car_price_2026.md).
 
 ![Map: the year each state last changed its minimum car insurance liability limits](data/us-minimum-car-insurance-limits-last-changed-2026.png)
+
+![Map: each state's minimum property damage coverage compared with the average new-vehicle price](data/us-minimum-property-damage-coverage-vs-new-car-price-2026.png)
 
 Compiled by [Insurance Panda](https://www.insurancepanda.com/). For a plain-English guide to each state's rules, see the [Insurance Panda state guides](https://www.insurancepanda.com/state-guide/). To compare car insurance quotes, visit [insurancepanda.com/car-insurance-comparison](https://www.insurancepanda.com/car-insurance-comparison/).
 
 ## Changelog
 
+- **December 5, 2026:** Added `property_damage_minimum_vs_new_car_price_2026` (CSV, JSON, Markdown and a map): each state's minimum property damage coverage compared with the average new-vehicle price. It will be part of the next numbered release.
 - **2026.6.0 (December 4, 2026):** Added `minimum_limits_last_changed_2026` (CSV, JSON, Markdown and a map): when each state last changed its minimum liability limits, with the law and a source link for every row. The npm and PyPI packages include it from this version (`lastChanged` / `load_last_changed()`).
 - **December 3, 2026:** Published the dataset as packages on npm and PyPI (`us-auto-insurance-data`, version 2026.5.1, same data).
 - **2026.5.1 (December 2, 2026):** Corrected the `additional_requirements` column for Illinois, Kansas, Kentucky, Maine, Maryland, Michigan, Missouri, New Jersey, New York, North Carolina and Virginia after checking each against official state sources. Added state handouts and Spanish worksheets.
