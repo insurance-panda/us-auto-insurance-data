@@ -48,7 +48,7 @@ Both packages carry the same version number as the dataset. Their source is in [
 
 ![Map: the year each state last changed its minimum car insurance liability limits](data/us-minimum-car-insurance-limits-last-changed-2026.png)
 
-Compiled by [Insurance Panda](https://www.insurancepanda.com/). To compare car insurance quotes, visit [insurancepanda.com/car-insurance-comparison](https://www.insurancepanda.com/car-insurance-comparison/).
+Compiled by [Insurance Panda](https://www.insurancepanda.com/). For a plain-English guide to each state's rules, see the [Insurance Panda state guides](https://www.insurancepanda.com/state-guide/). To compare car insurance quotes, visit [insurancepanda.com/car-insurance-comparison](https://www.insurancepanda.com/car-insurance-comparison/).
 
 ## Changelog
 
