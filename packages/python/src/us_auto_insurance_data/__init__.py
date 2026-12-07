@@ -11,18 +11,22 @@ from functools import lru_cache
 from importlib import resources
 from typing import Any, Dict, List, Optional
 
-__version__ = "2026.6.0"
+__version__ = "2026.7.0"
 __all__ = [
     "DOI",
     "HOMEPAGE",
     "data_path",
     "get_fault_system",
     "get_last_changed",
+    "get_laws_2027",
     "get_minimums",
+    "get_pd_vs_car_price",
     "get_state",
     "load_fault_systems",
     "load_last_changed",
+    "load_laws_2027",
     "load_minimums",
+    "load_pd_vs_car_price",
     "metadata",
 ]
 
@@ -32,6 +36,8 @@ HOMEPAGE = "https://www.insurancepanda.com/4662/state-by-state-auto-insurance-re
 _MINIMUMS = "state_minimums_2026.json"
 _FAULT = "no_fault_and_sr22_2026.json"
 _CHANGED = "minimum_limits_last_changed_2026.json"
+_PD_PRICE = "property_damage_minimum_vs_new_car_price_2026.json"
+_LAWS_2027 = "car_insurance_laws_effective_2027.json"
 
 
 def data_path(filename: str):
@@ -39,7 +45,9 @@ def data_path(filename: str):
 
     Bundled files: state_minimums_2026.json, state_minimums_2026.csv,
     no_fault_and_sr22_2026.json, no_fault_and_sr22_2026.csv,
-    minimum_limits_last_changed_2026.json, minimum_limits_last_changed_2026.csv.
+    minimum_limits_last_changed_2026.json, minimum_limits_last_changed_2026.csv,
+    property_damage_minimum_vs_new_car_price_2026.json and .csv,
+    car_insurance_laws_effective_2027.json and .csv.
     """
     return resources.files(__name__).joinpath("data", filename)
 
@@ -78,6 +86,16 @@ def load_last_changed() -> List[Dict[str, Any]]:
     return [dict(row) for row in _read(_CHANGED)["states"]]
 
 
+def load_pd_vs_car_price() -> List[Dict[str, Any]]:
+    """Each state's property damage minimum next to the average new-vehicle price (51 rows)."""
+    return [dict(row) for row in _read(_PD_PRICE)["states"]]
+
+
+def load_laws_2027() -> List[Dict[str, Any]]:
+    """State car insurance laws taking effect in 2027, with the law and a source link."""
+    return [dict(row) for row in _read(_LAWS_2027)["laws"]]
+
+
 def get_minimums(query: str) -> Optional[Dict[str, Any]]:
     """Look up one state by two-letter abbreviation or full name. Not case sensitive."""
     return _find(_read(_MINIMUMS)["states"], query)
@@ -91,6 +109,23 @@ def get_fault_system(query: str) -> Optional[Dict[str, Any]]:
 def get_last_changed(query: str) -> Optional[Dict[str, Any]]:
     """When one state last changed its minimum liability limits, with the law and source."""
     return _find(_read(_CHANGED)["states"], query)
+
+
+def get_pd_vs_car_price(query: str) -> Optional[Dict[str, Any]]:
+    """One state's property damage minimum next to the average new-vehicle price."""
+    return _find(_read(_PD_PRICE)["states"], query)
+
+
+def get_laws_2027(query: str) -> List[Dict[str, Any]]:
+    """Car insurance laws taking effect in 2027 in one state. An empty list when there are none."""
+    k = _key(query)
+    if not k:
+        return []
+    return [
+        dict(row)
+        for row in _read(_LAWS_2027)["laws"]
+        if _key(row.get("abbreviation")) == k or _key(row.get("state")) == k
+    ]
 
 
 def get_state(query: str) -> Optional[Dict[str, Any]]:
