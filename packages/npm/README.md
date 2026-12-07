@@ -39,6 +39,11 @@ for (const row of insurance.states) {
 | `getMinimums(query)` | One row from `states` |
 | `getFaultSystem(query)` | One row from `faultSystems` |
 | `getLastChanged(query)` | One row from `lastChanged` |
+| `propertyDamageVsCarPrice` | 51 rows: each state's property damage minimum next to the average new-vehicle price |
+| `getPropertyDamageVsCarPrice(query)` | One row from `propertyDamageVsCarPrice` |
+| `referencePrices` | The prices that comparison uses, with the month and source for each |
+| `laws2027` | State car insurance laws taking effect in 2027, with the law and a source link |
+| `getLaws2027(query)` | The 2027 laws for one state, as an array (empty when there are none) |
 | `version`, `lastVerified`, `doi` | Dataset version, the date the limits were last checked, and the Zenodo DOI |
 
 `query` is a two-letter abbreviation or a full state name. It is not case sensitive. Lookups return `null` when nothing matches.
@@ -68,6 +73,14 @@ console.log(wa.confidence);     // "official"
 ```
 
 `confidence` is `official`, `inferred`, `secondary` or `bracket`. A `bracket` row has a range in `year_earliest` and `year_latest` because the exact year is not confirmed.
+
+Laws that start in 2027:
+
+```js
+for (const law of insurance.getLaws2027('TN')) {
+  console.log(law.effective_date, law.topic); // "2027-01-01" "Delivery app drivers", then "2027-07-01" "Driving without insurance"
+}
+```
 
 The raw files ship in the package as well:
 

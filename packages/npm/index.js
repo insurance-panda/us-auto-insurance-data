@@ -3,11 +3,15 @@
 const minimums = require('./data/state_minimums_2026.json');
 const fault = require('./data/no_fault_and_sr22_2026.json');
 const changed = require('./data/minimum_limits_last_changed_2026.json');
+const pdPrice = require('./data/property_damage_minimum_vs_new_car_price_2026.json');
+const laws = require('./data/car_insurance_laws_effective_2027.json');
 const pkg = require('./package.json');
 
 const states = minimums.states;
 const faultSystems = fault.records;
 const lastChanged = changed.states;
+const propertyDamageVsCarPrice = pdPrice.states;
+const laws2027 = laws.laws;
 
 function key(value) {
   return String(value == null ? '' : value).trim().toLowerCase();
@@ -51,6 +55,21 @@ function getLastChanged(query) {
   return row ? Object.assign({}, row) : null;
 }
 
+/** One state's property damage minimum next to the average new-vehicle price. */
+function getPropertyDamageVsCarPrice(query) {
+  const row = find(propertyDamageVsCarPrice, query);
+  return row ? Object.assign({}, row) : null;
+}
+
+/** Car insurance laws taking effect in 2027 in one state. An empty array when there are none. */
+function getLaws2027(query) {
+  const k = key(query);
+  if (!k) return [];
+  return laws2027
+    .filter((row) => key(row.abbreviation) === k || key(row.state) === k)
+    .map((row) => Object.assign({}, row));
+}
+
 exports.version = pkg.version;
 exports.lastVerified = minimums.last_verified;
 exports.doi = '10.5281/zenodo.24434169';
@@ -64,3 +83,8 @@ exports.getMinimums = getMinimums;
 exports.getFaultSystem = getFaultSystem;
 exports.getState = getState;
 exports.getLastChanged = getLastChanged;
+exports.propertyDamageVsCarPrice = propertyDamageVsCarPrice;
+exports.referencePrices = pdPrice.reference_prices;
+exports.getPropertyDamageVsCarPrice = getPropertyDamageVsCarPrice;
+exports.laws2027 = laws2027;
+exports.getLaws2027 = getLaws2027;

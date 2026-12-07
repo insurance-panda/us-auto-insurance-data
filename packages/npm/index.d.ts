@@ -47,6 +47,43 @@ export interface LastChanged {
   notes: string;
 }
 
+export interface PropertyDamageVsCarPrice {
+  state: string;
+  abbreviation: string;
+  property_damage_minimum_usd: number;
+  liability_shorthand: string;
+  /** The minimum as a percentage of the average new-vehicle price. */
+  share_of_avg_new_vehicle_price_pct: number;
+  shortfall_vs_avg_new_vehicle_usd: number;
+  avg_new_vehicle_price_as_multiple_of_minimum: number;
+  /** "yes" or "no". */
+  covers_avg_used_listing_price: string;
+  shortfall_vs_avg_used_listing_usd: number;
+  covers_avg_compact_car_price: string;
+  covers_avg_pd_liability_claim: string;
+  note: string;
+  official_source: string;
+  official_source_url: string;
+}
+
+export interface Law2027 {
+  state: string;
+  abbreviation: string;
+  /** Date the law takes effect (YYYY-MM-DD). */
+  effective_date: string;
+  topic: string;
+  what_changes: string;
+  law: string;
+  bill: string;
+  /** Date the governor approved it, or year and month when the day is not confirmed. May be empty. */
+  approved: string;
+  source: string;
+  source_url: string;
+  /** "official" or "secondary". */
+  confidence: string;
+  notes: string;
+}
+
 export interface StateRecord extends StateMinimums {
   fault_system?: string;
   sr22_filing_type?: string;
@@ -54,7 +91,7 @@ export interface StateRecord extends StateMinimums {
   filing_notes?: string;
 }
 
-/** Package and dataset version, for example "2026.5.1". */
+/** Package and dataset version, for example "2026.7.0". */
 export const version: string;
 /** Date the limits were last checked against official state sources (YYYY-MM-DD). */
 export const lastVerified: string;
@@ -76,3 +113,14 @@ export function getMinimums(query: string): StateMinimums | null;
 export function getFaultSystem(query: string): FaultSystem | null;
 export function getState(query: string): StateRecord | null;
 export function getLastChanged(query: string): LastChanged | null;
+
+/** Each state's property damage minimum next to the average new-vehicle price (51 rows). */
+export const propertyDamageVsCarPrice: PropertyDamageVsCarPrice[];
+/** The prices the comparison uses, with the month and source for each. */
+export const referencePrices: Record<string, string | number>;
+export function getPropertyDamageVsCarPrice(query: string): PropertyDamageVsCarPrice | null;
+
+/** State car insurance laws taking effect in 2027. */
+export const laws2027: Law2027[];
+/** Laws for one state. An empty array when there are none. */
+export function getLaws2027(query: string): Law2027[];

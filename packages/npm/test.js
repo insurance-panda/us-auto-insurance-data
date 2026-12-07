@@ -35,4 +35,21 @@ for (const row of data.lastChanged) {
   assert.ok(row.source_url, row.state);
 }
 
+assert.strictEqual(data.propertyDamageVsCarPrice.length, 51);
+const pa = data.getPropertyDamageVsCarPrice('pa');
+assert.strictEqual(pa.property_damage_minimum_usd, 5000);
+assert.ok(data.referencePrices.avg_new_vehicle_price_usd > 40000);
+assert.strictEqual(data.getPropertyDamageVsCarPrice('Narnia'), null);
+
+assert.ok(data.laws2027.length >= 10);
+for (const row of data.laws2027) {
+  assert.ok(/^2027-\d\d-\d\d$/.test(row.effective_date), row.state);
+  assert.ok(/^https:\/\//.test(row.source_url), row.state);
+}
+const tn = data.getLaws2027('TN');
+assert.strictEqual(tn.length, 2);
+assert.strictEqual(data.getLaws2027('Tennessee').length, 2);
+assert.deepStrictEqual(data.getLaws2027('Narnia'), []);
+assert.strictEqual(data.getLaws2027('DC')[0].effective_date, '2027-10-01');
+
 console.log('ok: ' + data.states.length + ' jurisdictions, version ' + data.version);
