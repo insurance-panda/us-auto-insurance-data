@@ -38,6 +38,15 @@ print(wa["confidence"])      # official
 
 `confidence` is `official`, `inferred`, `secondary` or `bracket`. A `bracket` row has a range in `year_earliest` and `year_latest` because the exact year is not confirmed.
 
+Laws that start in 2027:
+
+```python
+for law in insurance.get_laws_2027("TN"):
+    print(law["effective_date"], law["topic"])
+# 2027-01-01 Delivery app drivers
+# 2027-07-01 Driving without insurance
+```
+
 With pandas:
 
 ```python
@@ -59,6 +68,10 @@ with insurance.data_path("state_minimums_2026.csv").open(encoding="utf-8") as f:
 | `get_minimums(query)` | One row of minimum requirements |
 | `get_fault_system(query)` | One row of fault system and filing type |
 | `get_last_changed(query)` | One row of the last-changed table |
+| `load_pd_vs_car_price()` | 51 dicts: each state's property damage minimum next to the average new-vehicle price |
+| `get_pd_vs_car_price(query)` | One row of that table |
+| `load_laws_2027()` | State car insurance laws taking effect in 2027, with the law and a source link |
+| `get_laws_2027(query)` | The 2027 laws for one state, as a list (empty when there are none) |
 | `metadata()` | Version, the date the limits were last checked, publisher, DOI and disclaimer |
 | `data_path(filename)` | A path to one of the bundled JSON or CSV files |
 

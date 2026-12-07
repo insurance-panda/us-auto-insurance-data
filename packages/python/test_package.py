@@ -27,6 +27,20 @@ assert d.get_last_changed("Narnia") is None
 assert all(r["year_earliest"] <= r["year_latest"] for r in changed)
 assert d.data_path("minimum_limits_last_changed_2026.csv").read_text(encoding="utf-8").count("\n") >= 51
 
+pd_rows = d.load_pd_vs_car_price()
+assert len(pd_rows) == 51, len(pd_rows)
+assert d.get_pd_vs_car_price("pa")["property_damage_minimum_usd"] == 5000
+assert d.get_pd_vs_car_price("Narnia") is None
+
+laws = d.load_laws_2027()
+assert len(laws) >= 10, len(laws)
+assert all(r["effective_date"].startswith("2027-") and r["source_url"].startswith("https://") for r in laws)
+assert len(d.get_laws_2027("TN")) == 2
+assert len(d.get_laws_2027("tennessee")) == 2
+assert d.get_laws_2027("Narnia") == []
+assert d.get_laws_2027("DC")[0]["effective_date"] == "2027-10-01"
+assert d.data_path("car_insurance_laws_effective_2027.csv").read_text(encoding="utf-8").count("\n") >= 10
+
 meta = d.metadata()
 assert meta["version"] == d.__version__
 print("ok:", len(rows), "jurisdictions, version", d.__version__, "checked", meta["last_verified"])
