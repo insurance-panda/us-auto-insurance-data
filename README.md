@@ -23,6 +23,9 @@ Open, machine-readable datasets of **2026 statutory minimum auto insurance liabi
 | [`data/property_damage_minimum_vs_new_car_price_2026.json`](data/property_damage_minimum_vs_new_car_price_2026.json) | JSON | Structured JSON version of the same table, with the reference prices and their sources. |
 | [`data/property_damage_minimum_vs_new_car_price_2026.md`](data/property_damage_minimum_vs_new_car_price_2026.md) | Markdown | Findings, notes, sources and the full table. |
 | [`data/us-minimum-property-damage-coverage-vs-new-car-price-2026.png`](data/us-minimum-property-damage-coverage-vs-new-car-price-2026.png) | PNG, [SVG](data/us-minimum-property-damage-coverage-vs-new-car-price-2026.svg) | Map of each state's minimum property damage coverage (CC BY 4.0). |
+| [`data/car_insurance_laws_effective_2027.csv`](data/car_insurance_laws_effective_2027.csv) | CSV | State car insurance laws taking effect in 2027: the date, what changes, the law and a link to the official text for each one. |
+| [`data/car_insurance_laws_effective_2027.json`](data/car_insurance_laws_effective_2027.json) | JSON | Structured JSON version, plus laws that took effect in late 2026 and the 2026 bills to raise minimums that did not pass. |
+| [`data/car_insurance_laws_effective_2027.md`](data/car_insurance_laws_effective_2027.md) | Markdown | Findings, method and the full tables with source links. |
 | [`datapackage.json`](datapackage.json) | JSON | Frictionless Data Package schema descriptor. |
 | [`classroom/`](classroom/) | PDF | Three classroom worksheets with answer keys, in English and Spanish, built on this dataset (CC BY 4.0). |
 | [`handouts/`](handouts/) | PDF | One-page handouts for all 50 states and D.C.: what car insurance each one requires, in plain English (CC BY 4.0). |
@@ -51,6 +54,8 @@ Both packages carry the same version number as the dataset. Their source is in [
 - **How old the minimums are:** 11 states have not changed their minimum liability limits in 40 years or more. Washington's `25/50/10` dates to September 1980, and Pennsylvania's `15/30/5` to 1984 at the latest. See [`minimum_limits_last_changed_2026.md`](data/minimum_limits_last_changed_2026.md).
 - **What the minimum won't cover:** No state's minimum property damage coverage would pay for an average new vehicle ($51,109 in October 2026, per Kelley Blue Book). North Carolina's `$50,000` comes closest, and 49 of the 51 minimums are less than half that price. See [`property_damage_minimum_vs_new_car_price_2026.md`](data/property_damage_minimum_vs_new_car_price_2026.md).
 
+- **What changes in 2027:** No state raises its minimum liability limits on January 1, 2027. The only increase on the calendar is Washington, D.C. (`50/100/20` on October 1). Five states have other car insurance laws starting January 1. See [`car_insurance_laws_effective_2027.md`](data/car_insurance_laws_effective_2027.md).
+
 ![Map: the year each state last changed its minimum car insurance liability limits](data/us-minimum-car-insurance-limits-last-changed-2026.png)
 
 ![Map: each state's minimum property damage coverage compared with the average new-vehicle price](data/us-minimum-property-damage-coverage-vs-new-car-price-2026.png)
@@ -59,6 +64,7 @@ Compiled by [Insurance Panda](https://www.insurancepanda.com/). For a plain-Engl
 
 ## Changelog
 
+- **2026.7.0 (December 7, 2026):** Added `car_insurance_laws_effective_2027` (CSV, JSON and Markdown): state car insurance laws taking effect in 2027, each with the law and a link to the official text. The npm and PyPI packages now include it (`laws2027` / `load_laws_2027()`) along with the property damage vs. new car price table (`propertyDamageVsCarPrice` / `load_pd_vs_car_price()`).
 - **December 5, 2026:** Added `property_damage_minimum_vs_new_car_price_2026` (CSV, JSON, Markdown and a map): each state's minimum property damage coverage compared with the average new-vehicle price. It will be part of the next numbered release.
 - **2026.6.0 (December 4, 2026):** Added `minimum_limits_last_changed_2026` (CSV, JSON, Markdown and a map): when each state last changed its minimum liability limits, with the law and a source link for every row. The npm and PyPI packages include it from this version (`lastChanged` / `load_last_changed()`).
 - **December 3, 2026:** Published the dataset as packages on npm and PyPI (`us-auto-insurance-data`, version 2026.5.1, same data).
