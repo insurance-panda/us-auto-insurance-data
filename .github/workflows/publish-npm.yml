@@ -35,6 +35,8 @@ jobs:
           cp data/state_minimums_2026.json data/state_minimums_2026.csv \
              data/no_fault_and_sr22_2026.json data/no_fault_and_sr22_2026.csv \
              data/minimum_limits_last_changed_2026.json data/minimum_limits_last_changed_2026.csv \
+             data/property_damage_minimum_vs_new_car_price_2026.json data/property_damage_minimum_vs_new_car_price_2026.csv \
+             data/car_insurance_laws_effective_2027.json data/car_insurance_laws_effective_2027.csv \
              packages/npm/data/
           cp LICENSE packages/npm/LICENSE
 
