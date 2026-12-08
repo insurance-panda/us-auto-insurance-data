@@ -4,6 +4,10 @@ One-page handouts for all 50 states and Washington, D.C. Each one gives the lega
 
 Made for driver education classes, teen driver programs, libraries, credit unions and anyone who needs a clear one-page answer. Print them, post them or hand them out.
 
+## After a crash: glove-box checklist
+
+[after-a-car-accident-checklist.pdf](after-a-car-accident-checklist.pdf) is a one-page checklist for any state: what to do at the scene, the same day, during the claim, if the claim stalls, and afterward. It is based on guidance from the National Association of Insurance Commissioners and the Insurance Information Institute, and it comes from the checklist chapter of *What to Do After a Car Accident* (James Shaffer, 2026). Print it and keep it with your registration and proof of insurance.
+
 | State | Handout | Minimum liability |
 | :--- | :--- | :--- |
 | Alabama | [alabama-car-insurance-requirements.pdf](alabama-car-insurance-requirements.pdf) | 25/50/25 |
