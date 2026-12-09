@@ -34,17 +34,25 @@ The same three worksheets in Spanish, each with its answer key on page 2.
 
 ## Kahoot quizzes
 
-Five free Kahoot quizzes go with the worksheets. Each one takes about 10 minutes and works as a warm-up or a review.
+Six free Kahoot quizzes go with the worksheets. Each one takes about 10 minutes and works as a warm-up or a review.
 
 - [Car Insurance Basics: What Does It Cover?](https://create.kahoot.it/details/35efae11-85f9-4dea-b42c-3eeb3af4ada1) (18 questions). Pairs with the first two worksheets.
 - [Car Insurance Math: Deductibles and Limits](https://create.kahoot.it/details/e9fa81d2-5087-4698-b841-7a60b4d6e720) (16 word problems). Pairs with How Much Does the State Minimum Cover?
 - [Car Insurance Vocabulary: Words on a Policy](https://create.kahoot.it/details/244f8a4d-751f-498c-b97e-e008db6140fc) (17 questions). Pairs with Which Coverage Pays?
 - [Who Pays After a Crash? At-Fault vs No-Fault](https://create.kahoot.it/details/e8646597-4a6b-4972-993d-b5d7954f3bae) (15 questions). Pairs with the worksheet of the same name.
 - [Car Insurance by State: Who Requires What?](https://create.kahoot.it/details/80e6ce2c-7a0d-48cc-ac1c-accb009b84ef) (18 questions). Pairs with the state handouts.
+- [What to Do After a Car Accident](https://create.kahoot.it/details/275826fc-61d1-40e4-81c8-8d0f9d1b4711) (15 questions). Pairs with the glove-box checklist below.
 
 ## Jeopardy game
 
 [Car Insurance Jeopardy](https://jeopardylabs.com/play/car-insurance-jeopardy-3) is a free review game on JeopardyLabs with 25 clues in five categories: The Three Numbers, Which Coverage Pays?, Who Pays After a Crash?, State Rules (2026) and Money Words. It runs in a browser with no sign-up and works for one class period of team play.
+
+## After a crash: glove-box checklist
+
+A one-page checklist of what to do at the scene of a car accident, the same day, during the claim and afterward. It works for driver's ed as a handout to take home and keep in the car.
+
+- English: [after-a-car-accident-checklist.pdf](../handouts/after-a-car-accident-checklist.pdf)
+- Español: [despues-de-un-choque-lista.pdf](../handouts/despues-de-un-choque-lista.pdf)
 
 ## State handouts
 

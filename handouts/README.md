@@ -8,6 +8,8 @@ Made for driver education classes, teen driver programs, libraries, credit union
 
 [after-a-car-accident-checklist.pdf](after-a-car-accident-checklist.pdf) is a one-page checklist for any state: what to do at the scene, the same day, during the claim, if the claim stalls, and afterward. It is based on guidance from the National Association of Insurance Commissioners and the Insurance Information Institute, and it comes from the checklist chapter of *What to Do After a Car Accident* (James Shaffer, 2026). Print it and keep it with your registration and proof of insurance.
 
+En español: [despues-de-un-choque-lista.pdf](despues-de-un-choque-lista.pdf), the same checklist in Spanish.
+
 | State | Handout | Minimum liability |
 | :--- | :--- | :--- |
 | Alabama | [alabama-car-insurance-requirements.pdf](alabama-car-insurance-requirements.pdf) | 25/50/25 |
