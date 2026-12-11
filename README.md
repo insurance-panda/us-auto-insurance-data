@@ -62,10 +62,35 @@ Both packages carry the same version number as the dataset. Their source is in [
 
 Compiled by [Insurance Panda](https://www.insurancepanda.com/). For a plain-English guide to each state's rules, see the [Insurance Panda state guides](https://www.insurancepanda.com/state-guide/). To compare car insurance quotes, visit [insurancepanda.com/car-insurance-comparison](https://www.insurancepanda.com/car-insurance-comparison/).
 
+## Cite This Dataset
+
+Every release is archived on Zenodo. This DOI always opens the newest version: [doi.org/10.5281/zenodo.24434169](https://doi.org/10.5281/zenodo.24434169)
+
+```
+Shaffer, J. (2026). 2026 United States Statutory Auto Insurance Minimums, Fault Systems, and SR-22/FR-44 Requirements (Version 2026.7.0) [Data set]. Insurance Panda. Zenodo. https://doi.org/10.5281/zenodo.24434169
+```
+
+GitHub's "Cite this repository" button gives the same citation in APA and BibTeX, from [`CITATION.cff`](CITATION.cff).
+
+Related records on Zenodo:
+
+- **Working paper:** How Old Are State Minimum Auto Liability Limits? ([doi.org/10.5281/zenodo.24945710](https://doi.org/10.5281/zenodo.24945710)), built on `minimum_limits_last_changed_2026`.
+- **State handouts:** all 51 one-page handouts as PDFs ([doi.org/10.5281/zenodo.24766184](https://doi.org/10.5281/zenodo.24766184)).
+- **Classroom worksheets:** English and Spanish, with answer keys ([doi.org/10.5281/zenodo.24759590](https://doi.org/10.5281/zenodo.24759590)).
+
+Author: James Shaffer, Insurance Panda ([ORCID 0009-0001-7903-6449](https://orcid.org/0009-0001-7903-6449)).
+
+## Also Available On
+
+- **Kaggle dataset:** [US Auto Insurance Minimums, No-Fault and SR-22 Rules](https://www.kaggle.com/datasets/jamesshaffer/us-auto-insurance-minimums-no-fault-and-sr-22-rules)
+- **Kaggle notebook:** [How old are your state's car insurance minimums?](https://www.kaggle.com/code/jamesshaffer/how-old-are-your-state-s-car-insurance-minimums)
+- **Hugging Face map:** [Car insurance minimums by state](https://huggingface.co/spaces/insurancepanda/car-insurance-minimums-by-state)
+- **Coverage estimator:** [insurance-panda.github.io/auto-coverage-estimator](https://insurance-panda.github.io/auto-coverage-estimator/)
+
 ## Changelog
 
 - **2026.7.0 (December 7, 2026):** Added `car_insurance_laws_effective_2027` (CSV, JSON and Markdown): state car insurance laws taking effect in 2027, each with the law and a link to the official text. The npm and PyPI packages now include it (`laws2027` / `load_laws_2027()`) along with the property damage vs. new car price table (`propertyDamageVsCarPrice` / `load_pd_vs_car_price()`).
-- **December 5, 2026:** Added `property_damage_minimum_vs_new_car_price_2026` (CSV, JSON, Markdown and a map): each state's minimum property damage coverage compared with the average new-vehicle price. It will be part of the next numbered release.
+- **December 5, 2026:** Added `property_damage_minimum_vs_new_car_price_2026` (CSV, JSON, Markdown and a map): each state's minimum property damage coverage compared with the average new-vehicle price. It was first included in release 2026.7.0.
 - **2026.6.0 (December 4, 2026):** Added `minimum_limits_last_changed_2026` (CSV, JSON, Markdown and a map): when each state last changed its minimum liability limits, with the law and a source link for every row. The npm and PyPI packages include it from this version (`lastChanged` / `load_last_changed()`).
 - **December 3, 2026:** Published the dataset as packages on npm and PyPI (`us-auto-insurance-data`, version 2026.5.1, same data).
 - **2026.5.1 (December 2, 2026):** Corrected the `additional_requirements` column for Illinois, Kansas, Kentucky, Maine, Maryland, Michigan, Missouri, New Jersey, New York, North Carolina and Virginia after checking each against official state sources. Added state handouts and Spanish worksheets.

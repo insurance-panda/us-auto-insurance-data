@@ -70,7 +70,7 @@ Liability limits come from [state_minimums_2026.csv](../data/state_minimums_2026
 
 For every state on one page, see the [state-by-state auto insurance requirements guide](https://www.insurancepanda.com/4662/state-by-state-auto-insurance-requirements/).
 
-A permanent, citable copy of all 51 handouts is on Zenodo: https://doi.org/10.5281/zenodo.24766185
+A permanent, citable copy of all 51 handouts is on Zenodo: https://doi.org/10.5281/zenodo.24766184
 
 ## License
 
