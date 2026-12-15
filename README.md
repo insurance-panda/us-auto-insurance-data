@@ -77,9 +77,9 @@ Shaffer, J. (2026). 2026 United States Statutory Auto Insurance Minimums, Fault 
 
 GitHub's "Cite this repository" button gives the same citation in APA and BibTeX, from [`CITATION.cff`](CITATION.cff).
 
-Related records on Zenodo:
+Related records on Zenodo and SSRN:
 
-- **Working paper:** How Old Are State Minimum Auto Liability Limits? ([doi.org/10.5281/zenodo.24945710](https://doi.org/10.5281/zenodo.24945710)), built on `minimum_limits_last_changed_2026`.
+- **Working paper:** How Old Are State Minimum Auto Liability Limits? ([doi.org/10.5281/zenodo.24945710](https://doi.org/10.5281/zenodo.24945710)), built on `minimum_limits_last_changed_2026`. Also on SSRN: [doi.org/10.2139/ssrn.7786378](https://doi.org/10.2139/ssrn.7786378).
 - **State handouts:** all 51 one-page handouts as PDFs ([doi.org/10.5281/zenodo.24766184](https://doi.org/10.5281/zenodo.24766184)).
 - **Classroom worksheets:** English and Spanish, with answer keys ([doi.org/10.5281/zenodo.24759590](https://doi.org/10.5281/zenodo.24759590)).
 

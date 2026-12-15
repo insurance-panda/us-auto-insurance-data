@@ -21,3 +21,13 @@ keywords:
   - no-fault
   - SR-22
   - open data
+references:
+  - type: report
+    title: "How Old Are State Minimum Auto Liability Limits?"
+    authors:
+      - family-names: "Shaffer"
+        given-names: "James"
+    year: 2026
+    doi: "10.2139/ssrn.7786378"
+    url: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7786378"
+    notes: "Working paper built on minimum_limits_last_changed_2026. Also archived on Zenodo: https://doi.org/10.5281/zenodo.24945710"
