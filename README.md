@@ -2,6 +2,8 @@
 
 Open, machine-readable datasets of **2026 statutory minimum auto insurance liability requirements**, **at-fault vs. no-fault rules**, and **SR-22 / FR-44 filing requirements** across all **50 US states and Washington, D.C.**, maintained by [Insurance Panda](https://www.insurancepanda.com/).
 
+All of Insurance Panda's datasets and research, with download links and citations, are listed at **[insurancepanda.com/data](https://www.insurancepanda.com/data/)**.
+
 > **Disclosure:** Insurance Panda is an independent auto insurance comparison and driver education service—not an insurance company, licensed agency, or underwriter. These datasets are provided for informational, journalistic, and research use only; always confirm current statutory rules with your state's Department of Insurance or a licensed agent.
 
 ## Files Included

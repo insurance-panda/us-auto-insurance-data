@@ -3,7 +3,7 @@
  "title": "US Auto Insurance Minimum Coverage Requirements (2026)",
  "description": "Open dataset of 2026 statutory minimum auto insurance liability, PIP, and UM/UIM requirements across all 50 US states and Washington, D.C., plus the date each state last changed its minimum liability limits, each state's property damage minimum next to new-vehicle prices, and state car insurance laws taking effect in 2027, maintained by Insurance Panda.",
  "version": "2026.7.0",
- "homepage": "https://www.insurancepanda.com/car-insurance-comparison/",
+ "homepage": "https://www.insurancepanda.com/data/",
  "licenses": [
   {
    "name": "MIT",
