@@ -46,6 +46,8 @@ for (const row of insurance.states) {
 | `getLaws2027(query)` | The 2027 laws for one state, as an array (empty when there are none) |
 | `uninsuredPenalties` | Penalties for driving without insurance in each state: fines, jail, suspensions, SR-22 rules, statute and source link (51 rows) |
 | `getUninsuredPenalties(query)` | The penalties row for one state |
+| `ratingFactorRules` | Which non-driving rating factors each state restricts: credit score, gender, age, marital status, education and occupation, ZIP code, homeownership (51 rows) |
+| `getRatingFactorRules(query)` | The rating factor row for one state |
 | `version`, `lastVerified`, `doi` | Dataset version, the date the limits were last checked, and the Zenodo DOI |
 
 `query` is a two-letter abbreviation or a full state name. It is not case sensitive. Lookups return `null` when nothing matches.

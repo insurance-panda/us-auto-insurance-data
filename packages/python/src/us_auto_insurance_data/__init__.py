@@ -11,7 +11,7 @@ from functools import lru_cache
 from importlib import resources
 from typing import Any, Dict, List, Optional
 
-__version__ = "2026.8.0"
+__version__ = "2026.9.0"
 __all__ = [
     "DOI",
     "HOMEPAGE",
@@ -21,6 +21,7 @@ __all__ = [
     "get_laws_2027",
     "get_minimums",
     "get_pd_vs_car_price",
+    "get_rating_factor_rules",
     "get_state",
     "get_uninsured_penalties",
     "load_fault_systems",
@@ -28,6 +29,7 @@ __all__ = [
     "load_laws_2027",
     "load_minimums",
     "load_pd_vs_car_price",
+    "load_rating_factor_rules",
     "load_uninsured_penalties",
     "metadata",
 ]
@@ -41,6 +43,7 @@ _CHANGED = "minimum_limits_last_changed_2026.json"
 _PD_PRICE = "property_damage_minimum_vs_new_car_price_2026.json"
 _LAWS_2027 = "car_insurance_laws_effective_2027.json"
 _PENALTIES = "uninsured_driving_penalties_2026.json"
+_RATING = "us_auto_insurance_rating_factor_restrictions_2026.json"
 
 
 def data_path(filename: str):
@@ -51,7 +54,8 @@ def data_path(filename: str):
     minimum_limits_last_changed_2026.json, minimum_limits_last_changed_2026.csv,
     property_damage_minimum_vs_new_car_price_2026.json and .csv,
     car_insurance_laws_effective_2027.json and .csv,
-    uninsured_driving_penalties_2026.json and .csv.
+    uninsured_driving_penalties_2026.json and .csv,
+    us_auto_insurance_rating_factor_restrictions_2026.json and .csv.
     """
     return resources.files(__name__).joinpath("data", filename)
 
@@ -112,6 +116,20 @@ def load_uninsured_penalties() -> List[Dict[str, Any]]:
 def get_uninsured_penalties(query: str) -> Optional[Dict[str, Any]]:
     """Penalties for driving without insurance in one state."""
     return _find(_read(_PENALTIES), query)
+
+
+def load_rating_factor_rules() -> List[Dict[str, Any]]:
+    """Which non-driving rating factors each state restricts (51 rows).
+
+    Credit score, gender, age, marital status, education and occupation, ZIP code and
+    homeownership, with the main legal citation for each state.
+    """
+    return [dict(row) for row in _read(_RATING)]
+
+
+def get_rating_factor_rules(query: str) -> Optional[Dict[str, Any]]:
+    """Non-driving rating factor rules for one state."""
+    return _find(_read(_RATING), query)
 
 
 def get_minimums(query: str) -> Optional[Dict[str, Any]]:

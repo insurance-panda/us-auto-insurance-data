@@ -6,6 +6,7 @@ const changed = require('./data/minimum_limits_last_changed_2026.json');
 const pdPrice = require('./data/property_damage_minimum_vs_new_car_price_2026.json');
 const laws = require('./data/car_insurance_laws_effective_2027.json');
 const uninsuredPenalties = require('./data/uninsured_driving_penalties_2026.json');
+const ratingFactorRules = require('./data/us_auto_insurance_rating_factor_restrictions_2026.json');
 const pkg = require('./package.json');
 
 const states = minimums.states;
@@ -77,6 +78,12 @@ function getUninsuredPenalties(query) {
   return row ? Object.assign({}, row) : null;
 }
 
+/** Which non-driving rating factors (credit, gender, age, ZIP code and others) one state restricts. */
+function getRatingFactorRules(query) {
+  const row = find(ratingFactorRules, query);
+  return row ? Object.assign({}, row) : null;
+}
+
 exports.version = pkg.version;
 exports.lastVerified = minimums.last_verified;
 exports.doi = '10.5281/zenodo.24434169';
@@ -97,3 +104,5 @@ exports.laws2027 = laws2027;
 exports.getLaws2027 = getLaws2027;
 exports.uninsuredPenalties = uninsuredPenalties;
 exports.getUninsuredPenalties = getUninsuredPenalties;
+exports.ratingFactorRules = ratingFactorRules;
+exports.getRatingFactorRules = getRatingFactorRules;

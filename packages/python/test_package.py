@@ -49,6 +49,13 @@ assert d.get_uninsured_penalties("Narnia") is None
 assert all(r["source_url"].startswith("https://") and r["confidence"] in ("high", "medium") for r in pen)
 assert d.data_path("uninsured_driving_penalties_2026.csv").read_text(encoding="utf-8").count("\n") >= 51
 
+rules = d.load_rating_factor_rules()
+assert len(rules) == 51, len(rules)
+assert d.get_rating_factor_rules("ca")["credit_score_rule"] == "banned"
+assert d.get_rating_factor_rules("Alabama")["gender_rule"] == "allowed"
+assert d.get_rating_factor_rules("Narnia") is None
+assert d.data_path("us_auto_insurance_rating_factor_restrictions_2026.csv").read_text(encoding="utf-8").count("\n") >= 51
+
 meta = d.metadata()
 assert meta["version"] == d.__version__
 print("ok:", len(rows), "jurisdictions, version", d.__version__, "checked", meta["last_verified"])

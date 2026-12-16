@@ -90,6 +90,22 @@ export interface UninsuredPenalties {
   notes: string;
 }
 
+export interface RatingFactorRules {
+  state: string;
+  abbreviation: string;
+  restrictiveness_tier: string;
+  /** Each rule is text such as "allowed", "banned" or "restricted". */
+  credit_score_rule: string;
+  gender_rule: string;
+  age_rule: string;
+  marital_status_rule: string;
+  education_occupation_rule: string;
+  zip_code_rule: string;
+  homeownership_rule: string;
+  primary_legal_citation: string;
+  notes_2026: string;
+}
+
 export interface Law2027 {
   state: string;
   abbreviation: string;
@@ -115,7 +131,7 @@ export interface StateRecord extends StateMinimums {
   filing_notes?: string;
 }
 
-/** Package and dataset version, for example "2026.8.0". */
+/** Package and dataset version, for example "2026.9.0". */
 export const version: string;
 /** Date the limits were last checked against official state sources (YYYY-MM-DD). */
 export const lastVerified: string;
@@ -152,3 +168,7 @@ export function getLaws2027(query: string): Law2027[];
 /** Penalties for driving without insurance in each state and D.C. (51 rows). "Not confirmed" means no reliable source was found. */
 export const uninsuredPenalties: UninsuredPenalties[];
 export function getUninsuredPenalties(query: string): UninsuredPenalties | null;
+
+/** Non-driving rating factor restrictions in each state and D.C. (51 rows). */
+export const ratingFactorRules: RatingFactorRules[];
+export function getRatingFactorRules(query: string): RatingFactorRules | null;

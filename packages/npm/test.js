@@ -63,4 +63,14 @@ for (const row of data.uninsuredPenalties) {
   assert.ok(row.confidence === 'high' || row.confidence === 'medium', row.state);
 }
 
+assert.strictEqual(data.ratingFactorRules.length, 51);
+const caRules = data.getRatingFactorRules('ca');
+assert.strictEqual(caRules.state, 'California');
+assert.strictEqual(caRules.credit_score_rule, "banned");
+assert.strictEqual(data.getRatingFactorRules('Alabama').gender_rule, 'allowed');
+assert.strictEqual(data.getRatingFactorRules('Narnia'), null);
+for (const row of data.ratingFactorRules) {
+  assert.ok(row.credit_score_rule && row.primary_legal_citation, row.state);
+}
+
 console.log('ok: ' + data.states.length + ' jurisdictions, version ' + data.version);
