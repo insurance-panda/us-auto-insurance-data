@@ -93,6 +93,8 @@ Author: James Shaffer, Insurance Panda ([ORCID 0009-0001-7903-6449](https://orci
 
 - **Kaggle dataset:** [US Auto Insurance Minimums, No-Fault and SR-22 Rules](https://www.kaggle.com/datasets/jamesshaffer/us-auto-insurance-minimums-no-fault-and-sr-22-rules)
 - **Kaggle notebook:** [How old are your state's car insurance minimums?](https://www.kaggle.com/code/jamesshaffer/how-old-are-your-state-s-car-insurance-minimums)
+- **Kaggle notebook:** [What happens if you drive without insurance?](https://www.kaggle.com/code/jamesshaffer/what-happens-if-you-drive-without-insurance)
+- **DEV write-up of the penalties dataset:** [What Each State Does When You Drive Without Insurance](https://dev.to/insurancepanda/what-each-state-does-when-you-drive-without-insurance-a-statute-checked-open-dataset-2026-3fml)
 - **Hugging Face map:** [Car insurance minimums by state](https://huggingface.co/spaces/insurancepanda/car-insurance-minimums-by-state)
 - **Coverage estimator:** [insurance-panda.github.io/auto-coverage-estimator](https://insurance-panda.github.io/auto-coverage-estimator/)
 
