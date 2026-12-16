@@ -4,6 +4,8 @@ What each of the 50 states and Washington, D.C. does to a driver caught without 
 
 Compiled December 16, 2026 by Insurance Panda. License: CC BY 4.0.
 
+Cite as: Shaffer, J. (2026). *Penalties for Driving Without Insurance by State (2026): A 51-Jurisdiction Dataset*. Zenodo. https://doi.org/10.5281/zenodo.25302227
+
 This is a research summary, not legal advice. Penalties change, and courts add costs and assessments on top of base fines. Check the linked statute or your state's motor vehicle agency before relying on a figure.
 
 ## Findings
