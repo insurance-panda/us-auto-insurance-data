@@ -72,6 +72,8 @@ with insurance.data_path("state_minimums_2026.csv").open(encoding="utf-8") as f:
 | `get_pd_vs_car_price(query)` | One row of that table |
 | `load_laws_2027()` | State car insurance laws taking effect in 2027, with the law and a source link |
 | `get_laws_2027(query)` | The 2027 laws for one state, as a list (empty when there are none) |
+| `load_uninsured_penalties()` | Penalties for driving without insurance in each state: fines, jail, suspensions, SR-22 rules, statute and source link (51 rows) |
+| `get_uninsured_penalties(query)` | The penalties row for one state |
 | `metadata()` | Version, the date the limits were last checked, publisher, DOI and disclaimer |
 | `data_path(filename)` | A path to one of the bundled JSON or CSV files |
 

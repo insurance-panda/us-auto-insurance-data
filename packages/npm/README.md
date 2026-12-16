@@ -44,6 +44,8 @@ for (const row of insurance.states) {
 | `referencePrices` | The prices that comparison uses, with the month and source for each |
 | `laws2027` | State car insurance laws taking effect in 2027, with the law and a source link |
 | `getLaws2027(query)` | The 2027 laws for one state, as an array (empty when there are none) |
+| `uninsuredPenalties` | Penalties for driving without insurance in each state: fines, jail, suspensions, SR-22 rules, statute and source link (51 rows) |
+| `getUninsuredPenalties(query)` | The penalties row for one state |
 | `version`, `lastVerified`, `doi` | Dataset version, the date the limits were last checked, and the Zenodo DOI |
 
 `query` is a two-letter abbreviation or a full state name. It is not case sensitive. Lookups return `null` when nothing matches.

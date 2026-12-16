@@ -11,7 +11,7 @@ from functools import lru_cache
 from importlib import resources
 from typing import Any, Dict, List, Optional
 
-__version__ = "2026.7.0"
+__version__ = "2026.8.0"
 __all__ = [
     "DOI",
     "HOMEPAGE",
@@ -22,11 +22,13 @@ __all__ = [
     "get_minimums",
     "get_pd_vs_car_price",
     "get_state",
+    "get_uninsured_penalties",
     "load_fault_systems",
     "load_last_changed",
     "load_laws_2027",
     "load_minimums",
     "load_pd_vs_car_price",
+    "load_uninsured_penalties",
     "metadata",
 ]
 
@@ -38,6 +40,7 @@ _FAULT = "no_fault_and_sr22_2026.json"
 _CHANGED = "minimum_limits_last_changed_2026.json"
 _PD_PRICE = "property_damage_minimum_vs_new_car_price_2026.json"
 _LAWS_2027 = "car_insurance_laws_effective_2027.json"
+_PENALTIES = "uninsured_driving_penalties_2026.json"
 
 
 def data_path(filename: str):
@@ -47,13 +50,14 @@ def data_path(filename: str):
     no_fault_and_sr22_2026.json, no_fault_and_sr22_2026.csv,
     minimum_limits_last_changed_2026.json, minimum_limits_last_changed_2026.csv,
     property_damage_minimum_vs_new_car_price_2026.json and .csv,
-    car_insurance_laws_effective_2027.json and .csv.
+    car_insurance_laws_effective_2027.json and .csv,
+    uninsured_driving_penalties_2026.json and .csv.
     """
     return resources.files(__name__).joinpath("data", filename)
 
 
 @lru_cache(maxsize=None)
-def _read(filename: str) -> Dict[str, Any]:
+def _read(filename: str) -> Any:
     return json.loads(data_path(filename).read_text(encoding="utf-8"))
 
 
@@ -94,6 +98,20 @@ def load_pd_vs_car_price() -> List[Dict[str, Any]]:
 def load_laws_2027() -> List[Dict[str, Any]]:
     """State car insurance laws taking effect in 2027, with the law and a source link."""
     return [dict(row) for row in _read(_LAWS_2027)["laws"]]
+
+
+def load_uninsured_penalties() -> List[Dict[str, Any]]:
+    """Penalties for driving without insurance in each state and D.C. (51 rows).
+
+    Fines, jail, suspensions, reinstatement fees and SR-22 rules, with the statute and a
+    source link. "Not confirmed" means no reliable source was found for that cell.
+    """
+    return [dict(row) for row in _read(_PENALTIES)]
+
+
+def get_uninsured_penalties(query: str) -> Optional[Dict[str, Any]]:
+    """Penalties for driving without insurance in one state."""
+    return _find(_read(_PENALTIES), query)
 
 
 def get_minimums(query: str) -> Optional[Dict[str, Any]]:

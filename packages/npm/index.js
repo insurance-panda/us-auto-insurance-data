@@ -5,6 +5,7 @@ const fault = require('./data/no_fault_and_sr22_2026.json');
 const changed = require('./data/minimum_limits_last_changed_2026.json');
 const pdPrice = require('./data/property_damage_minimum_vs_new_car_price_2026.json');
 const laws = require('./data/car_insurance_laws_effective_2027.json');
+const uninsuredPenalties = require('./data/uninsured_driving_penalties_2026.json');
 const pkg = require('./package.json');
 
 const states = minimums.states;
@@ -70,6 +71,12 @@ function getLaws2027(query) {
     .map((row) => Object.assign({}, row));
 }
 
+/** Penalties for driving without insurance in one state: fines, jail, suspensions and SR-22 rules. */
+function getUninsuredPenalties(query) {
+  const row = find(uninsuredPenalties, query);
+  return row ? Object.assign({}, row) : null;
+}
+
 exports.version = pkg.version;
 exports.lastVerified = minimums.last_verified;
 exports.doi = '10.5281/zenodo.24434169';
@@ -88,3 +95,5 @@ exports.referencePrices = pdPrice.reference_prices;
 exports.getPropertyDamageVsCarPrice = getPropertyDamageVsCarPrice;
 exports.laws2027 = laws2027;
 exports.getLaws2027 = getLaws2027;
+exports.uninsuredPenalties = uninsuredPenalties;
+exports.getUninsuredPenalties = getUninsuredPenalties;

@@ -41,6 +41,14 @@ assert d.get_laws_2027("Narnia") == []
 assert d.get_laws_2027("DC")[0]["effective_date"] == "2027-10-01"
 assert d.data_path("car_insurance_laws_effective_2027.csv").read_text(encoding="utf-8").count("\n") >= 10
 
+pen = d.load_uninsured_penalties()
+assert len(pen) == 51, len(pen)
+assert d.get_uninsured_penalties("de")["fine_first_offense"] == "$1,500 to $2,000"
+assert d.get_uninsured_penalties("Ohio")["sr22_duration"].startswith("1 year")
+assert d.get_uninsured_penalties("Narnia") is None
+assert all(r["source_url"].startswith("https://") and r["confidence"] in ("high", "medium") for r in pen)
+assert d.data_path("uninsured_driving_penalties_2026.csv").read_text(encoding="utf-8").count("\n") >= 51
+
 meta = d.metadata()
 assert meta["version"] == d.__version__
 print("ok:", len(rows), "jurisdictions, version", d.__version__, "checked", meta["last_verified"])

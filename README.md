@@ -101,6 +101,7 @@ Author: James Shaffer, Insurance Panda ([ORCID 0009-0001-7903-6449](https://orci
 ## Changelog
 
 - **December 16, 2026:** Added `uninsured_driving_penalties_2026` (CSV, JSON and Markdown): penalties for driving without insurance in all 50 states and D.C., with the governing statute and a source link for every row.
+- **Packages 2026.8.0 (December 16, 2026):** The npm and PyPI packages now include `uninsured_driving_penalties_2026` (`getUninsuredPenalties` / `get_uninsured_penalties`).
 - **2026.7.0 (December 7, 2026):** Added `car_insurance_laws_effective_2027` (CSV, JSON and Markdown): state car insurance laws taking effect in 2027, each with the law and a link to the official text. The npm and PyPI packages now include it (`laws2027` / `load_laws_2027()`) along with the property damage vs. new car price table (`propertyDamageVsCarPrice` / `load_pd_vs_car_price()`).
 - **December 5, 2026:** Added `property_damage_minimum_vs_new_car_price_2026` (CSV, JSON, Markdown and a map): each state's minimum property damage coverage compared with the average new-vehicle price. It was first included in release 2026.7.0.
 - **2026.6.0 (December 4, 2026):** Added `minimum_limits_last_changed_2026` (CSV, JSON, Markdown and a map): when each state last changed its minimum liability limits, with the law and a source link for every row. The npm and PyPI packages include it from this version (`lastChanged` / `load_last_changed()`).

@@ -28,6 +28,7 @@ jobs:
              data/minimum_limits_last_changed_2026.json data/minimum_limits_last_changed_2026.csv \
              data/property_damage_minimum_vs_new_car_price_2026.json data/property_damage_minimum_vs_new_car_price_2026.csv \
              data/car_insurance_laws_effective_2027.json data/car_insurance_laws_effective_2027.csv \
+             data/uninsured_driving_penalties_2026.json data/uninsured_driving_penalties_2026.csv \
              packages/python/src/us_auto_insurance_data/data/
           cp LICENSE packages/python/LICENSE
 

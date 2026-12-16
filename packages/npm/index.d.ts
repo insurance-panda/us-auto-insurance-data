@@ -66,6 +66,30 @@ export interface PropertyDamageVsCarPrice {
   official_source_url: string;
 }
 
+export interface UninsuredPenalties {
+  state: string;
+  abbreviation: string;
+  insurance_required: string;
+  /** How the law classifies driving uninsured. */
+  offense_type: string;
+  /** Base fine as written in the law, before court costs. Text, for example "$100 to $250". */
+  fine_first_offense: string;
+  fine_repeat_offense: string;
+  /** Whether the statute allows jail, and the maximum. */
+  jail_possible: string;
+  license_suspension: string;
+  registration_suspension: string;
+  reinstatement_fees: string;
+  sr22_required_after_offense: string;
+  sr22_duration: string;
+  electronic_verification: string;
+  primary_statute: string;
+  source_url: string;
+  /** "high" or "medium". */
+  confidence: string;
+  notes: string;
+}
+
 export interface Law2027 {
   state: string;
   abbreviation: string;
@@ -91,7 +115,7 @@ export interface StateRecord extends StateMinimums {
   filing_notes?: string;
 }
 
-/** Package and dataset version, for example "2026.7.0". */
+/** Package and dataset version, for example "2026.8.0". */
 export const version: string;
 /** Date the limits were last checked against official state sources (YYYY-MM-DD). */
 export const lastVerified: string;
@@ -124,3 +148,7 @@ export function getPropertyDamageVsCarPrice(query: string): PropertyDamageVsCarP
 export const laws2027: Law2027[];
 /** Laws for one state. An empty array when there are none. */
 export function getLaws2027(query: string): Law2027[];
+
+/** Penalties for driving without insurance in each state and D.C. (51 rows). "Not confirmed" means no reliable source was found. */
+export const uninsuredPenalties: UninsuredPenalties[];
+export function getUninsuredPenalties(query: string): UninsuredPenalties | null;

@@ -52,4 +52,15 @@ assert.strictEqual(data.getLaws2027('Tennessee').length, 2);
 assert.deepStrictEqual(data.getLaws2027('Narnia'), []);
 assert.strictEqual(data.getLaws2027('DC')[0].effective_date, '2027-10-01');
 
+assert.strictEqual(data.uninsuredPenalties.length, 51);
+const de = data.getUninsuredPenalties('de');
+assert.strictEqual(de.state, 'Delaware');
+assert.strictEqual(de.fine_first_offense, '$1,500 to $2,000');
+assert.strictEqual(data.getUninsuredPenalties('Ohio').sr22_duration.indexOf('1 year'), 0);
+assert.strictEqual(data.getUninsuredPenalties('Narnia'), null);
+for (const row of data.uninsuredPenalties) {
+  assert.ok(/^https:\/\//.test(row.source_url), row.state);
+  assert.ok(row.confidence === 'high' || row.confidence === 'medium', row.state);
+}
+
 console.log('ok: ' + data.states.length + ' jurisdictions, version ' + data.version);
