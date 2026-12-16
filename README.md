@@ -31,6 +31,9 @@ All of Insurance Panda's datasets and research, with download links and citation
 | [`data/us_auto_insurance_rating_factor_restrictions_2026.csv`](data/us_auto_insurance_rating_factor_restrictions_2026.csv) | CSV | Which states ban or restrict non-driving rating factors (credit, sex, age, marital status, education/occupation, ZIP code, homeownership), with a tier (4 strict, 7 targeted, 40 standard), the governing citation and 2026 notes (51 rows, CC BY 4.0). Companion data for the working paper at [doi.org/10.5281/zenodo.25201232](https://doi.org/10.5281/zenodo.25201232); also on [Mendeley Data](https://doi.org/10.17632/36wmv3vdmz.1). |
 | [`data/us_auto_insurance_rating_factor_restrictions_2026.json`](data/us_auto_insurance_rating_factor_restrictions_2026.json) | JSON | Structured JSON version of the same table. |
 | [`data/us_auto_insurance_rating_factor_restrictions_2026.md`](data/us_auto_insurance_rating_factor_restrictions_2026.md) | Markdown | The restricted states in a readable table, plus the list of standard-tier states. |
+| [`data/uninsured_driving_penalties_2026.csv`](data/uninsured_driving_penalties_2026.csv) | CSV | Penalties for driving without insurance in every state and D.C.: first and repeat fines, jail, license and registration suspension, reinstatement fees, SR-22 requirement and length, electronic verification, the governing statute and a source link per row (51 rows, CC BY 4.0). |
+| [`data/uninsured_driving_penalties_2026.json`](data/uninsured_driving_penalties_2026.json) | JSON | Structured JSON version of the same table. |
+| [`data/uninsured_driving_penalties_2026.md`](data/uninsured_driving_penalties_2026.md) | Markdown | Findings, method, column guide and a readable table with statute links. |
 | [`datapackage.json`](datapackage.json) | JSON | Frictionless Data Package schema descriptor. |
 | [`classroom/`](classroom/) | PDF | Three classroom worksheets with answer keys, in English and Spanish, built on this dataset (CC BY 4.0). |
 | [`handouts/`](handouts/) | PDF | One-page handouts for all 50 states and D.C.: what car insurance each one requires, in plain English (CC BY 4.0). |
@@ -58,6 +61,7 @@ Both packages carry the same version number as the dataset. Their source is in [
 
 - **How old the minimums are:** 11 states have not changed their minimum liability limits in 40 years or more. Washington's `25/50/10` dates to September 1980, and Pennsylvania's `15/30/5` to 1984 at the latest. See [`minimum_limits_last_changed_2026.md`](data/minimum_limits_last_changed_2026.md).
 - **What the minimum won't cover:** No state's minimum property damage coverage would pay for an average new vehicle ($51,109 in October 2026, per Kelley Blue Book). North Carolina's `$50,000` comes closest, and 49 of the 51 minimums are less than half that price. See [`property_damage_minimum_vs_new_car_price_2026.md`](data/property_damage_minimum_vs_new_car_price_2026.md).
+- **What happens without insurance:** Jail is possible in 24 of the 51 jurisdictions, and 23 require an SR-22 or similar filing after the offense. Delaware has the highest minimum first-offense fine ($1,500); Florida and Ohio set no court fine and rely on suspensions and fees. See [`uninsured_driving_penalties_2026.md`](data/uninsured_driving_penalties_2026.md).
 
 - **What changes in 2027:** No state raises its minimum liability limits on January 1, 2027. The only increase on the calendar is Washington, D.C. (`50/100/20` on October 1). Five states have other car insurance laws starting January 1. See [`car_insurance_laws_effective_2027.md`](data/car_insurance_laws_effective_2027.md).
 
@@ -94,6 +98,7 @@ Author: James Shaffer, Insurance Panda ([ORCID 0009-0001-7903-6449](https://orci
 
 ## Changelog
 
+- **December 16, 2026:** Added `uninsured_driving_penalties_2026` (CSV, JSON and Markdown): penalties for driving without insurance in all 50 states and D.C., with the governing statute and a source link for every row.
 - **2026.7.0 (December 7, 2026):** Added `car_insurance_laws_effective_2027` (CSV, JSON and Markdown): state car insurance laws taking effect in 2027, each with the law and a link to the official text. The npm and PyPI packages now include it (`laws2027` / `load_laws_2027()`) along with the property damage vs. new car price table (`propertyDamageVsCarPrice` / `load_pd_vs_car_price()`).
 - **December 5, 2026:** Added `property_damage_minimum_vs_new_car_price_2026` (CSV, JSON, Markdown and a map): each state's minimum property damage coverage compared with the average new-vehicle price. It was first included in release 2026.7.0.
 - **2026.6.0 (December 4, 2026):** Added `minimum_limits_last_changed_2026` (CSV, JSON, Markdown and a map): when each state last changed its minimum liability limits, with the law and a source link for every row. The npm and PyPI packages include it from this version (`lastChanged` / `load_last_changed()`).

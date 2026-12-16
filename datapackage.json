@@ -469,6 +469,34 @@
      "title": "Creative Commons Attribution 4.0"
     }
    ]
+  },
+  {
+   "name": "uninsured_driving_penalties_2026_csv",
+   "path": "data/uninsured_driving_penalties_2026.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "title": "Penalties for driving without insurance, 51 jurisdictions (2026)",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/",
+     "title": "Creative Commons Attribution 4.0"
+    }
+   ]
+  },
+  {
+   "name": "uninsured_driving_penalties_2026_json",
+   "path": "data/uninsured_driving_penalties_2026.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "title": "Penalties for driving without insurance, 51 jurisdictions (2026)",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/",
+     "title": "Creative Commons Attribution 4.0"
+    }
+   ]
   }
  ]
 }
