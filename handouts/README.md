@@ -10,6 +10,12 @@ Made for driver education classes, teen driver programs, libraries, credit union
 
 En español: [despues-de-un-choque-lista.pdf](despues-de-un-choque-lista.pdf), the same checklist in Spanish.
 
+## International students
+
+[car-insurance-for-international-students.pdf](car-insurance-for-international-students.pdf) is a one-page guide for students driving in the U.S. on a foreign license: what an International Driving Permit is, what insurance states require, renting, borrowing or buying a car, and how to shop with no U.S. driving history. It follows Insurance Panda's guide to [buying car insurance with an IDP](https://www.insurancepanda.com/21093/international-drivers-license-insurance/).
+
+中文版: [car-insurance-for-international-students-zh.pdf](car-insurance-for-international-students-zh.pdf), the same handout in Simplified Chinese.
+
 | State | Handout | Minimum liability |
 | :--- | :--- | :--- |
 | Alabama | [alabama-car-insurance-requirements.pdf](alabama-car-insurance-requirements.pdf) | 25/50/25 |
