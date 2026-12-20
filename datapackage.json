@@ -497,6 +497,34 @@
      "title": "Creative Commons Attribution 4.0"
     }
    ]
+  },
+  {
+   "name": "new_resident_license_registration_deadlines_2026_csv",
+   "path": "data/new_resident_license_registration_deadlines_2026.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "title": "New resident driver license and vehicle registration deadlines, 51 jurisdictions (2026)",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/",
+     "title": "Creative Commons Attribution 4.0"
+    }
+   ]
+  },
+  {
+   "name": "new_resident_license_registration_deadlines_2026_json",
+   "path": "data/new_resident_license_registration_deadlines_2026.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "title": "New resident driver license and vehicle registration deadlines, 51 jurisdictions (2026)",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/",
+     "title": "Creative Commons Attribution 4.0"
+    }
+   ]
   }
  ]
 }

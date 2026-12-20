@@ -34,6 +34,9 @@ All of Insurance Panda's datasets and research, with download links and citation
 | [`data/uninsured_driving_penalties_2026.csv`](data/uninsured_driving_penalties_2026.csv) | CSV | Penalties for driving without insurance in every state and D.C.: first and repeat fines, jail, license and registration suspension, reinstatement fees, SR-22 requirement and length, electronic verification, the governing statute and a source link per row (51 rows, CC BY 4.0). Also on Zenodo at [doi.org/10.5281/zenodo.25302227](https://doi.org/10.5281/zenodo.25302227) on [Kaggle](https://www.kaggle.com/datasets/jamesshaffer/penalties-for-driving-uninsured-by-state-2026) and on [figshare](https://doi.org/10.6084/m9.figshare.35347597.v1). |
 | [`data/uninsured_driving_penalties_2026.json`](data/uninsured_driving_penalties_2026.json) | JSON | Structured JSON version of the same table. |
 | [`data/uninsured_driving_penalties_2026.md`](data/uninsured_driving_penalties_2026.md) | Markdown | Findings, method, column guide and a readable table with statute links. |
+| [`data/new_resident_license_registration_deadlines_2026.csv`](data/new_resident_license_registration_deadlines_2026.csv) | CSV | How long a new resident has to get an in-state driver license and register a vehicle in every state and D.C., with the rule in the state's words, what the state says about insurance, and a source link per row (51 rows, CC BY 4.0). |
+| [`data/new_resident_license_registration_deadlines_2026.json`](data/new_resident_license_registration_deadlines_2026.json) | JSON | Structured JSON version of the same table. |
+| [`data/new_resident_license_registration_deadlines_2026.md`](data/new_resident_license_registration_deadlines_2026.md) | Markdown | Findings, method, column guide and a readable table with source links. |
 | [`datapackage.json`](datapackage.json) | JSON | Frictionless Data Package schema descriptor. |
 | [`classroom/`](classroom/) | PDF | Three classroom worksheets with answer keys, in English and Spanish, built on this dataset (CC BY 4.0). |
 | [`handouts/`](handouts/) | PDF | One-page handouts for all 50 states and D.C.: what car insurance each one requires, in plain English (CC BY 4.0). |
@@ -62,6 +65,7 @@ Both packages carry the same version number as the dataset. Their source is in [
 - **How old the minimums are:** 11 states have not changed their minimum liability limits in 40 years or more. Washington's `25/50/10` dates to September 1980, and Pennsylvania's `15/30/5` to 1984 at the latest. See [`minimum_limits_last_changed_2026.md`](data/minimum_limits_last_changed_2026.md).
 - **What the minimum won't cover:** No state's minimum property damage coverage would pay for an average new vehicle ($51,109 in October 2026, per Kelley Blue Book). North Carolina's `$50,000` comes closest, and 49 of the 51 minimums are less than half that price. See [`property_damage_minimum_vs_new_car_price_2026.md`](data/property_damage_minimum_vs_new_car_price_2026.md).
 - **What happens without insurance:** Jail is possible in 24 of the 51 jurisdictions, and 23 require an SR-22 or similar filing after the offense. Delaware has the highest minimum first-offense fine ($1,500); Florida and Ohio set no court fine and rely on suspensions and fees. See [`uninsured_driving_penalties_2026.md`](data/uninsured_driving_penalties_2026.md).
+- **Moving to a new state:** 30 days is the most common deadline to get a license and register a car, but 11 states want the car registered before the license is due, and Arizona, Massachusetts and Michigan state no grace period. Wyoming gives a year for the license. See [`new_resident_license_registration_deadlines_2026.md`](data/new_resident_license_registration_deadlines_2026.md).
 
 - **What changes in 2027:** No state raises its minimum liability limits on January 1, 2027. The only increase on the calendar is Washington, D.C. (`50/100/20` on October 1). Five states have other car insurance laws starting January 1. See [`car_insurance_laws_effective_2027.md`](data/car_insurance_laws_effective_2027.md).
 
@@ -100,6 +104,7 @@ Author: James Shaffer, Insurance Panda ([ORCID 0009-0001-7903-6449](https://orci
 
 ## Changelog
 
+- **December 20, 2026:** Added `new_resident_license_registration_deadlines_2026` (CSV, JSON and Markdown): how long a new resident has to get a license and register a vehicle in all 50 states and D.C., with a source link for every row. Also added a one-page handout for international students, in English and Chinese, to [`handouts/`](handouts/).
 - **December 16, 2026:** Added `uninsured_driving_penalties_2026` (CSV, JSON and Markdown): penalties for driving without insurance in all 50 states and D.C., with the governing statute and a source link for every row.
 - **Packages 2026.9.0 (December 16, 2026):** The npm and PyPI packages now include `us_auto_insurance_rating_factor_restrictions_2026` (`getRatingFactorRules` / `get_rating_factor_rules`).
 - **Packages 2026.8.0 (December 16, 2026):** The npm and PyPI packages now include `uninsured_driving_penalties_2026` (`getUninsuredPenalties` / `get_uninsured_penalties`).
