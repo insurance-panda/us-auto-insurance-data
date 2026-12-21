@@ -4,6 +4,8 @@ How long a new resident of each of the 50 states and Washington, D.C. has to get
 
 Compiled December 20, 2026 by Insurance Panda. License: CC BY 4.0.
 
+Cite as: Shaffer, J. (2026). *New Resident Driver License and Vehicle Registration Deadlines by State (2026)*. Zenodo. https://doi.org/10.5281/zenodo.25467797
+
 This is a research summary, not legal advice. Deadlines change, and residency is defined differently in each state. Check the linked source or your state's motor vehicle agency before relying on a number.
 
 ## Findings
@@ -128,6 +130,8 @@ A deadline of `0` means the state says the step is due on becoming a resident, w
 ## Related
 
 - Interactive map of the registration deadlines: https://datawrapper.dwcdn.net/Ee3Ju/1/
+- Zenodo: https://doi.org/10.5281/zenodo.25467797
 - Kaggle: https://www.kaggle.com/datasets/jamesshaffer/new-resident-license-and-car-registration-deadlines
+- Hugging Face: https://huggingface.co/datasets/insurancepanda/us-auto-insurance-minimums-2026
 - All 51 state handouts and the international-student handout: [handouts/](../handouts/)
 - State-by-state requirements guide: https://www.insurancepanda.com/4662/state-by-state-auto-insurance-requirements/
