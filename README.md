@@ -116,6 +116,7 @@ Author: James Shaffer, Insurance Panda ([ORCID 0009-0001-7903-6449](https://orci
 
 ## Changelog
 
+- **December 21, 2026:** Added a two-page handout for military PCS moves and Spanish versions of the state handouts for Arizona, California, Florida, New York, New Mexico and Texas to [`handouts/`](handouts/).
 - **Go module v1.0.0 (December 21, 2026):** The data is now a Go package (`go get github.com/insurance-panda/us-auto-insurance-data`), with lookups for every table, including `NewResidentDeadlines`.
 - **Packages 2026.10.0 (December 21, 2026):** The npm and PyPI packages now include `new_resident_license_registration_deadlines_2026` (`getNewResidentDeadlines` / `get_new_resident_deadlines`). Also added a two-page moving handout in English and Spanish to [`handouts/`](handouts/).
 - **December 20, 2026:** Added `new_resident_license_registration_deadlines_2026` (CSV, JSON and Markdown): how long a new resident has to get a license and register a vehicle in all 50 states and D.C., with a source link for every row. Also added a one-page handout for international students, in English and Chinese, to [`handouts/`](handouts/).
