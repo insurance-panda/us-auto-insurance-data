@@ -43,17 +43,29 @@ All of Insurance Panda's datasets and research, with download links and citation
 
 ## Install as a Package
 
-The same data is published on npm and PyPI, so you can load it in code without downloading files:
+The same data is published on npm, PyPI and as a Go module, so you can load it in code without downloading files:
 
 ```
 npm install us-auto-insurance-data
 pip install us-auto-insurance-data
+go get github.com/insurance-panda/us-auto-insurance-data
 ```
 
 - **npm:** [us-auto-insurance-data](https://www.npmjs.com/package/us-auto-insurance-data)
 - **PyPI:** [us-auto-insurance-data](https://pypi.org/project/us-auto-insurance-data/)
+- **Go:** [pkg.go.dev/github.com/insurance-panda/us-auto-insurance-data](https://pkg.go.dev/github.com/insurance-panda/us-auto-insurance-data)
 
-Both packages carry the same version number as the dataset. Their source is in [`packages/`](packages/).
+The npm and PyPI packages carry the same version number as the dataset. Their source is in [`packages/`](packages/). The Go package lives at the root of this repository and embeds the JSON files from [`data/`](data/):
+
+```go
+import usautoinsurance "github.com/insurance-panda/us-auto-insurance-data"
+
+r, ok := usautoinsurance.NewResidentDeadlines("TX")
+if ok {
+    days, _ := r.Int("registration_deadline_days") // 30
+    fmt.Println(r.String("state"), days)
+}
+```
 
 ## 2026 Highlights
 
@@ -104,6 +116,7 @@ Author: James Shaffer, Insurance Panda ([ORCID 0009-0001-7903-6449](https://orci
 
 ## Changelog
 
+- **Go module v1.0.0 (December 21, 2026):** The data is now a Go package (`go get github.com/insurance-panda/us-auto-insurance-data`), with lookups for every table, including `NewResidentDeadlines`.
 - **Packages 2026.10.0 (December 21, 2026):** The npm and PyPI packages now include `new_resident_license_registration_deadlines_2026` (`getNewResidentDeadlines` / `get_new_resident_deadlines`). Also added a two-page moving handout in English and Spanish to [`handouts/`](handouts/).
 - **December 20, 2026:** Added `new_resident_license_registration_deadlines_2026` (CSV, JSON and Markdown): how long a new resident has to get a license and register a vehicle in all 50 states and D.C., with a source link for every row. Also added a one-page handout for international students, in English and Chinese, to [`handouts/`](handouts/).
 - **December 16, 2026:** Added `uninsured_driving_penalties_2026` (CSV, JSON and Markdown): penalties for driving without insurance in all 50 states and D.C., with the governing statute and a source link for every row.
