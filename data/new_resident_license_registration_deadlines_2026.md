@@ -131,6 +131,7 @@ A deadline of `0` means the state says the step is due on becoming a resident, w
 
 - Interactive map of the registration deadlines: https://datawrapper.dwcdn.net/Ee3Ju/1/
 - Zenodo: https://doi.org/10.5281/zenodo.25467797
+- figshare: https://doi.org/10.6084/m9.figshare.35445319.v1
 - Kaggle: https://www.kaggle.com/datasets/jamesshaffer/new-resident-license-and-car-registration-deadlines
 - Hugging Face: https://huggingface.co/datasets/insurancepanda/us-auto-insurance-minimums-2026
 - All 51 state handouts and the international-student handout: [handouts/](../handouts/)
