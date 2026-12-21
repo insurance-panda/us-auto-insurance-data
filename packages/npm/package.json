@@ -1,6 +1,6 @@
 {
   "name": "us-auto-insurance-data",
-  "version": "2026.9.0",
+  "version": "2026.10.0",
   "description": "2026 minimum car insurance requirements for all 50 U.S. states and Washington, D.C., with an official source link for every state.",
   "keywords": [
     "car insurance",
@@ -9,6 +9,9 @@
     "liability limits",
     "no-fault",
     "sr-22",
+    "driver license",
+    "vehicle registration",
+    "moving",
     "open data",
     "united states"
   ],

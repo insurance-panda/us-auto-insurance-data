@@ -76,6 +76,8 @@ with insurance.data_path("state_minimums_2026.csv").open(encoding="utf-8") as f:
 | `get_uninsured_penalties(query)` | The penalties row for one state |
 | `load_rating_factor_rules()` | Which non-driving rating factors each state restricts: credit score, gender, age, marital status, education and occupation, ZIP code, homeownership (51 rows) |
 | `get_rating_factor_rules(query)` | The rating factor row for one state |
+| `load_new_resident_deadlines()` | License and registration deadlines for new residents, 51 rows (0 = no grace period, None = not stated) |
+| `get_new_resident_deadlines(query)` | The new-resident deadlines row for one state |
 | `metadata()` | Version, the date the limits were last checked, publisher, DOI and disclaimer |
 | `data_path(filename)` | A path to one of the bundled JSON or CSV files |
 

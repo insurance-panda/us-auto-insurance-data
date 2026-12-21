@@ -56,6 +56,15 @@ assert d.get_rating_factor_rules("Alabama")["gender_rule"] == "allowed"
 assert d.get_rating_factor_rules("Narnia") is None
 assert d.data_path("us_auto_insurance_rating_factor_restrictions_2026.csv").read_text(encoding="utf-8").count("\n") >= 51
 
+nr = d.load_new_resident_deadlines()
+assert len(nr) == 51, len(nr)
+assert d.get_new_resident_deadlines("sc")["license_deadline_days"] == 45
+assert d.get_new_resident_deadlines("Arizona")["registration_deadline_days"] == 0
+assert d.get_new_resident_deadlines("OK")["license_deadline_days"] is None
+assert d.get_new_resident_deadlines("Wyoming")["license_deadline_days"] == 365
+assert d.get_new_resident_deadlines("Narnia") is None
+assert d.data_path("new_resident_license_registration_deadlines_2026.csv").read_text(encoding="utf-8").count("\n") >= 51
+
 meta = d.metadata()
 assert meta["version"] == d.__version__
 print("ok:", len(rows), "jurisdictions, version", d.__version__, "checked", meta["last_verified"])

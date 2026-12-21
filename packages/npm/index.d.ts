@@ -106,6 +106,32 @@ export interface RatingFactorRules {
   notes_2026: string;
 }
 
+export interface NewResidentDeadlines {
+  state: string;
+  abbreviation: string;
+  /** Days a new resident has to get an in-state license. 0 means no grace period; null means the state gives no number. */
+  license_deadline_days: number | null;
+  /** The same deadline as text, for example "30 days", "On becoming a resident" or "Not stated". */
+  license_deadline: string;
+  /** Where the number comes from: "agency page", "statute", "derived from residency definition" or "not stated". */
+  license_basis: string;
+  license_rule: string;
+  license_source_url: string;
+  /** Days a new resident has to register a car. 0 means no grace period; null means the state gives no number. */
+  registration_deadline_days: number | null;
+  registration_deadline: string;
+  registration_basis: string;
+  registration_rule: string;
+  registration_source_url: string;
+  /** What the state's page says new residents need for insurance. "Not stated on the pages checked" when it says nothing. */
+  insurance_rule: string;
+  insurance_source_url: string;
+  exemptions_and_notes: string;
+  caveat: string;
+  /** Date the sources were read (YYYY-MM-DD). */
+  checked_on: string;
+}
+
 export interface Law2027 {
   state: string;
   abbreviation: string;
@@ -131,7 +157,7 @@ export interface StateRecord extends StateMinimums {
   filing_notes?: string;
 }
 
-/** Package and dataset version, for example "2026.9.0". */
+/** Package and dataset version, for example "2026.10.0". */
 export const version: string;
 /** Date the limits were last checked against official state sources (YYYY-MM-DD). */
 export const lastVerified: string;
@@ -172,3 +198,7 @@ export function getUninsuredPenalties(query: string): UninsuredPenalties | null;
 /** Non-driving rating factor restrictions in each state and D.C. (51 rows). */
 export const ratingFactorRules: RatingFactorRules[];
 export function getRatingFactorRules(query: string): RatingFactorRules | null;
+
+/** License and registration deadlines for new residents of each state and D.C. (51 rows). */
+export const newResidentDeadlines: NewResidentDeadlines[];
+export function getNewResidentDeadlines(query: string): NewResidentDeadlines | null;

@@ -39,6 +39,7 @@ jobs:
              data/car_insurance_laws_effective_2027.json data/car_insurance_laws_effective_2027.csv \
              data/uninsured_driving_penalties_2026.json data/uninsured_driving_penalties_2026.csv \
              data/us_auto_insurance_rating_factor_restrictions_2026.json data/us_auto_insurance_rating_factor_restrictions_2026.csv \
+             data/new_resident_license_registration_deadlines_2026.json data/new_resident_license_registration_deadlines_2026.csv \
              packages/npm/data/
           cp LICENSE packages/npm/LICENSE
 

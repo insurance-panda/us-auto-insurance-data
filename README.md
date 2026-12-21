@@ -104,6 +104,7 @@ Author: James Shaffer, Insurance Panda ([ORCID 0009-0001-7903-6449](https://orci
 
 ## Changelog
 
+- **Packages 2026.10.0 (December 21, 2026):** The npm and PyPI packages now include `new_resident_license_registration_deadlines_2026` (`getNewResidentDeadlines` / `get_new_resident_deadlines`). Also added a two-page moving handout in English and Spanish to [`handouts/`](handouts/).
 - **December 20, 2026:** Added `new_resident_license_registration_deadlines_2026` (CSV, JSON and Markdown): how long a new resident has to get a license and register a vehicle in all 50 states and D.C., with a source link for every row. Also added a one-page handout for international students, in English and Chinese, to [`handouts/`](handouts/).
 - **December 16, 2026:** Added `uninsured_driving_penalties_2026` (CSV, JSON and Markdown): penalties for driving without insurance in all 50 states and D.C., with the governing statute and a source link for every row.
 - **Packages 2026.9.0 (December 16, 2026):** The npm and PyPI packages now include `us_auto_insurance_rating_factor_restrictions_2026` (`getRatingFactorRules` / `get_rating_factor_rules`).

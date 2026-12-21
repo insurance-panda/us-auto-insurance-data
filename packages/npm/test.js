@@ -63,6 +63,13 @@ for (const row of data.uninsuredPenalties) {
   assert.ok(row.confidence === 'high' || row.confidence === 'medium', row.state);
 }
 
+assert.strictEqual(data.newResidentDeadlines.length, 51);
+assert.strictEqual(data.getNewResidentDeadlines('sc').license_deadline_days, 45);
+assert.strictEqual(data.getNewResidentDeadlines('Arizona').registration_deadline_days, 0);
+assert.strictEqual(data.getNewResidentDeadlines('OK').license_deadline_days, null);
+assert.strictEqual(data.getNewResidentDeadlines('Narnia'), null);
+const carFirst = data.newResidentDeadlines.filter((r) => r.registration_deadline_days !== null && r.license_deadline_days !== null && r.registration_deadline_days < r.license_deadline_days);
+assert.strictEqual(carFirst.length, 11);
 assert.strictEqual(data.ratingFactorRules.length, 51);
 const caRules = data.getRatingFactorRules('ca');
 assert.strictEqual(caRules.state, 'California');

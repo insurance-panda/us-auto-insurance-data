@@ -7,6 +7,7 @@ const pdPrice = require('./data/property_damage_minimum_vs_new_car_price_2026.js
 const laws = require('./data/car_insurance_laws_effective_2027.json');
 const uninsuredPenalties = require('./data/uninsured_driving_penalties_2026.json');
 const ratingFactorRules = require('./data/us_auto_insurance_rating_factor_restrictions_2026.json');
+const newResident = require('./data/new_resident_license_registration_deadlines_2026.json');
 const pkg = require('./package.json');
 
 const states = minimums.states;
@@ -14,6 +15,7 @@ const faultSystems = fault.records;
 const lastChanged = changed.states;
 const propertyDamageVsCarPrice = pdPrice.states;
 const laws2027 = laws.laws;
+const newResidentDeadlines = newResident.rows;
 
 function key(value) {
   return String(value == null ? '' : value).trim().toLowerCase();
@@ -84,6 +86,12 @@ function getRatingFactorRules(query) {
   return row ? Object.assign({}, row) : null;
 }
 
+/** How long a new resident of one state has to get a local driver license and register a car. */
+function getNewResidentDeadlines(query) {
+  const row = find(newResidentDeadlines, query);
+  return row ? Object.assign({}, row) : null;
+}
+
 exports.version = pkg.version;
 exports.lastVerified = minimums.last_verified;
 exports.doi = '10.5281/zenodo.24434169';
@@ -106,3 +114,5 @@ exports.uninsuredPenalties = uninsuredPenalties;
 exports.getUninsuredPenalties = getUninsuredPenalties;
 exports.ratingFactorRules = ratingFactorRules;
 exports.getRatingFactorRules = getRatingFactorRules;
+exports.newResidentDeadlines = newResidentDeadlines;
+exports.getNewResidentDeadlines = getNewResidentDeadlines;

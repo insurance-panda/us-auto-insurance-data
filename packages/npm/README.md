@@ -48,6 +48,8 @@ for (const row of insurance.states) {
 | `getUninsuredPenalties(query)` | The penalties row for one state |
 | `ratingFactorRules` | Which non-driving rating factors each state restricts: credit score, gender, age, marital status, education and occupation, ZIP code, homeownership (51 rows) |
 | `getRatingFactorRules(query)` | The rating factor row for one state |
+| `newResidentDeadlines` | License and registration deadlines for new residents, 51 rows (0 = no grace period, null = not stated) |
+| `getNewResidentDeadlines(query)` | The new-resident deadlines row for one state |
 | `version`, `lastVerified`, `doi` | Dataset version, the date the limits were last checked, and the Zenodo DOI |
 
 `query` is a two-letter abbreviation or a full state name. It is not case sensitive. Lookups return `null` when nothing matches.
