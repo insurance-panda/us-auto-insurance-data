@@ -16,6 +16,12 @@ En español: [despues-de-un-choque-lista.pdf](despues-de-un-choque-lista.pdf), t
 
 中文版: [car-insurance-for-international-students-zh.pdf](car-insurance-for-international-students-zh.pdf), the same handout in Simplified Chinese.
 
+## Moving to a new state
+
+[moving-to-a-new-state-license-registration-insurance.pdf](moving-to-a-new-state-license-registration-insurance.pdf) is a two-page handout for people moving to another state with a car: what to switch and in what order (insurance, registration, license), the deadlines to watch, and a table of every state's license and registration deadline for new residents. The table comes from the [new-resident deadlines dataset](../data/new_resident_license_registration_deadlines_2026.md).
+
+En español: [mudarse-a-otro-estado-licencia-registro-seguro.pdf](mudarse-a-otro-estado-licencia-registro-seguro.pdf), la misma hoja en español.
+
 | State | Handout | Minimum liability |
 | :--- | :--- | :--- |
 | Alabama | [alabama-car-insurance-requirements.pdf](alabama-car-insurance-requirements.pdf) | 25/50/25 |
