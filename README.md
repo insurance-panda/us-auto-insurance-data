@@ -114,6 +114,16 @@ Author: James Shaffer, Insurance Panda ([ORCID 0009-0001-7903-6449](https://orci
 - **Hugging Face map:** [Car insurance minimums by state](https://huggingface.co/spaces/insurancepanda/car-insurance-minimums-by-state)
 - **Coverage estimator:** [insurance-panda.github.io/auto-coverage-estimator](https://insurance-panda.github.io/auto-coverage-estimator/)
 
+## Interactive versions
+
+Explore the data in your browser on Observable (pick a state, see the map, browse the table):
+
+- [How long do new residents have to register a car?](https://observablehq.com/@insurancepanda/how-long-do-new-residents-have-to-register-a-car)
+- [Minimum car insurance by state, and how old each limit is](https://observablehq.com/@insurancepanda/minimum-car-insurance-by-state-and-how-old-each-limit-is)
+- [What happens if you drive without car insurance? Penalties by state](https://observablehq.com/@insurancepanda/what-happens-if-you-drive-without-car-insurance-penalties-by-state)
+- [Can your car insurer use your credit score, gender or age? Rules by state](https://observablehq.com/@insurancepanda/can-your-car-insurer-use-your-credit-score-gender-or-age-rules-by-state)
+- [Would your state's minimum car insurance pay for a new car?](https://observablehq.com/@insurancepanda/would-your-states-minimum-car-insurance-pay-for-a-new-car)
+
 ## Changelog
 
 - **December 21, 2026:** Added a two-page handout for military PCS moves and Spanish versions of the state handouts for Arizona, California, Florida, New York, New Mexico and Texas to [`handouts/`](handouts/).
