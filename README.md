@@ -116,6 +116,7 @@ Author: James Shaffer, Insurance Panda ([ORCID 0009-0001-7903-6449](https://orci
 
 ## Changelog
 
+- **December 22, 2026 (correction):** Kentucky row in `car_insurance_laws_effective_2027`: the 14-day window to show proof has been in effect since June 27, 2025. It was listed as a January 1, 2027 change.
 - **December 22, 2026:** Updated `car_insurance_laws_effective_2027` to 14 rows. Added Louisiana's rate transparency report (Act 428 of 2025), Kentucky's online insurance verification (HB 390) and Hawaii's rule on explaining renewal increases (HB 2282). Georgia's HB 1344 is now described from the signed bill and includes the higher lapse and restoration fees.
 - **December 21, 2026:** Added a two-page handout for military PCS moves and Spanish versions of the state handouts for Arizona, California, Florida, New York, New Mexico and Texas to [`handouts/`](handouts/).
 - **Go module v1.0.0 (December 21, 2026):** The data is now a Go package (`go get github.com/insurance-panda/us-auto-insurance-data`), with lookups for every table, including `NewResidentDeadlines`.

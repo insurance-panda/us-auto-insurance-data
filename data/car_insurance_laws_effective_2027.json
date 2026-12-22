@@ -150,14 +150,14 @@
       "abbreviation": "KY",
       "effective_date": "2027-01-01",
       "topic": "Insurance verification",
-      "what_changes": "The state checks coverage through an online insurance verification system that insurers report to electronically. An owner is notified when a personal vehicle has not appeared in the system for seven consecutive days (before: two consecutive reporting months). The registration is revoked unless the owner shows proof of insurance, or the system shows the vehicle as covered, within 14 days after the date the insurance became invalid (before: 30 days). A county clerk may register a vehicle the system does not list only if the insurance card took effect no more than seven days before the application (before: 45 days).",
+      "what_changes": "The state checks coverage through an online insurance verification system that insurers report to electronically. An owner is notified when a personal vehicle has not appeared in the system for seven consecutive days (before: two consecutive reporting months). The registration is revoked unless the owner shows proof of insurance, or the system shows the vehicle as covered, within 14 days after the date the insurance became invalid (in effect since June 27, 2025). A county clerk may register a vehicle the system does not list only if the insurance card took effect no more than seven days before the application (before: 45 days).",
       "law": "2025 Acts, Chapter 39",
       "bill": "HB 390",
       "approved": "2025",
       "source": "Kentucky General Assembly, 2025 Acts Chapter 39 (HB 390)",
       "source_url": "https://apps.legislature.ky.gov/law/acts/25RS/documents/0039.pdf",
       "confidence": "official",
-      "notes": "Section 2 amends KRS 186A.042. Section 13: sections 2 and 11 take effect January 1, 2027; the changes to owner notices in section 1 apply 'on and after January 1, 2027'."
+      "notes": "Section 2 amends KRS 186A.042. Section 13: sections 2 and 11 take effect January 1, 2027; the seven-day notice trigger in section 1 applies 'on and after January 1, 2027'. The 14-day window in section 1 took effect June 27, 2025 (KRS 186A.040)."
     },
     {
       "state": "Tennessee",
