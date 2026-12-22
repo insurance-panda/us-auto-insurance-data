@@ -46,10 +46,10 @@
   {
    "state": "Arizona",
    "abbreviation": "AZ",
-   "license_deadline_days": 0,
-   "license_deadline": "On becoming a resident",
-   "license_basis": "agency page",
-   "license_rule": "No grace period stated. \"Arizona law requires you to get an Arizona driver license if any of these apply\" (work in Arizona, stay seven months or more in a calendar year, register to vote, children in school at resident rate).",
+   "license_deadline_days": null,
+   "license_deadline": "Not stated",
+   "license_basis": "not stated",
+   "license_rule": "No license deadline stated. \"Arizona law requires you to get an Arizona driver license if any of these apply\" (work in Arizona, stay seven months or more in a calendar year, register to vote, children in school at resident rate); the page gives no number of days.",
    "license_source_url": "https://azdot.gov/mvd/services/driver-license-ID/driver-license-foreign-applicants",
    "registration_deadline_days": 0,
    "registration_deadline": "On becoming a resident",
@@ -58,9 +58,9 @@
    "registration_source_url": "https://azdot.gov/mvd/services/driver-license-ID/new-to-arizona",
    "insurance_rule": "Not stated on the pages checked",
    "insurance_source_url": "",
-   "exemptions_and_notes": "Days coded 0 = immediately on becoming a resident. Temporary visitors can drive on a valid home-country license.",
-   "caveat": "No grace period is stated; both steps are due on becoming a resident.",
-   "checked_on": "2026-12-20"
+   "exemptions_and_notes": "Registration coded 0 = due immediately on becoming a resident. Temporary visitors can drive on a valid home-country license.",
+   "caveat": "No license deadline is stated; registration is due as soon as you become a resident.",
+   "checked_on": "2026-12-22"
   },
   {
    "state": "Arkansas",

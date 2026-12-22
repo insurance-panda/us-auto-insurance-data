@@ -2,7 +2,7 @@
 
 How long a new resident of each of the 50 states and Washington, D.C. has to get an in-state driver license and to register a vehicle, plus what the state's own page says about insurance. One row per jurisdiction, with the rule in the state's words and a link to the page or statute it came from.
 
-Compiled December 20, 2026 by Insurance Panda. License: CC BY 4.0.
+Compiled December 20, 2026 by Insurance Panda (Arizona row corrected December 22, 2026). License: CC BY 4.0.
 
 Cite as: Shaffer, J. (2026). *New Resident Driver License and Vehicle Registration Deadlines by State (2026)*. Zenodo. https://doi.org/10.5281/zenodo.25467797
 
@@ -12,20 +12,20 @@ This is a research summary, not legal advice. Deadlines change, and residency is
 
 - **30 days is the most common deadline** for both the license (19 jurisdictions) and registration (23).
 - **11 states want the car registered before the license is due:** Alaska, Florida, Illinois, Kentucky, North Carolina, North Dakota, Pennsylvania, Texas, Virginia, Wisconsin and Wyoming. Texas gives 30 days for the car and 90 for the license.
-- **Arizona, Massachusetts and Michigan state no grace period** for either step. California gives 10 days for the license. Alaska and Florida give 10 days for the car.
+- **Massachusetts and Michigan state no grace period** for either step. Arizona wants the car registered as soon as you become a resident. California gives 10 days for the license. Alaska and Florida give 10 days for the car.
 - **Wyoming gives a full year for the license**, the longest in the country. Colorado, Connecticut, Kansas and South Dakota give 90 days for registration.
 - **South Carolina's DMV says 45 days for the license.** Several county and third-party pages still say 90.
 - **19 jurisdictions say on their own page that the policy must be in-state or from an insurer licensed there.** Michigan and Nevada both write "Out-of-state insurance is not accepted."
-- **Some states do not publish a number.** No license deadline was found for Hawaii, Mississippi, Oklahoma or Utah, and no registration deadline for New Mexico or Oklahoma. Those cells are empty, not guessed.
+- **Some states do not publish a number.** No license deadline was found for Arizona, Hawaii, Mississippi, Oklahoma or Utah, and no registration deadline for New Mexico or Oklahoma. Those cells are empty, not guessed.
 
 ## Method
 
 Each deadline was read on the state's motor vehicle agency page or, where the agency gives no number, in the statute. Third-party sites were not used as sources. The `license_basis` and `registration_basis` columns say where each number comes from:
 
-- `agency page`: the sentence is on the state agency's own page (43 license rows, 45 registration rows).
+- `agency page`: the sentence is on the state agency's own page (42 license rows, 45 registration rows).
 - `statute`: the agency page gives no number, and the deadline is from the statute (2 license rows, 4 registration rows).
 - `derived from statutory residency definition`: the state defines when a person becomes a resident but has no sentence setting a deadline (Iowa and Montana, license only).
-- `not stated`: no official number was found (4 license rows, 2 registration rows).
+- `not stated`: no official number was found (5 license rows, 2 registration rows).
 
 47 of the 51 rows were read a second time with a different question and matched. Illinois, West Virginia, New Mexico and Oklahoma had one read.
 
@@ -54,7 +54,7 @@ A deadline of `0` means the state says the step is due on becoming a resident, w
 | :--- | :--- | :--- | :--- |
 | Alabama | 30 days | 30 days | [license](https://www.alea.gov/dps/driver-license/driver-license-information), [registration](https://www.revenue.alabama.gov/faqs/i-just-moved-to-alabama-how-long-do-i-have-before-i-must-register-my-vehicle) |
 | Alaska | 90 days | 10 days | [license](https://dmv.alaska.gov/general-information/visiting-or-new-to-alaska/) |
-| Arizona | On becoming a resident | On becoming a resident | [license](https://azdot.gov/mvd/services/driver-license-ID/driver-license-foreign-applicants), [registration](https://azdot.gov/mvd/services/driver-license-ID/new-to-arizona) |
+| Arizona | Not stated | On becoming a resident | [license](https://azdot.gov/mvd/services/driver-license-ID/driver-license-foreign-applicants), [registration](https://azdot.gov/mvd/services/driver-license-ID/new-to-arizona) |
 | Arkansas | 30 days | 30 days | [license](https://portal.arkansas.gov/helpful-link/obtain-a-new-drivers-license-and-register-your-vehicle/) |
 | California | 10 days | 20 days | [license](https://dmv.ca.gov/portal/?p=4693), [registration](https://www.dmv.ca.gov/portal/new-to-california) |
 | Colorado | 30 days | 90 days | [license](https://dmv.colorado.gov/new-to-colorado) |
@@ -106,7 +106,7 @@ A deadline of `0` means the state says the step is due on becoming a resident, w
 
 ## Caveats by state
 
-- **Arizona:** No grace period is stated; both steps are due on becoming a resident.
+- **Arizona:** No license deadline is stated; registration is due as soon as you become a resident.
 - **Arkansas:** The 30 days comes from the state portal; the DFA motor vehicle FAQ gives no new-resident day count.
 - **Hawaii:** No license deadline is stated on county licensing pages. Registration is run by the counties and the clock starts when the vehicle arrives.
 - **Illinois:** Both deadlines are from statute (625 ILCS 5/6-102 and 5/3-801).
