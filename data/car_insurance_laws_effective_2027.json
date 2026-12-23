@@ -2,7 +2,7 @@
   "title": "Car insurance laws taking effect in 2027",
   "publisher": "Insurance Panda",
   "homepage": "https://www.insurancepanda.com/",
-  "as_of": "2026-12-22",
+  "as_of": "2026-12-23",
   "disclaimer": "For information only. This is a summary, not legal advice. Check the linked law before relying on a row.",
   "laws": [
     {
@@ -74,6 +74,20 @@
       "source_url": "https://publications.tnsosfiles.com/acts/114/pub/pc1011.pdf",
       "confidence": "official",
       "notes": "Adds Tenn. Code Ann. 55-12-143. Section 4: 'This act takes effect January 1, 2027.'"
+    },
+    {
+      "state": "Virginia",
+      "abbreviation": "VA",
+      "effective_date": "2027-01-01",
+      "topic": "Policy changes",
+      "what_changes": "An insurer may not add a person to a car insurance policy, or to the policyholder's household, based only on outside data such as address databases, public records or credit reports, or on its belief that the person lives there. It may do so if it gives at least 45 calendar days' notice and the policyholder does not show before the change takes effect that the person lives elsewhere. Applies to policies entered into, amended or renewed on or after January 1, 2027.",
+      "law": "2026 Acts of Assembly, Chapter 898",
+      "bill": "SB 594",
+      "approved": "2026-04-13",
+      "source": "Code of Virginia, § 38.2-2235",
+      "source_url": "https://law.lis.virginia.gov/vacode/title38.2/chapter22/section38.2-2235/",
+      "confidence": "official",
+      "notes": "Read in the chapter text (https://lis.blob.core.windows.net/files/1223123.PDF). Proof that counts includes a Virginia driver's license issued in the last six months, or a utility bill, mortgage statement or renters insurance summary dated in the last 60 days; a verification interview with the insurer also works. The act took effect July 1, 2026; its second enactment clause applies it to policies entered into, amended or renewed on or after January 1, 2027."
     },
     {
       "state": "California",

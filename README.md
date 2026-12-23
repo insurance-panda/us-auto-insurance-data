@@ -80,7 +80,7 @@ if ok {
 - **What happens without insurance:** Jail is possible in 24 of the 51 jurisdictions, and 23 require an SR-22 or similar filing after the offense. Delaware has the highest minimum first-offense fine ($1,500); Florida and Ohio set no court fine and rely on suspensions and fees. See [`uninsured_driving_penalties_2026.md`](data/uninsured_driving_penalties_2026.md).
 - **Moving to a new state:** 30 days is the most common deadline to get a license and register a car, but 11 states want the car registered before the license is due, and Massachusetts and Michigan state no grace period for either step. Wyoming gives a year for the license. See [`new_resident_license_registration_deadlines_2026.md`](data/new_resident_license_registration_deadlines_2026.md).
 
-- **What changes in 2027:** No state raises its minimum liability limits on January 1, 2027. The only increase on the calendar is Washington, D.C. (`50/100/20` on October 1). Seven states have other car insurance laws starting January 1. See [`car_insurance_laws_effective_2027.md`](data/car_insurance_laws_effective_2027.md).
+- **What changes in 2027:** No state raises its minimum liability limits on January 1, 2027. The only increase on the calendar is Washington, D.C. (`50/100/20` on October 1). Eight states have other car insurance laws starting January 1. See [`car_insurance_laws_effective_2027.md`](data/car_insurance_laws_effective_2027.md).
 
 ![Map: the year each state last changed its minimum car insurance liability limits](data/us-minimum-car-insurance-limits-last-changed-2026.png)
 
@@ -117,6 +117,7 @@ Author: James Shaffer, Insurance Panda ([ORCID 0009-0001-7903-6449](https://orci
 
 ## Changelog
 
+- **December 23, 2026 (addition):** Added Virginia SB 594 (2026 Acts of Assembly, Chapter 898; Va. Code § 38.2-2235) to `car_insurance_laws_effective_2027`, now 15 rows. An insurer may not add a person to a car policy based only on outside data without 45 days' notice. It applies to policies entered into, amended or renewed on or after January 1, 2027.
 - **December 23, 2026:** Added [`library-program/`](library-program/): Car Insurance 101, a 30-minute program kit for public libraries (slides with speaker notes, presenter guide).
 - **December 22, 2026 (correction):** Kentucky row in `car_insurance_laws_effective_2027`: the 14-day window to show proof has been in effect since June 27, 2025. It was listed as a January 1, 2027 change.
 - **December 22, 2026:** Updated `car_insurance_laws_effective_2027` to 14 rows. Added Louisiana's rate transparency report (Act 428 of 2025), Kentucky's online insurance verification (HB 390) and Hawaii's rule on explaining renewal increases (HB 2282). Georgia's HB 1344 is now described from the signed bill and includes the higher lapse and restoration fees.
