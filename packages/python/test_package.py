@@ -39,6 +39,9 @@ assert len(d.get_laws_2027("TN")) == 2
 assert len(d.get_laws_2027("tennessee")) == 2
 assert d.get_laws_2027("Narnia") == []
 assert d.get_laws_2027("DC")[0]["effective_date"] == "2027-10-01"
+assert len(laws) == 15, len(laws)
+assert len(d.get_laws_2027("VA")) == 1
+assert "38.2-2235" in str(d.get_laws_2027("Virginia")[0])
 assert d.data_path("car_insurance_laws_effective_2027.csv").read_text(encoding="utf-8").count("\n") >= 10
 
 pen = d.load_uninsured_penalties()

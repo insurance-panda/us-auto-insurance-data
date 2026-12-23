@@ -117,6 +117,7 @@ Author: James Shaffer, Insurance Panda ([ORCID 0009-0001-7903-6449](https://orci
 
 ## Changelog
 
+- **Packages 2026.10.1 and Go module v1.0.1 (December 23, 2026):** Data update. The packages now carry the 15-row `car_insurance_laws_effective_2027` table (Virginia SB 594 added, Kentucky corrected) and the corrected Arizona row in `new_resident_license_registration_deadlines_2026`. No API changes.
 - **December 23, 2026 (addition):** Added Virginia SB 594 (2026 Acts of Assembly, Chapter 898; Va. Code § 38.2-2235) to `car_insurance_laws_effective_2027`, now 15 rows. An insurer may not add a person to a car policy based only on outside data without 45 days' notice. It applies to policies entered into, amended or renewed on or after January 1, 2027.
 - **December 23, 2026:** Added [`library-program/`](library-program/): Car Insurance 101, a 30-minute program kit for public libraries (slides with speaker notes, presenter guide).
 - **December 22, 2026 (correction):** Kentucky row in `car_insurance_laws_effective_2027`: the 14-day window to show proof has been in effect since June 27, 2025. It was listed as a January 1, 2027 change.

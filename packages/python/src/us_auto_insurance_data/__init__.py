@@ -11,7 +11,7 @@ from functools import lru_cache
 from importlib import resources
 from typing import Any, Dict, List, Optional
 
-__version__ = "2026.10.0"
+__version__ = "2026.10.1"
 __all__ = [
     "DOI",
     "HOMEPAGE",

@@ -51,6 +51,9 @@ assert.strictEqual(tn.length, 2);
 assert.strictEqual(data.getLaws2027('Tennessee').length, 2);
 assert.deepStrictEqual(data.getLaws2027('Narnia'), []);
 assert.strictEqual(data.getLaws2027('DC')[0].effective_date, '2027-10-01');
+assert.strictEqual(data.laws2027.length, 15);
+assert.strictEqual(data.getLaws2027('VA').length, 1);
+assert.ok(/38\.2-2235/.test(JSON.stringify(data.getLaws2027('Virginia')[0])));
 
 assert.strictEqual(data.uninsuredPenalties.length, 51);
 const de = data.getUninsuredPenalties('de');
