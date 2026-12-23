@@ -40,6 +40,7 @@ All of Insurance Panda's datasets and research, with download links and citation
 | [`datapackage.json`](datapackage.json) | JSON | Frictionless Data Package schema descriptor. |
 | [`classroom/`](classroom/) | PDF | Three classroom worksheets with answer keys, in English and Spanish, built on this dataset (CC BY 4.0). |
 | [`handouts/`](handouts/) | PDF | One-page handouts for all 50 states and D.C.: what car insurance each one requires, in plain English (CC BY 4.0). |
+| [`library-program/`](library-program/) | PPTX, PDF | Car Insurance 101, a 30-minute program for public libraries: slides with a presenter script and a two-page presenter guide (CC BY 4.0). |
 
 ## Install as a Package
 
@@ -116,6 +117,7 @@ Author: James Shaffer, Insurance Panda ([ORCID 0009-0001-7903-6449](https://orci
 
 ## Changelog
 
+- **December 23, 2026:** Added [`library-program/`](library-program/): Car Insurance 101, a 30-minute program kit for public libraries (slides with speaker notes, presenter guide).
 - **December 22, 2026 (correction):** Kentucky row in `car_insurance_laws_effective_2027`: the 14-day window to show proof has been in effect since June 27, 2025. It was listed as a January 1, 2027 change.
 - **December 22, 2026:** Updated `car_insurance_laws_effective_2027` to 14 rows. Added Louisiana's rate transparency report (Act 428 of 2025), Kentucky's online insurance verification (HB 390) and Hawaii's rule on explaining renewal increases (HB 2282). Georgia's HB 1344 is now described from the signed bill and includes the higher lapse and restoration fees.
 - **December 21, 2026:** Added a two-page handout for military PCS moves and Spanish versions of the state handouts for Arizona, California, Florida, New York, New Mexico and Texas to [`handouts/`](handouts/).
