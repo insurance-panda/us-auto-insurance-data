@@ -31,3 +31,12 @@ references:
     doi: "10.2139/ssrn.7786378"
     url: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7786378"
     notes: "Working paper built on minimum_limits_last_changed_2026. Also archived on Zenodo: https://doi.org/10.5281/zenodo.24945710"
+  - type: report
+    title: "Non-driving Rating Factor Restrictions in U.S. Private Passenger Automobile Insurance: A 51-Jurisdiction Statutory Dataset and 2026 Regulatory Update"
+    authors:
+      - family-names: "Shaffer"
+        given-names: "James"
+    year: 2026
+    doi: "10.2139/ssrn.7818718"
+    url: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7818718"
+    notes: "Working paper built on us_auto_insurance_rating_factor_restrictions_2026. Also archived on Zenodo: https://doi.org/10.5281/zenodo.25201232"
