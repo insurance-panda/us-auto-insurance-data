@@ -74,7 +74,7 @@ with insurance.data_path("state_minimums_2026.csv").open(encoding="utf-8") as f:
 | `get_laws_2027(query)` | The 2027 laws for one state, as a list (empty when there are none) |
 | `load_uninsured_penalties()` | Penalties for driving without insurance in each state: fines, jail, suspensions, SR-22 rules, statute and source link (51 rows) |
 | `get_uninsured_penalties(query)` | The penalties row for one state |
-| `load_rating_factor_rules()` | Which non-driving rating factors each state restricts: credit score, gender, age, marital status, education and occupation, ZIP code, homeownership (51 rows) |
+| `load_rating_factor_rules()` | Which non-driving rating factors each state restricts: credit score, gender, age, marital status, education and occupation, ZIP code, homeownership (51 rows). Corrected in 2026.11.0: the tier column is gone, and `none_found` replaces `allowed` |
 | `get_rating_factor_rules(query)` | The rating factor row for one state |
 | `load_new_resident_deadlines()` | License and registration deadlines for new residents, 51 rows (0 = no grace period, None = not stated) |
 | `get_new_resident_deadlines(query)` | The new-resident deadlines row for one state |

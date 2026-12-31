@@ -11,7 +11,7 @@ from functools import lru_cache
 from importlib import resources
 from typing import Any, Dict, List, Optional
 
-__version__ = "2026.10.1"
+__version__ = "2026.11.0"
 __all__ = [
     "DOI",
     "HOMEPAGE",
@@ -126,7 +126,7 @@ def load_rating_factor_rules() -> List[Dict[str, Any]]:
     """Which non-driving rating factors each state restricts (51 rows).
 
     Credit score, gender, age, marital status, education and occupation, ZIP code and
-    homeownership, with the main legal citation for each state.
+    homeownership, with the legal citations and source links for each state.
     """
     return [dict(row) for row in _read(_RATING)]
 

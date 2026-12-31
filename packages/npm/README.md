@@ -46,7 +46,7 @@ for (const row of insurance.states) {
 | `getLaws2027(query)` | The 2027 laws for one state, as an array (empty when there are none) |
 | `uninsuredPenalties` | Penalties for driving without insurance in each state: fines, jail, suspensions, SR-22 rules, statute and source link (51 rows) |
 | `getUninsuredPenalties(query)` | The penalties row for one state |
-| `ratingFactorRules` | Which non-driving rating factors each state restricts: credit score, gender, age, marital status, education and occupation, ZIP code, homeownership (51 rows) |
+| `ratingFactorRules` | Which non-driving rating factors each state restricts: credit score, gender, age, marital status, education and occupation, ZIP code, homeownership (51 rows). Corrected in 2026.11.0: the tier column is gone, and `none_found` replaces `allowed` |
 | `getRatingFactorRules(query)` | The rating factor row for one state |
 | `newResidentDeadlines` | License and registration deadlines for new residents, 51 rows (0 = no grace period, null = not stated) |
 | `getNewResidentDeadlines(query)` | The new-resident deadlines row for one state |

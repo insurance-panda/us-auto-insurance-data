@@ -77,7 +77,12 @@ assert.strictEqual(data.ratingFactorRules.length, 51);
 const caRules = data.getRatingFactorRules('ca');
 assert.strictEqual(caRules.state, 'California');
 assert.strictEqual(caRules.credit_score_rule, "banned");
-assert.strictEqual(data.getRatingFactorRules('Alabama').gender_rule, 'allowed');
+assert.strictEqual(caRules.homeownership_rule, 'banned');
+assert.strictEqual(data.getRatingFactorRules('Alabama').gender_rule, 'none_found');
+assert.strictEqual(data.getRatingFactorRules('NY').zip_code_rule, 'restricted');
+assert.strictEqual(data.ratingFactorRules.filter((r) => r.credit_score_rule === 'banned').length, 3);
+assert.strictEqual(data.ratingFactorRules.filter((r) => r.credit_score_rule === 'restricted').length, 42);
+assert.strictEqual(data.ratingFactorRules.filter((r) => r.factors_banned > 0).length, 6);
 assert.strictEqual(data.getRatingFactorRules('Narnia'), null);
 for (const row of data.ratingFactorRules) {
   assert.ok(row.credit_score_rule && row.primary_legal_citation, row.state);

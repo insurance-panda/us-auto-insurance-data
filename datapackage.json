@@ -395,7 +395,7 @@
    "path": "data/us_auto_insurance_rating_factor_restrictions_2026.csv",
    "format": "csv",
    "mediatype": "text/csv",
-   "title": "Non-driving rating factor restrictions, 51 jurisdictions (2026)",
+   "title": "Non-driving rating factor restrictions, 51 jurisdictions (2026, Version 2)",
    "licenses": [
     {
      "name": "CC-BY-4.0",
@@ -414,44 +414,142 @@
       "type": "string"
      },
      {
-      "name": "restrictiveness_tier",
-      "type": "string"
+      "name": "factors_banned",
+      "type": "integer",
+      "description": "Number of the seven factors coded banned"
+     },
+     {
+      "name": "factors_restricted",
+      "type": "integer",
+      "description": "Number of the seven factors coded restricted"
      },
      {
       "name": "credit_score_rule",
-      "type": "string"
+      "type": "string",
+      "constraints": {
+       "enum": [
+        "banned",
+        "restricted",
+        "guidance_only",
+        "none_found"
+       ]
+      }
+     },
+     {
+      "name": "credit_limit_type",
+      "type": "string",
+      "description": "What the credit rule covers",
+      "constraints": {
+       "enum": [
+        "barred",
+        "renewal_increases",
+        "other_rate_limit",
+        "issue_or_end_policy_only",
+        "guidance_only",
+        "none"
+       ]
+      }
      },
      {
       "name": "gender_rule",
-      "type": "string"
+      "type": "string",
+      "constraints": {
+       "enum": [
+        "banned",
+        "restricted",
+        "support_required",
+        "allowed_proposed_ban",
+        "none_found"
+       ]
+      }
      },
      {
       "name": "age_rule",
-      "type": "string"
+      "type": "string",
+      "constraints": {
+       "enum": [
+        "banned",
+        "restricted",
+        "support_required",
+        "allowed_proposed_ban",
+        "none_found"
+       ]
+      }
      },
      {
       "name": "marital_status_rule",
-      "type": "string"
+      "type": "string",
+      "constraints": {
+       "enum": [
+        "banned",
+        "restricted",
+        "support_required",
+        "allowed_proposed_ban",
+        "none_found"
+       ]
+      }
      },
      {
       "name": "education_occupation_rule",
-      "type": "string"
+      "type": "string",
+      "constraints": {
+       "enum": [
+        "banned",
+        "restricted",
+        "support_required",
+        "allowed_proposed_ban",
+        "none_found"
+       ]
+      }
      },
      {
       "name": "zip_code_rule",
-      "type": "string"
+      "type": "string",
+      "constraints": {
+       "enum": [
+        "banned",
+        "restricted",
+        "support_required",
+        "allowed_proposed_ban",
+        "none_found"
+       ]
+      }
      },
      {
       "name": "homeownership_rule",
+      "type": "string",
+      "constraints": {
+       "enum": [
+        "banned",
+        "restricted",
+        "support_required",
+        "allowed_proposed_ban",
+        "none_found"
+       ]
+      }
+     },
+     {
+      "name": "credit_citation",
+      "type": "string"
+     },
+     {
+      "name": "other_factors_citation",
       "type": "string"
      },
      {
       "name": "primary_legal_citation",
-      "type": "string"
+      "type": "string",
+      "description": "Main citations for the row"
+     },
+     {
+      "name": "source_urls",
+      "type": "string",
+      "description": "Links to the sources, separated by \" | \""
      },
      {
       "name": "notes_2026",
-      "type": "string"
+      "type": "string",
+      "description": "Plain-English notes"
      }
     ]
    }
@@ -461,7 +559,7 @@
    "path": "data/us_auto_insurance_rating_factor_restrictions_2026.json",
    "format": "json",
    "mediatype": "application/json",
-   "title": "Non-driving rating factor restrictions, 51 jurisdictions (2026)",
+   "title": "Non-driving rating factor restrictions, 51 jurisdictions (2026, Version 2)",
    "licenses": [
     {
      "name": "CC-BY-4.0",

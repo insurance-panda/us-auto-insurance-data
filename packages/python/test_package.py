@@ -55,7 +55,12 @@ assert d.data_path("uninsured_driving_penalties_2026.csv").read_text(encoding="u
 rules = d.load_rating_factor_rules()
 assert len(rules) == 51, len(rules)
 assert d.get_rating_factor_rules("ca")["credit_score_rule"] == "banned"
-assert d.get_rating_factor_rules("Alabama")["gender_rule"] == "allowed"
+assert d.get_rating_factor_rules("ca")["homeownership_rule"] == "banned"
+assert d.get_rating_factor_rules("Alabama")["gender_rule"] == "none_found"
+assert d.get_rating_factor_rules("NY")["zip_code_rule"] == "restricted"
+assert sum(r["credit_score_rule"] == "banned" for r in rules) == 3
+assert sum(r["credit_score_rule"] == "restricted" for r in rules) == 42
+assert sum(r["factors_banned"] > 0 for r in rules) == 6
 assert d.get_rating_factor_rules("Narnia") is None
 assert d.data_path("us_auto_insurance_rating_factor_restrictions_2026.csv").read_text(encoding="utf-8").count("\n") >= 51
 

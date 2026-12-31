@@ -93,16 +93,24 @@ export interface UninsuredPenalties {
 export interface RatingFactorRules {
   state: string;
   abbreviation: string;
-  restrictiveness_tier: string;
-  /** Each rule is text such as "allowed", "banned" or "restricted". */
+  /** How many of the seven factors are coded "banned" and "restricted". */
+  factors_banned: number;
+  factors_restricted: number;
+  /** Each rule is "banned", "restricted", "support_required", "guidance_only", "allowed_proposed_ban" or "none_found". */
   credit_score_rule: string;
+  /** "barred", "renewal_increases", "other_rate_limit", "issue_or_end_policy_only", "guidance_only" or "none". */
+  credit_limit_type: string;
   gender_rule: string;
   age_rule: string;
   marital_status_rule: string;
   education_occupation_rule: string;
   zip_code_rule: string;
   homeownership_rule: string;
+  credit_citation: string;
+  other_factors_citation: string;
   primary_legal_citation: string;
+  /** Links separated by " | ". Empty when no rule was found. */
+  source_urls: string;
   notes_2026: string;
 }
 
